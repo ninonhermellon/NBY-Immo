@@ -1110,7 +1110,7 @@ const SCENES=[
    i:[['sol','s',8.6,45.8,82.8],['tour1','p',41.2,10.1,17.6],['tour2','p',55.9,28.8,17.1],['tour3','p',67.3,46.1,16.6],['maison','p',29.1,58.7,25.0],['lune','v',7.3,1.1,21.0],['nuage1','v',1.3,40.7,21.9],['nuage2','v',76.4,28.0,18.6]]},
   {n:'villa',c:'#1250F0',t:'Chaque bien suivi de près',p:'Photos, mandats, visites et travaux : tout l\'historique d\'un bien s\'ouvre en un geste.',
    i:[['sol','s',8.6,45.8,82.8],['villa','p',33.1,21.3,52.6],['arbres','p',10.7,49.2,62.3],['repere','v',43.2,10.5,17.4],['cle','v',79.2,22.3,18.9],['nuage','v',5.6,28.3,19.7]]},
-  {n:'comptes',c:'#F2BE2C',t:'Loyers et comptes à jour',p:'Encaissements, reçus et factures en FCFA, avec le solde toujours sous les yeux.',
+  {n:'comptes',c:'#D09C00',t:'Loyers et comptes à jour',p:'Encaissements, reçus et factures en FCFA, avec le solde toujours sous les yeux.',
    i:[['sol','s',8.6,45.8,82.8],['barre1','b',43.8,41.3,10.5],['barre2','b',52.0,39.6,10.5],['barre3','b',60.1,38.1,10.5],['barre4','b',68.2,34.2,10.5],['recu','p',25.8,33.8,24.2],['pieces','p',32.7,72.3,33.6],['coche','v',35.4,37.0,14.3],['vol1','v',11.0,23.7,12.9],['vol2','v',82.1,24.1,10.2]]}
 ];
 let INTRO=null;

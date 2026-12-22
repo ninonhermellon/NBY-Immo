@@ -46,7 +46,7 @@ En dehors de la direction, seuls le comptable et le caissier écrivent dans les 
 - **Commissions** : due, validée, payée. La part de l'agent se règle dans les paramètres ou par employé ; payée, elle devient un décaissement.
 - **Documents** : mandats, offres, compromis et baux à signer à l'écran. Modèles de départ, à faire relire par un notaire ou un juriste. Changer les termes annule la signature.
 - **Journal** : chaque changement de prix, de statut et de commission, en lecture seule.
-- **Hors connexion** : les fiches restent lisibles 7 jours sur l'appareil ; clients, visites, relances, échanges et offres s'enregistrent et partent au retour du réseau. Photos, factures et finances demandent une connexion. `public/sw.js` garde l'application : changer `nby-app-3` si la liste des fichiers change.
+- **Hors connexion** : les fiches restent lisibles 7 jours sur l'appareil ; clients, visites, relances, échanges et offres s'enregistrent et partent au retour du réseau. Photos, factures et finances demandent une connexion. `public/sw.js` garde l'application : changer `nby-app-4` si la liste des fichiers change.
 
 ## Comptes
 

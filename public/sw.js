@@ -1,6 +1,6 @@
 // Garde l'interface pour l'ouvrir sans réseau.
-const APP = 'nby-app-3';
-const BASE = ['/', 'app.js', 'styles.css', 'config.js', 'theme.js', 'vendor/supabase-2.86.0.js', 'favicon.svg', 'fonts/figtree.woff2', 'img/logo.svg', 'manifest.webmanifest', 'img/agence.webp', 'img/connexion.webp', 'img/logo-192.png', 'img/logo-512.png'];
+const APP = 'nby-app-4';
+const BASE = ['/', 'app.js', 'styles.css', 'config.js', 'theme.js', 'vendor/supabase-2.86.0.js', 'favicon.svg', 'fonts/figtree.woff2', 'img/logo.svg', 'manifest.webmanifest', 'img/agence.webp', 'img/connexion.webp', 'img/blanc-192.png', 'img/blanc-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(APP).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== APP).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 
