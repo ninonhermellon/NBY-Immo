@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nby-immo.vercel.app/sitemap.xml
