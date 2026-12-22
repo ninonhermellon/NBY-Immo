@@ -1,5 +1,5 @@
 // Gestion des comptes de l'agence. La fonction vérifie elle-même l'appelant :
-// « activer » exige le code à usage unique, les autres actions un compte responsable.
+// « activer » exige le code à usage unique, les autres actions un compte autorisé à gérer les accès.
 import { createClient } from "npm:@supabase/supabase-js@2.86.0";
 
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, {
@@ -24,25 +24,29 @@ const provisoire = () => {
   return [...crypto.getRandomValues(new Uint8Array(14))].map((b) => a[b % a.length]).join("");
 };
 
-async function creer(email: string, nom: string, password: string, role: string) {
+async function creer(email: string, nom: string, password: string, role: string, plus: Record<string, unknown> = {}) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Refus("Adresse email invalide.");
   if (!nom) throw new Refus("Indiquez un nom.");
   const { data, error } = await admin.auth.admin.createUser({ email, password, email_confirm: true });
   if (error) throw new Refus(error.code === "email_exists" ? "Un compte existe déjà avec cet email." : "Le compte n'a pas pu être créé.");
-  const { error: e2 } = await admin.from("membres").insert({ user_id: data.user.id, email, nom, role });
+  const { error: e2 } = await admin.from("membres").insert({ user_id: data.user.id, email, nom, role, ...plus });
   if (e2) {
     await admin.auth.admin.deleteUser(data.user.id);
     throw new Refus("Le compte n'a pas pu être créé.", 500);
   }
 }
 
-async function responsable(req: Request) {
+// Les contrôles se font dans la base, avec l'identité de l'appelant : une seule règle, au même endroit.
+async function controle(req: Request, fn: string, args: Record<string, unknown>) {
   const jwt = (req.headers.get("Authorization") ?? "").replace(/^Bearer /, "");
   const { data } = await admin.auth.getUser(jwt);
   if (!data?.user) throw new Refus("Reconnectez-vous.", 401);
-  const { data: m } = await admin.from("membres").select("role").eq("user_id", data.user.id).maybeSingle();
-  if (m?.role !== "responsable") throw new Refus("Réservé au responsable de l'agence.", 403);
-  return data.user.id;
+  const lui = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_ANON_KEY")!, {
+    global: { headers: { Authorization: `Bearer ${jwt}` } },
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+  const { error } = await lui.rpc(fn, args);
+  if (error) throw new Refus(error.code === "P0001" ? error.message : "Vous n'avez pas ce droit.", 403);
 }
 
 Deno.serve(async (req) => {
@@ -68,22 +72,20 @@ Deno.serve(async (req) => {
       return rep({ ok: true });
     }
 
-    const moi = await responsable(req);
     if (b.action === "ajouter") {
+      const role = texte(b.role), agence = texte(b.agence), client = texte(b.client) || null, employe = texte(b.employe) || null;
+      await controle(req, "verifier_creation", { p_role: role, p_agence: agence, p_client: client, p_employe: employe });
+      // L'employé choisi est relié au compte par son email
+      if (employe) await admin.from("employes").update({ email }).eq("id", employe);
       const motdepasse = provisoire();
-      await creer(email, nom, motdepasse, b.role === "gestionnaire" ? "gestionnaire" : "agent");
+      await creer(email, nom, motdepasse, role, { agence_id: agence, client_id: client });
       return rep({ motdepasse });
     }
     const id = texte(b.id);
-    const { data: cible } = await admin.from("membres").select("user_id").eq("user_id", id).maybeSingle();
-    if (!cible || id === moi) throw new Refus("Membre introuvable.");
-    if (b.action === "role") {
-      if (!["responsable", "gestionnaire", "agent"].includes(b.role)) throw new Refus("Rôle inconnu.");
-      const { error } = await admin.from("membres").update({ role: b.role }).eq("user_id", id);
-      if (error) throw new Refus("Le rôle n'a pas pu être changé.", 500);
-      return rep({ ok: true });
-    }
+    await controle(req, "verifier_gestion", { p_user: id });
     if (b.action === "retirer") {
+      const { data: photos } = await admin.storage.from("avatars").list(id);
+      if (photos?.length) await admin.storage.from("avatars").remove(photos.map((p) => `${id}/${p.name}`));
       const { error } = await admin.auth.admin.deleteUser(id);
       if (error) throw new Refus("Le compte n'a pas pu être retiré.", 500);
       return rep({ ok: true });
