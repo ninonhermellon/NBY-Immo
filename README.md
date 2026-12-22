@@ -8,7 +8,8 @@ En ligne : https://nby-immo.vercel.app
 
 | Dossier | Contenu |
 | --- | --- |
-| `public/` | Le site : `index.html`, `app.js`, `config.js`. Aucune compilation. |
+| `public/` | Le site : `index.html`, `styles.css`, `app.js`, `config.js`. Aucune compilation. |
+| `public/img/` | Photos des fiches d'exemple, de la connexion et de l'accueil (Unsplash, licence Unsplash). |
 | `supabase/migrations/` | Structure de la base et règles d'accès (RLS). |
 | `supabase/functions/equipe/` | Création et retrait des comptes de l'équipe. |
 | `vercel.json` | Dossier publié et en-têtes de sécurité. |
