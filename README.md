@@ -1,7 +1,7 @@
 # NBY-Immo
 NBY Immobilier Conseils, 1er réseau d’agences immobilières au Congo
 
-Application de gestion de l'agence : biens, visites, clients, messages, ventes et commissions (FCFA).
+Application de gestion de l'agence : biens, propriétaires, locataires, locations, visites, messages, ventes, commissions (FCFA) et équipe.
 En ligne : https://nby-immo.vercel.app
 
 ## Organisation
@@ -17,10 +17,18 @@ En ligne : https://nby-immo.vercel.app
 
 Chaque envoi sur `main` met le site à jour sur Vercel.
 
+## Règles
+
+- Un bien appartient à un seul propriétaire, obligatoire. Un propriétaire peut avoir plusieurs biens.
+- Un immeuble ou une parcelle accueille un locataire par logement ; les autres biens, un seul à la fois. Un locataire peut louer plusieurs biens.
+- Le statut « Loué » se déduit des locations en cours. La date de sortie est le jour où le bien redevient libre.
+- Seuls le Super Administrateur et le gestionnaire d'agence attribuent ou révoquent un agent et modifient les employés.
+- Les documents sont privés : ils ne s'ouvrent qu'une fois connecté.
+
 ## Comptes
 
 Personne ne s'inscrit seul. Le premier compte (responsable) se crée sur `/#activation` avec un code à usage unique ;
-le responsable ajoute ensuite les agents dans **Paramètres > Équipe**. Un compte absent de la table `membres` ne lit aucune donnée.
+le responsable ajoute ensuite les agents et gestionnaires dans **Équipe > Utilisateurs**. Un compte absent de la table `membres` ne lit aucune donnée.
 
 Pour générer un nouveau code d'activation, dans l'éditeur SQL de Supabase :
 

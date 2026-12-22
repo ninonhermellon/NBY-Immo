@@ -71,12 +71,18 @@ Deno.serve(async (req) => {
     const moi = await responsable(req);
     if (b.action === "ajouter") {
       const motdepasse = provisoire();
-      await creer(email, nom, motdepasse, "agent");
+      await creer(email, nom, motdepasse, b.role === "gestionnaire" ? "gestionnaire" : "agent");
       return rep({ motdepasse });
     }
     const id = texte(b.id);
     const { data: cible } = await admin.from("membres").select("user_id").eq("user_id", id).maybeSingle();
     if (!cible || id === moi) throw new Refus("Membre introuvable.");
+    if (b.action === "role") {
+      if (!["responsable", "gestionnaire", "agent"].includes(b.role)) throw new Refus("Rôle inconnu.");
+      const { error } = await admin.from("membres").update({ role: b.role }).eq("user_id", id);
+      if (error) throw new Refus("Le rôle n'a pas pu être changé.", 500);
+      return rep({ ok: true });
+    }
     if (b.action === "retirer") {
       const { error } = await admin.auth.admin.deleteUser(id);
       if (error) throw new Refus("Le compte n'a pas pu être retiré.", 500);
