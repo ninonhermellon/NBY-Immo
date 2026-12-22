@@ -1,15 +1,36 @@
 {
-  "name": "NBY Immobilier Conseils",
+  "id": "/",
+  "name": "NBY Immo",
   "short_name": "NBY Immo",
   "description": "Espace de gestion de l'agence NBY Immobilier Conseils.",
   "lang": "fr",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#F4F6FB",
+  "background_color": "#1D1F52",
+  "theme_color": "#1D1F52",
+  "categories": [
+    "business"
+  ],
   "icons": [
-    { "src": "img/icone-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "img/icone-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "img/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/img/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/icone-masque-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
