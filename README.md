@@ -24,6 +24,7 @@ Chaque envoi sur `main` met le site à jour sur Vercel.
 - Le statut « Loué » se déduit des locations en cours. La date de sortie est le jour où le bien redevient libre.
 - Les documents sont privés : ils ne s'ouvrent qu'une fois connecté.
 - Totaux, numéros et montants payés des factures sont calculés par la base. Une seule facture de loyer par location et par mois.
+- Une agence a autant de numéros de téléphone que voulu. La fiche de l'entreprise (services, mentions légales, réseaux, cadre juridique) se modifie dans **Paramètres** ; les mentions légales s'impriment au bas des factures et reçus.
 - Stage : 2 mois au minimum. CDD : 1 an au minimum. CDI : sans date de fin.
 - Un salaire payé et des travaux « Terminé » deviennent un décaissement. Les cotisations et impôts ne sont pas calculés.
 

@@ -249,6 +249,8 @@ pre{margin:0 26px 20px;padding:16px;border-radius:14px;background:var(--soft);wh
 [data-client] .search{visibility:hidden}[data-page=profil] .search,[data-page=editeur] .search{visibility:hidden}
 
 .two:has(>:nth-child(5)){display:block;columns:360px;column-gap:22px}.two:has(>:nth-child(5))>*{break-inside:avoid;margin:0 0 22px}
+.form .liste{display:grid;gap:8px;justify-items:start}.liste .li{display:flex;gap:8px;width:100%}.liste .li input{flex:1;margin:0}.liste .li .ico{width:48px;height:48px;flex:none}
+#setf .df{position:sticky;bottom:0;background:var(--card);border-radius:0 0 22px 22px;z-index:2}#r-presentation{min-height:130px}#r-juridique{min-height:420px;line-height:1.6}.pose>.aide{padding-top:4px}.papier footer p{margin-top:5px}
 /* Tablette : menu en rail */
 @media(max-width:1240px){
 #app{grid-template-columns:96px minmax(0,1fr)}#side{padding:18px 10px;gap:20px;align-items:stretch}.brand{padding:0}.brand .lg,.long{display:none}.brand img{display:block;width:64px;height:64px;margin:auto}.court{display:block}
@@ -299,6 +301,7 @@ dialog,dialog.menu{width:100vw;max-width:100vw;margin:0;inset:auto 0 0;border-ra
 .form{padding-inline:20px;gap:15px 12px}.dh{padding-left:20px}.df{padding-inline:20px}.df .go{flex:1}.err{margin-inline:20px}pre{margin-inline:20px}.pose h2{padding-inline:20px}
 #login{grid-template-columns:minmax(0,1fr);grid-template-rows:36dvh 1fr}#login .art{margin:0;border-radius:0}#login .art p{font-size:25px;left:24px;right:24px;bottom:50px}#logf{align-content:start;width:100%;max-width:520px;padding:28px 24px 36px;margin:-30px auto 0;background:var(--card);border-radius:30px 30px 0 0;position:relative;z-index:1}#logf h1{font-size:24px}#logf .lg{width:190px;margin-bottom:4px}}
 @media(max-width:760px){[data-client] .search,[data-page=profil] .search,[data-page=editeur] .search{display:none}
+#setf .df{bottom:calc(88px + env(safe-area-inset-bottom))}#setf+.stack{order:-1}
 .modes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.modes button:first-child{grid-column:1/-1}
 .fxa{padding:12px;border-radius:20px;margin-inline:-6px}.papier{padding:20px 16px;font-size:13.5px}.papier header .lg{width:104px}.papier h2{font-size:21px}.papier :is(th,td){padding-inline:4px}
 .lgn{grid-template-columns:1fr 1.4fr auto}.lgn label:first-child{grid-column:1/-1}.ed .seg{margin-inline:20px}.pose .aide,.aide{padding-inline:20px}
