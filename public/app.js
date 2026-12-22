@@ -953,7 +953,7 @@ creer(){const l=[['biens','Bien','biens'],['clients','Client','clients'],['visit
 creernew(e){$('dlg').close();open(e.dataset.col,null,{})},
 creeract(e){$('dlg').close();A[e.dataset.v](e);if(e.dataset.v==='facturer')location.hash='#factures/nouvelle'},
 compteur(){const c=estClient(),li=(k,t,i=k)=>menu().some(m=>m[0]===k)?`<a href="#${k}" ${k===view?'aria-current="page" data-act="close"':''}>${ic(i)}${t}</a>`:'';
-  $('dlg').className='menu cpt';$('dlg').innerHTML=`<div class="cth">${av(ME)}<div class="grow"><h2 id="dt" class="cut">${esc(ME.nom)}</h2><small class="cut">${esc(ME.email||ROLES[ME.role])}</small></div><button type="button" class="ico" data-act="close" aria-label="Fermer">${ic('x')}</button></div><p class="ctr1">${pilule(ROLES[ME.role],'')}</p><nav class="ctg">${li('profil','Mon profil')}${li('agence','Notre agence')}${li('parametres','Paramètres')}</nav><div class="ctg ligne"><span>Apparence</span><div class="th3" role="group" aria-label="Apparence">${[['light','Clair','soleil'],['dark','Sombre','lune'],['auto','Comme l\'appareil','ecranauto']].map(([v,t,i])=>`<button data-act="theme" data-v="${v}" aria-pressed="${document.documentElement.dataset.theme===v}" aria-label="${t}" title="${t}">${ic(i)}</button>`).join('')}</div></div><button class="ctx" data-act="sortir">${ic('sortir')}Se déconnecter</button>`;$('dlg').showModal()},
+  $('dlg').className='menu cpt';$('dlg').innerHTML=`<div class="cth">${av(ME)}<div class="grow"><h2 id="dt" class="cut">${esc(ME.nom)}</h2><small class="cut">${esc(ME.email||ROLES[ME.role])}</small></div><button type="button" class="ico" data-act="close" aria-label="Fermer">${ic('x')}</button></div><p class="ctr1">${pilule(ROLES[ME.role],'')}</p><nav class="ctg">${li('profil','Mon profil')}${li('agence','Notre agence')}${li('parametres','Paramètres')}</nav><div class="ctg ligne"><span>Apparence</span><div class="th3" role="group" aria-label="Apparence">${[['light','Clair','soleil'],['dark','Sombre','lune'],['auto','Comme l\'appareil','ecranauto']].map(([v,t,i])=>`<button data-act="theme" data-v="${v}" aria-pressed="${document.documentElement.dataset.theme===v}" aria-label="${t}" title="${t}">${ic(i)}</button>`).join('')}</div></div><button type="button" class="ctv" data-act="presentation">${ic('oeil')}Revoir la présentation</button><button class="ctx" data-act="sortir">${ic('sortir')}Se déconnecter</button>`;$('dlg').showModal()},
 tri(e){const L=etatListe(e.closest('.lst').dataset.l),k=e.dataset.v,th=e.closest('th').getAttribute('aria-sort');L.tri=[k,th==='ascending'?-1:1];draw()},
 suite(e){etatListe(e.closest('.lst').dataset.l).n+=50;draw()},
 deselect(e){etatListe(e.closest('.lst').dataset.l).sel.clear();draw()},
@@ -983,6 +983,7 @@ traite(e){e.disabled=true;const m=by('messages',e.dataset.id);up('messages',m.id
 annonce(e){const t=annonce(bien(e.dataset.id));$('dlg').className='menu';$('dlg').innerHTML=`<div class="dh row sp"><h2 id="dt">Partager l'annonce</h2><button type="button" class="ico" data-act="close" aria-label="Fermer">${ic('x')}</button></div><pre id="acc">${esc(t)}</pre><div class="df"><button class="btn grow" data-act="copier" data-msg="Annonce copiée">${ic('copie')}Copier</button><a class="btn go grow" href="https://wa.me/?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">WhatsApp</a></div>`;$('dlg').showModal()},
 async wipe(e){if(!e.dataset.sure){e.dataset.sure=1;e.textContent='Confirmer : effacer définitivement';return}e.disabled=true;try{for(const c of['relances','offres','mandats','cibles','travaux','ventes','mouvements','factures','plaintes','primes','contrats','pieces','dossiers','messages','documents','locations','visites','affectations','biens','clients','employes']){bon(await sb.from(c).delete().eq('demo',true));D[c].filter(x=>x.demo).forEach(x=>oter(c,x.id))}toast('Exemples effacés')}catch(x){toast(why(x))}later()},
 recharger(){location.reload()},
+presentation(){$('dlg').close();presentation()},
 async sortir(e){if(FILE.length&&!e.dataset.sure){e.dataset.sure=1;const t=document.createElement('p');t.className='incomplet';t.setAttribute('role','alert');t.style.marginBottom='8px';t.textContent=`${pl(FILE.length,'saisie n\'est pas encore envoyée','saisies ne sont pas encore envoyées')}. Ce sera fait à votre prochaine connexion sur cet appareil.`;e.before(t);e.lastChild.textContent='Me déconnecter quand même';return}clearTimeout(tc);ready=false;await garde('copie').catch(()=>{});await sb.auth.signOut({scope:'local'});location.reload()},
 async retirer(e){const m=EQ.find(x=>x.user_id===e.dataset.id);if(!e.dataset.sure){e.dataset.sure=1;e.textContent='Confirmer le retrait';return}e.disabled=true;try{await equipe({action:'retirer',id:m.user_id});await chargeEquipe();if($('dlg').open)$('dlg').close();toast(`${m.nom} n'a plus accès`);draw()}catch(x){e.disabled=false;toast(x.message)}},
 async mdpagent(e){const m=EQ.find(x=>x.user_id===e.dataset.id);if(!e.dataset.sure){e.dataset.sure=1;e.textContent='Confirmer le changement';return}e.disabled=true;try{acces(m,(await equipe({action:'reinitialiser',id:m.user_id})).motdepasse)}catch(x){toast(x.message)}draw()},
@@ -1102,5 +1103,41 @@ function direct(){
 sb.auth.onAuthStateChange(e=>{if(e==='SIGNED_OUT'&&ready)clearTimeout(tc),garde('copie').catch(()=>{}).finally(()=>location.reload())});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).catch(()=>{});
 addEventListener('hashchange',()=>{if(!ready)ecran()});
+/* ---------- Présentation animée, au premier lancement ---------- */
+// Chaque scène est un empilement d'images : [nom, mouvement, gauche, haut, largeur en %]. s : socle, p : posé, b : barre, v : volant.
+const SCENES=[
+  {n:'ville',c:'#1D1F52',t:'Toute l\'agence dans votre poche',p:'Biens, clients, visites et ventes réunis au même endroit, au bureau comme sur le terrain.',
+   i:[['sol','s',8.6,45.8,82.8],['tour1','p',41.2,10.1,17.6],['tour2','p',55.9,28.8,17.1],['tour3','p',67.3,46.1,16.6],['maison','p',29.1,58.7,25.0],['lune','v',7.3,1.1,21.0],['nuage1','v',1.3,40.7,21.9],['nuage2','v',76.4,28.0,18.6]]},
+  {n:'villa',c:'#1250F0',t:'Chaque bien suivi de près',p:'Photos, mandats, visites et travaux : tout l\'historique d\'un bien s\'ouvre en un geste.',
+   i:[['sol','s',8.6,45.8,82.8],['villa','p',33.1,21.3,52.6],['arbres','p',10.7,49.2,62.3],['repere','v',43.2,10.5,17.4],['cle','v',79.2,22.3,18.9],['nuage','v',5.6,28.3,19.7]]},
+  {n:'comptes',c:'#F2BE2C',t:'Loyers et comptes à jour',p:'Encaissements, reçus et factures en FCFA, avec le solde toujours sous les yeux.',
+   i:[['sol','s',8.6,45.8,82.8],['barre1','b',43.8,41.3,10.5],['barre2','b',52.0,39.6,10.5],['barre3','b',60.1,38.1,10.5],['barre4','b',68.2,34.2,10.5],['recu','p',25.8,33.8,24.2],['pieces','p',32.7,72.3,33.6],['coche','v',35.4,37.0,14.3],['vol1','v',11.0,23.7,12.9],['vol2','v',82.1,24.1,10.2]]}
+];
+let INTRO=null;
+function presentation(){
+  if(INTRO||$('intro'))return;
+  const tc=document.querySelector('meta[name=theme-color]'),tc0=tc.content,el=document.createElement('section'),fond=['boot','login','app','tabs'].map($);
+  el.id='intro';el.setAttribute('role','dialog');el.tabIndex=-1;el.setAttribute('aria-modal','true');el.setAttribute('aria-label','Présentation de NBY Immo');
+  el.innerHTML=`<header><span class="ilg"><svg class="lg" role="img" aria-label="NBY Immobilier Conseils"><use href="#logo"/></svg></span><button type="button" class="ips">Passer</button></header>
+  <div class="isc" aria-hidden="true">${SCENES.map(s=>`<div class="scn">${s.i.map(([k,m,x,y,w],j)=>`<span class="m${m}" style="left:${x}%;top:${y}%;width:${w}%;--d:${j}"><img src="img/intro/${s.n}-${k}.webp" alt="" draggable="false"></span>`).join('')}</div>`).join('')}</div>
+  <div class="itx"><div class="ipt">${SCENES.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Écran ${i+1} sur ${SCENES.length}"><i><b></b></i></button>`).join('')}</div><div class="itt">${SCENES.map(s=>`<div><h2>${s.t}</h2><p>${s.p}</p></div>`).join('')}</div><button type="button" class="igo"></button></div>`;
+  let n=-1;const go=el.querySelector('.igo'),dern=SCENES.length-1;
+  const voir=i=>{if(i===n||i<0||i>dern)return;el.classList.toggle('arr',i<n);n=i;
+    for(const q of['.scn','.itt>div','.ipt button'])el.querySelectorAll(q).forEach((x,j)=>{x.classList.toggle('on',j===i);x.classList.toggle('vu',j<i);if(q==='.ipt button')j===i?x.setAttribute('aria-current','step'):x.removeAttribute('aria-current');if(q==='.itt>div')x.setAttribute('aria-hidden',j!==i)});
+    el.dataset.e=i;el.style.backgroundColor=tc.content=SCENES[i].c;go.innerHTML=(i===dern?'Commencer':'Continuer')+ic('fleche')};
+  const clavier=e=>{if(e.key==='Escape')finir();else if(e.key==='ArrowRight')voir(n+1);else if(e.key==='ArrowLeft')voir(n-1);else if(e.key==='Tab'){const b=[...el.querySelectorAll('button')],a=document.activeElement===el?(e.shiftKey?0:b.length-2):b.indexOf(document.activeElement);e.preventDefault();b[(a+(e.shiftKey?-1:1)+b.length)%b.length].focus()}};
+  const finir=()=>{if(!INTRO)return;INTRO=null;try{localStorage.setItem('nby-intro','1')}catch{}removeEventListener('keydown',clavier,true);tc.content=tc0;fond.forEach(x=>x.inert=false);el.classList.add('fin');setTimeout(()=>el.remove(),450)};
+  INTRO=finir;fond.forEach(x=>x.inert=true);addEventListener('keydown',clavier,true);
+  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('ips'))finir();else if(b===go)n===dern?finir():voir(n+1);else voir(+b.dataset.i)};
+  // Le repère se remplit, puis l'écran suivant arrive ; un doigt posé met en pause, un glissement change d'écran
+  el.addEventListener('animationend',e=>{if(e.animationName==='irp'&&n<dern)voir(n+1)});
+  let x0=null;el.onpointerdown=e=>{x0=e.clientX;el.classList.add('pause')};
+  el.onpointerup=el.onpointercancel=e=>{el.classList.remove('pause');if(x0!==null&&e.type==='pointerup'){const d=e.clientX-x0;if(Math.abs(d)>50)voir(n+(d<0?1:-1))}x0=null};
+  document.body.append(el);tc.content=SCENES[0].c;el.style.backgroundColor=SCENES[0].c;el.focus({preventScroll:true});go.innerHTML='Continuer'+ic('fleche');
+  // La première scène démarre quand ses images sont prêtes, sans attendre plus de 3 secondes
+  Promise.race([Promise.all([...el.querySelectorAll('.scn:first-child img')].map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,3000))]).then(()=>requestAnimationFrame(()=>INTRO&&voir(0)));
+}
+let introVue=true;try{introVue=!!localStorage.getItem('nby-intro')}catch{}
+if(!introVue&&!activation())presentation();
 if(activation())ecran();else entrer();
 }
