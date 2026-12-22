@@ -12,6 +12,7 @@ En ligne : https://nby-immo.vercel.app
 | `public/img/` | Photos des fiches d'exemple, de la connexion et de l'accueil (Unsplash, licence Unsplash). |
 | `supabase/migrations/` | Structure de la base et règles d'accès (RLS). |
 | `supabase/functions/equipe/` | Création et retrait des comptes de l'équipe. |
+| `public/img/logo.svg` | Logo officiel en vectoriel. Les icônes et `partage.jpg` (aperçu des réseaux sociaux) en sont tirés. |
 | `vercel.json` | Dossier publié et en-têtes de sécurité. |
 
 Chaque envoi sur `main` met le site à jour sur Vercel.
