@@ -35,8 +35,7 @@
 <meta name="twitter:description" content="Espace de gestion de l'agence NBY Immobilier Conseils, 1er réseau d'agences immobilières au Congo.">
 <meta name="twitter:image" content="https://nby-immo.vercel.app/img/partage.jpg">
 <meta name="twitter:image:alt" content="Logo NBY Immobilier Conseils à côté d'une villa moderne avec piscine">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..750&display=swap">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script src="theme.js"></script>
 </head><body>
@@ -47,13 +46,14 @@
 <aside id="side" aria-label="Menu">
   <a class="brand" href="#accueil"><svg class="lg" role="img" aria-label="NBY Immobilier Conseils"><use href="#logo"/></svg><img src="favicon.svg" alt="NBY Immobilier Conseils"></a>
   <nav id="nav"></nav>
-  <button class="out" data-act="sortir"><svg class="i"><use href="#sortir"/></svg><span class="long">Se déconnecter</span><span class="court">Quitter</span></button>
 </aside>
 <div>
   <header id="top">
     <a class="tlogo" href="#accueil"><svg class="lg" role="img" aria-label="NBY Immobilier Conseils"><use href="#logo"/></svg></a>
-    <a class="me" href="#profil" aria-label="Mon profil"><span class="av" id="meav"></span><span><strong class="cut" id="who"></strong><small id="role"></small></span></a>
+    <button class="me" data-act="compteur" aria-haspopup="dialog" aria-label="Mon compte"><span class="av" id="meav"></span><span><strong class="cut" id="who"></strong><small id="role"></small></span><svg class="i"><use href="#bas2"/></svg></button>
     <label class="search"><svg class="i"><use href="#loupe"/></svg><input id="q" type="search" placeholder="Rechercher un bien" aria-label="Rechercher"></label>
+    <button class="ico bfil" id="fil" data-act="filtrer" aria-label="Filtres" hidden></button>
+    <button class="ico ajout" id="ajout" data-act="creer" aria-haspopup="dialog" aria-label="Ajouter" hidden><svg class="i"><use href="#plus"/></svg></button>
     <a class="ico bell" id="bell" href="#messages"></a>
   </header>
   <div id="note" role="status" hidden></div>

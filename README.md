@@ -39,6 +39,15 @@ Chaque envoi sur `main` met le site à jour sur Vercel.
 
 En dehors de la direction, seuls le comptable et le caissier écrivent dans les factures et les finances. Ces règles sont appliquées par la base (RLS), l'écran ne fait que les refléter.
 
+## Agent commercial
+
+- **Activité** (tableau de bord) : à faire aujourd'hui, alertes, relances, comptes rendus de visite, objectif du mois.
+- **Offres et mandats** : durée et exclusivité des mandats, contre-offres, étapes jusqu'à la vente. Une offre acceptée réserve le bien.
+- **Commissions** : due, validée, payée. La part de l'agent se règle dans les paramètres ou par employé ; payée, elle devient un décaissement.
+- **Documents** : mandats, offres, compromis et baux à signer à l'écran. Modèles de départ, à faire relire par un notaire ou un juriste. Changer les termes annule la signature.
+- **Journal** : chaque changement de prix, de statut et de commission, en lecture seule.
+- **Hors connexion** : les fiches restent lisibles 7 jours sur l'appareil ; clients, visites, relances, échanges et offres s'enregistrent et partent au retour du réseau. Photos, factures et finances demandent une connexion. `public/sw.js` garde l'application : changer `nby-app-1` si la liste des fichiers change.
+
 ## Comptes
 
 Personne ne s'inscrit seul. Le premier compte (responsable) se crée sur `/#activation` avec un code à usage unique ;
