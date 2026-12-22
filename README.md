@@ -41,6 +41,15 @@ Chaque envoi sur `main` met le site à jour sur Vercel.
 
 En dehors de la direction, seuls le comptable et le caissier écrivent dans les factures et les finances. Ces règles sont appliquées par la base (RLS), l'écran ne fait que les refléter.
 
+## Ressources humaines
+
+- **Droits** : `rh` (congés, présences, évaluations, formations, discipline, matériel, recrutement) ; contrats, salaires et carrières restent sous `paie`. Une avance demande le droit de créer dans les finances.
+- Hors direction, personne n'écrit dans son propre dossier. Chacun demande et annule ses congés depuis **Mon profil**.
+- Un changement de carrière met à jour la fiche le jour venu. Le supprimer remet la fiche comme avant.
+- Congés en jours ouvrables, du lundi au samedi. Le nombre de jours par an se règle dans **Paramètres**.
+- Une avance sort de la caisse le jour même, puis se déduit du salaire du mois choisi. CNSS et impôts se saisissent comme retenues.
+- La migration `ressources_humaines` doit être appliquée avant la mise en ligne de `app.js`.
+
 ## Agent commercial
 
 - **Activité** (tableau de bord) : à faire aujourd'hui, alertes, relances, comptes rendus de visite, objectif du mois.
