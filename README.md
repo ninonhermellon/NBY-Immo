@@ -12,7 +12,7 @@ En ligne : https://nby-immo.vercel.app
 | `public/img/` | Photos des fiches d'exemple, de la connexion et de l'accueil (Unsplash, licence Unsplash). |
 | `public/agence*.html`, `public/site.css` | Pages publiques, lues par Google : l'agence, Brazzaville, Pointe-Noire. Adresses et téléphones y sont écrits en dur, dans le texte et dans le bloc `ld+json` : les corriger aux deux endroits. |
 | `public/robots.txt`, `public/sitemap.xml` | Référencement. |
-| `public/img/intro/`, `public/theme.js` | Présentation en trois écrans : complète la première fois, puis courte à chaque ouverture de l'application installée. Dans un navigateur, elle ne se joue qu'une fois. |
+| `public/img/intro/`, `public/theme.js` | Présentation en trois écrans : 2 secondes par écran, à chaque ouverture de l'application installée. Depuis le menu du compte, elle défile plus lentement. Dans un navigateur, elle ne se joue qu'une fois. |
 | `public/img/lancement/` | Fond de lancement iPhone et iPad : le dégradé de la charte, sans logo. |
 | `supabase/migrations/` | Structure de la base et règles d'accès (RLS). |
 | `supabase/functions/equipe/` | Création et retrait des comptes. |

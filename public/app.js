@@ -1308,6 +1308,6 @@ function presentation(courte){
   // La première scène démarre quand ses images sont prêtes, sans attendre plus de 3 secondes
   Promise.race([Promise.all([...el.querySelectorAll('.scn:first-child img')].map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,3000))]).then(()=>requestAnimationFrame(()=>INTRO&&voir(0)));
 }
-if(document.documentElement.dataset.intro)presentation(document.documentElement.dataset.intro==='courte');
+if(document.documentElement.dataset.intro)presentation(true);
 if(activation())ecran();else entrer();
 }
