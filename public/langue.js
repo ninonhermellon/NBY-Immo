@@ -1943,7 +1943,487 @@ FCFA à recouvrer|FCFA to collect
 # FCFA restent à encaisser|# FCFA left to collect
 # FCFA de loyers mensuels en cours|# FCFA of current monthly rent
 # fiches fictives pour découvrir l'application. Vos propres fiches ne seront pas touchées.|# sample records to explore the app. Your own records will not be touched.
-Relevé du propriétaire|Owner statement`;
+Relevé du propriétaire|Owner statement
+Cette photo est trop lourde. Prenez-la de plus loin.|This photo is too large. Take it from further away.
+À vérifier|To check
+Validé|Approved
+Paiements déclarés|Declared payments
+Les locataires envoient leur preuve, la caisse vérifie puis valide|Tenants send their proof, the cashier checks then approves
+Traités|Processed
+Mois payé|Month paid
+Envoyé le|Sent on
+Vérifier un paiement|Check a payment
+Non indiquée|Not given
+Montant déclaré|Declared amount
+Reste dû pour ce mois|Still due for this month
+Ce mois est déjà entièrement payé. Refusez ce paiement en indiquant le mois à déclarer.|This month is already fully paid. Reject this payment and say which month to declare.
+Montant à encaisser|Amount to collect
+Reçu dans la caisse le|Received on
+Indiquez le motif du refus : le locataire le lira.|Give the reason for the rejection: the tenant will read it.
+Paiement refusé, le locataire est prévenu|Payment rejected, the tenant has been notified
+Indiquez le montant.|Enter the amount.
+En vérification|Being checked
+Déclarer un paiement|Declare a payment
+Vous avez payé par mobile money, chèque ou virement|You paid by mobile money, cheque or transfer
+Indiquez le montant payé.|Enter the amount paid.
+Indiquez la date du paiement.|Enter the payment date.
+Ajoutez la référence du paiement ou sa photo.|Add the payment reference or a photo of it.
+Paiement déclaré|Payment declared
+L'agence le vérifie. Vous recevez une notification dès qu'il est validé.|The agency is checking it. You will be notified once it is approved.
+Archiver|Archive
+Annuler le plan|Cancel the plan
+Plan de paiement|Payment plan
+Plans de paiement|Payment plans
+Nombre de paiements|Number of payments
+Rythme|Frequency
+Chaque mois|Every month
+Tous les 15 jours|Every 15 days
+Premier paiement|First payment
+Indiquez une date et un montant pour chaque paiement.|Enter a date and an amount for each payment.
+La somme des paiements doit être égale à la dette.|The payments must add up to the debt.
+Les dates doivent se suivre.|The dates must be in order.
+Plan de paiement enregistré|Payment plan saved
+Ce plan n'existe plus|This plan no longer exists
+Demandé|Requested
+Préavis|Notice
+Demandé par le locataire|Requested by the tenant
+État des lieux de sortie|Move-out inspection
+Créé, il reste à le remplir et à le signer.|Created, it still has to be filled in and signed.
+À faire avec le locataire, le jour de la sortie.|To do with the tenant on move-out day.
+Clés rendues|Keys returned
+Comptez les clés et comparez avec l'entrée.|Count the keys and compare with move-in.
+Clés reçues|Keys received
+Comptes et caution|Accounts and deposit
+Aucune caution notée.|No deposit recorded.
+Rien à rendre|Nothing to return
+Comptes réglés|Accounts settled
+Remise en location|Back on the market
+Le bien redevient disponible et repart dans les annonces.|The property becomes available and goes back in the listings.
+Remettre en location|Put back on the market
+Départs de locataires|Tenant departures
+Du préavis à la remise en location, étape par étape|From notice to re-letting, step by step
+Terminés|Completed
+Aucun départ en cours|No departure in progress
+Aucun départ terminé|No completed departure
+Le locataire envoie son préavis depuis son espace, ou l'agence l'enregistre ici.|The tenant sends notice from their account, or the agency records it here.
+Ce départ n'existe plus|This departure no longer exists
+Départ de ~|Departure of ~
+Préavis donné par|Notice given by
+Reçu le|Received on
+Mutation professionnelle|Job transfer
+Votre dossier de départ est terminé.|Your departure is complete.
+Choisissez votre date de sortie.|Choose your move-out date.
+Préavis envoyé|Notice sent
+L'agence vous répond, puis fixe l'état des lieux avec vous.|The agency will reply, then arrange the inspection with you.
+Révision des loyers|Rent reviews
+Révision du loyer|Rent review
+L'alerte arrive 30 jours avant la date, puis l'avenant se signe à l'écran|You are alerted 30 days ahead, then the amendment is signed on screen
+À réviser|To review
+Avenants|Amendments
+Toutes les dates|All dates
+Ancien loyer|Previous rent
+Nouveau loyer|New rent
+Appliqué|Applied
+Appliquer|Apply
+Aucun avenant en préparation|No amendment in preparation
+Aucune révision appliquée|No review applied
+Loyer actuel|Current rent
+Date de révision|Review date
+Préparer l'avenant|Prepare amendment
+Réviser le loyer|Review the rent
+Indiquez le nouveau loyer.|Enter the new rent.
+Avenant créé, il reste à le signer|Amendment created, it still has to be signed
+Avenant au bail|Lease amendment
+À étudier|To review
+Contacté|Contacted
+Nouvelle|New
+Retenir|Select
+Candidat|Applicant
+Loyer sur revenus|Rent to income
+Garant|Guarantor
+Ce bien n'existe plus|This property no longer exists
+Revenus par mois|Monthly income
+Profession|Occupation
+Personnes au foyer|People in household
+Entrée souhaitée|Preferred move-in
+Revenus du garant|Guarantor income
+Dossier reçu le|Received on
+Comparer les dossiers|Compare applications
+Aucun dossier en cours|No open application
+Les dossiers refusés ne sont pas affichés ici.|Rejected applications are not shown here.
+Prix souhaité|Asking price
+Créer le bien|Create property
+Groupe électrogène|Generator
+Climatisation|Air conditioning
+Forage|Borehole
+Ascenseur|Lift
+Plomberie|Plumbing
+Contrat de service|Service contract
+Une seule fois|Once only
+Tous les # mois|Every # months
+Chaque année|Every year
+Tous les # ans|Every # years
+Bientôt|Soon
+Vidange et filtres|Oil and filters
+Entretien ou contrat|Maintenance or contract
+Prochaine date|Next date
+Renouvelé|Renewed
+Fait|Done
+Entretien|Maintenance
+Entretiens|Maintenance
+Entretien et contrats|Maintenance and contracts
+Entretiens et contrats|Maintenance and contracts
+Groupe électrogène, climatisation, forage, assurances : rien ne se perd|Generator, air conditioning, borehole, insurance: nothing gets missed
+Coût sur # mois|Cost over # months
+Aucun entretien prévu|No maintenance planned
+Aucun entretien prévu.|No maintenance planned.
+Ajoutez un appareil ou un contrat : l'équipe est prévenue avant la date.|Add a device or a contract: the team is alerted before the date.
+Indiquez la prochaine date.|Enter the next date.
+Autre décaissement|Other expense
+Entretien terminé|Maintenance completed
+Votre visite s'est-elle bien passée ?|How was your viewing?
+Votre plainte est-elle bien résolue ?|Was your complaint resolved?
+Merci pour votre avis|Thank you for your review
+Avis des clients|Client reviews
+Une note après chaque visite et chaque plainte résolue|A rating after each viewing and each resolved complaint
+Avis reçus|Reviews received
+Clients mécontents|Unhappy clients
+Commentaire|Comment
+Après|After
+#/#|#/#
+Affiche|Poster
+Affiche avec QR code|Poster with QR code
+Partager l'image|Share image
+Télécharger l'image|Download image
+Copier le lien de l'annonce|Copy listing link
+Le code ouvre l'annonce sur la page publique.|The code opens the listing on the public page.
+Ce bien n'est pas visible sur la page publique : le code n'ouvrira pas son annonce.|This property is not on the public page: the code will not open its listing.
+Publier le bien|Publish the property
+L'affiche n'a pas pu être dessinée. Rechargez la page.|The poster could not be drawn. Reload the page.
+Dessin de l'affiche…|Drawing the poster…
+Simulateur|Calculator
+Simuler|Calculate
+Mensualité d'un crédit, ou rendement d'un bien à louer|Loan repayments, or the yield of a rental property
+Acheter à crédit|Buy with a loan
+Investir pour louer|Invest to let
+Versements aux propriétaires|Payments to owners
+Factures à encaisser|Invoices to collect
+Fournitures|Supplies
+Dépenses courantes|Everyday expenses
+Moyenne des trois derniers mois|Average of the last three months
+Prévision de trésorerie|Cash forecast
+Ce qui doit entrer et sortir jusqu'à ~|What should come in and go out until ~
+Dans la caisse aujourd'hui|Cash today
+Prévu à la fin|Forecast at the end
+Doit entrer|Money in
+Doit sortir|Money out
+Rien de prévu|Nothing planned
+Rien de prévu.|Nothing planned.
+La caisse passerait sous zéro en ~.|Cash would fall below zero in ~.
+Avancez des encaissements ou reportez des dépenses.|Collect earlier or postpone expenses.
+Entrées et sorties prévues|Planned income and expenses
+Détail par mois|Monthly detail
+En FCFA|In FCFA
+Fin ~|End of ~
+Caisse en fin de mois|Cash at month end
+Les salaires ne sont pas comptés : votre compte ne voit pas les contrats, ou aucun contrat n'est enregistré.|Salaries are not included: your account cannot see contracts, or none is recorded.
+Dans les # prochains jours|In the next # days
+Ce fichier est trop grand. Coupez-le en plusieurs parties.|This file is too large. Split it into several parts.
+Choisissez un fichier.|Choose a file.
+Ce fichier dépasse # Mo. Coupez-le en plusieurs parties.|This file is over # MB. Split it into several parts.
+Ce fichier vient d'une ancienne version d'Excel. Enregistrez-le au format .xlsx ou CSV.|This file comes from an old version of Excel. Save it as .xlsx or CSV.
+Ce navigateur ne lit pas Excel. Enregistrez le fichier au format CSV.|This browser cannot read Excel. Save the file as CSV.
+Choisissez un fichier Excel (.xlsx) ou CSV.|Choose an Excel (.xlsx) or CSV file.
+Loyers payés|Rents paid
+À importer|To import
+Déjà enregistré|Already recorded
+À corriger|To fix
+Importé|Imported
+Agence inconnue|Unknown agency
+Email illisible|Unreadable email
+Ce titre existe déjà dans cette ville|This title already exists in this city
+Bien introuvable : vérifiez son titre|Property not found: check its title
+Plusieurs biens portent ce titre|Several properties have this title
+Cette location existe déjà|This tenancy already exists
+Ce logement est déjà occupé à ces dates|This unit is already occupied on these dates
+Mois illisible, écrivez #/#|Unreadable month, write #/#
+Aucune location pour ce locataire|No tenancy for this tenant
+Ce locataire a plusieurs logements : indiquez le bien|This tenant has several units: name the property
+Montant manquant|Missing amount
+La date est dans le futur|The date is in the future
+Ce loyer est déjà encaissé|This rent is already collected
+Dépasse le loyer du mois (~)|Exceeds the monthly rent (~)
+Type inconnu : choisissez ~|Unknown type: choose ~
+État inconnu : choisissez ~|Unknown condition: choose ~
+Moyen inconnu : choisissez ~|Unknown method: choose ~
+Importer depuis Excel|Import from Excel
+Importer|Import
+Biens, clients, locataires et loyers payés entrent d'un coup|Properties, clients, tenants and paid rents go in at once
+Contenu d'un fichier CSV|Contents of a CSV file
+Reconnaître tout seul|Detect automatically
+Lignes importées|Imported rows
+Prêtes à importer|Ready to import
+Déjà enregistrées|Already recorded
+Importation terminée|Import complete
+Rien à importer|Nothing to import
+Corrigez les lignes en rouge dans votre fichier, puis importez-le de nouveau. Les lignes déjà entrées seront ignorées.|Fix the red rows in your file, then import it again. Rows already in will be skipped.
+Toutes vos fiches sont dans l'application.|All your records are in the app.
+# lignes à importer|# rows to import
+# ligne à importer|# row to import
+# lignes importées.|# rows imported.
+# ligne importée.|# row imported.
+Aucune ligne n'a été importée.|No row was imported.
+La fiche liée n'a pas pu être créée : ~|The linked record could not be created: ~
+# propriétaire ou locataire cité sera aussi ajouté aux clients.|# owner or tenant named will also be added to clients.
+# propriétaires ou locataires cités seront aussi ajoutés aux clients.|# owners or tenants named will also be added to clients.
+# propriétaire ou locataire cité sera aussi ajouté aux clients. Les lignes à corriger ne seront pas importées.|# owner or tenant named will also be added to clients. Rows to fix will not be imported.
+# propriétaires ou locataires cités seront aussi ajoutés aux clients. Les lignes à corriger ne seront pas importées.|# owners or tenants named will also be added to clients. Rows to fix will not be imported.
+Les lignes à corriger ne seront pas importées.|Rows to fix will not be imported.
+Ligne|Row
+1. Remplissez le modèle|1. Fill in the template
+2. Choisissez votre fichier|2. Choose your file
+Quatre feuilles : clients, biens, locataires et loyers payés. Gardez la première ligne. Remplacez la ligne d'exemple par vos données. Laissez vides les feuilles inutiles.|Four sheets: clients, properties, tenants and rents paid. Keep the first row. Replace the sample row with your data. Leave unused sheets empty.
+Télécharger le modèle Excel|Download the Excel template
+Fichier Excel ou CSV|Excel or CSV file
+Format .xlsx ou .csv, # Mo au maximum.|.xlsx or .csv, # MB maximum.
+Rien n'est enregistré avant votre accord. Le contrôle signale les erreurs et les doublons.|Nothing is saved until you confirm. The check flags errors and duplicates.
+Importation…|Importing…
+Gardez cette page ouverte.|Keep this page open.
+Autre fichier|Another file
+Votre compte n'a pas le droit d'ajouter ces fiches.|Your account is not allowed to add these records.
+Feuille vide|Empty sheet
+Contrôle du fichier|File check
+Aucune feuille reconnue. Partez du modèle, ou choisissez le contenu du fichier.|No sheet recognised. Start from the template, or choose the file's contents.
+Ce fichier n'a pas pu être lu.|This file could not be read.
+Concordant|Matched
+Montant différent|Different amount
+Absent de la caisse|Missing from cash book
+Absent du relevé|Missing from statement
+Ignoré|Ignored
+Sans écart|No difference
+# écart|# difference
+# écarts|# differences
+Rapprochement|Reconciliation
+Rapproch.|Reconcile
+Le relevé de la banque, MoMo ou Airtel est comparé à la caisse|The bank, MoMo or Airtel statement is compared with the cash book
+Période|Period
+Fait par|Done by
+Ce rapprochement n'existe plus|This reconciliation no longer exists
+Solde des lignes du relevé|Statement balance
+Même période dans la caisse|Same period in cash book
+Écarts|Differences
+Concordants|Matched
+Ignorés|Ignored
+Sans libellé|No description
+Dans la caisse|In cash book
+Colonnes du fichier|File columns
+Entrée (crédit)|Money in (credit)
+Sortie (débit)|Money out (debit)
+Montant, plus ou moins|Amount, plus or minus
+Ce fichier est vide.|This file is empty.
+Comparer un relevé|Compare a statement
+Comparer|Compare
+Étudier|Review
+Colonne #|Column #
+# lignes lues. Vérifiez l'exemple :|# rows read. Check the sample:
+# ligne lue. Vérifiez l'exemple :|# row read. Check the sample:
+Aucune ligne lue.|No row read.
+Ce relevé dépasse # lignes. Coupez-le par mois.|This statement has over # rows. Split it by month.
+Relevé comparé à la caisse|Statement compared with cash book
+Aucun relevé comparé|No statement compared
+Téléchargez le relevé depuis votre banque ou votre compte MoMo marchand, au format Excel ou CSV, puis choisissez « Comparer un relevé ».|Download the statement from your bank or MoMo merchant account, as Excel or CSV, then choose "Compare a statement".
+Relier|Link
+Ignorer|Ignore
+Aucun écart|No difference
+Le relevé et la caisse disent la même chose.|The statement and the cash book agree.
+Aucune ligne|No row
+Relier à une opération|Link to a transaction
+Ligne reliée|Row linked
+Toutes les opérations de cette période sont déjà reliées.|All transactions in this period are already linked.
+Rapprochement supprimé|Reconciliation deleted
+Plan de paiement retiré|Payment plan removed
+Préavis accepté, le locataire est prévenu|Notice accepted, the tenant has been notified
+Préavis refusé, le locataire est prévenu|Notice rejected, the tenant has been notified
+Départ annulé, le bail continue|Departure cancelled, the lease continues
+Clés notées|Keys recorded
+Le bien est disponible et en ligne|The property is available and online
+Dossier de départ terminé|Departure completed
+Donner mon préavis|Give notice
+Envoyer le préavis|Send notice
+Avenant supprimé|Amendment deleted
+Nouveau loyer appliqué|New rent applied
+Fixer les dates|Set dates
+# date fixée|# date set
+# dates fixées|# dates set
+Pièces de ~|Documents from ~
+Dossier refusé|Application rejected
+Classé sans suite|Closed
+Contrat renouvelé|Contract renewed
+Entretien fait|Maintenance done
+Fait le|Done on
+Coût payé|Cost paid
+Enregistrer la dépense dans Finances|Record the expense in Finance
+Votre avis|Your review
+Votre note|Your rating
+Vidéo|Video
+Vidéo du bien|Property video
+Regarder la vidéo|Watch the video
+Ouvrir sur YouTube|Open on YouTube
+Le lien n'a pas pu être copié.|The link could not be copied.
+Prix du bien|Property price
+Apport personnel|Down payment
+Taux de la banque par an|Bank rate per year
+Durée du crédit|Loan term
+Revenus du foyer par mois|Household income per month
+Prix d'achat|Purchase price
+Frais d'achat et travaux|Purchase costs and works
+Loyer attendu par mois|Expected monthly rent
+Charges et taxes par an|Charges and taxes per year
+Mois sans locataire par an|Months without tenant per year
+Somme empruntée|Amount borrowed
+Intérêts sur toute la durée|Total interest
+Coût total du crédit|Total cost of loan
+Part de vos revenus|Share of your income
+La mensualité dépasse un tiers des revenus. Augmentez l'apport ou la durée.|The repayment exceeds a third of income. Increase the down payment or the term.
+La mensualité reste sous un tiers des revenus.|The repayment stays under a third of income.
+Indiquez le prix et la durée pour voir la mensualité.|Enter the price and term to see the repayment.
+À payer chaque mois|To pay each month
+Estimation hors assurance et frais de dossier. Seule la banque fixe le taux.|Estimate excluding insurance and fees. Only the bank sets the rate.
+Indiquez le prix et le loyer pour voir le rendement.|Enter the price and rent to see the yield.
+Rendement net par an|Net yield per year
+Rendement brut|Gross yield
+Somme investie|Amount invested
+Revenu net par an|Net income per year
+Bien remboursé en|Paid back in
+Jamais|Never
+Estimation avant impôts, avec un loyer stable.|Estimate before tax, with a stable rent.
+D'après la fiche ~.|From the record ~.
+ans|years
+Avis|Reviews
+Départs|Departures
+Révisions|Reviews
+Déclarés|Declared
+Prévision|Forecast
+Hausse|Increase
+Hausse prévue|Planned increase
+Prochaine révision|Next review
+Échéances|Instalments
+Téléphone du garant|Guarantor phone
+Employeur|Employer
+Nombre de pièces jointes|Number of attachments
+Fréquence|Frequency
+Rappel|Reminder
+Photo jointe|Photo attached
+Taux|Rate
+Rechercher un paiement|Search payments
+Rechercher un entretien|Search maintenance
+Rechercher une ligne|Search rows
+Rechercher un avis|Search reviews
+Lien de la vidéo YouTube|YouTube video link
+Ce lien ne mène pas à une vidéo YouTube. Copiez le lien depuis le bouton Partager de YouTube.|This link is not a YouTube video. Copy it from YouTube's Share button.
+Départ enregistré|Departure saved
+Entretien enregistré|Maintenance saved
+Visites, candidatures et biens confiés|Viewings, applications and entrusted properties
+Déclarés par les locataires|Declared by tenants
+Envoyés par les locataires|Sent by tenants
+La date arrive dans les # jours|The date is within # days
+Appareils, assurances et contrats|Devices, insurance and contracts
+Candidatures|Applications
+Biens confiés|Entrusted properties
+Document PDF|PDF document
+Aucune pièce. Elles sont effacées après # jours pour un dossier refusé, et après # mois dans les autres cas.|No document. They are deleted after # days for a rejected application, and after # months otherwise.
+Aucun paiement à vérifier|No payment to check
+Les locataires déclarent leurs paiements depuis leur espace.|Tenants declare their payments from their account.
+Aucun paiement traité|No processed payment
+Cette référence existe déjà dans la caisse : reçu ~ du ~.|This reference is already in the cash book: receipt ~ of ~.
+Chargement de la photo…|Loading photo…
+Aucune photo envoyée.|No photo sent.
+Motif, si vous refusez|Reason, if you reject
+La référence n'apparaît pas sur notre compte|The reference does not appear on our account
+Seules les personnes qui tiennent la caisse valident un paiement.|Only cashiers can approve a payment.
+Valider et créer le reçu|Approve and create receipt
+La photo n'est plus disponible.|The photo is no longer available.
+Référence du paiement|Payment reference
+Numéro de la transaction|Transaction number
+Photo ou capture du paiement|Photo or screenshot of the payment
+Utile si vous n'avez pas la référence.|Useful if you do not have the reference.
+Photo prête à être envoyée.|Photo ready to send.
+L'agence vérifie le paiement. Votre reçu arrive ensuite dans Factures et reçus.|The agency checks the payment. Your receipt then appears in Invoices and receipts.
+Envoyer à l'agence|Send to the agency
+Le montant dépasse le reste dû pour ce mois. Encaissez ~, puis le surplus sur un autre mois.|The amount exceeds what is due this month. Collect ~, then put the rest on another month.
+Aucun plan de paiement|No payment plan
+Ouvrez un locataire en retard, puis choisissez « Plan de paiement ».|Open a late tenant, then choose "Payment plan".
+~ payés sur ~|~ paid out of ~
+À régler|To pay
+Les loyers des mois à venir restent dus en plus. La caisse et le locataire sont prévenus trois jours avant chaque date.|Future rents remain due on top. The cashier and the tenant are notified three days before each date.
+Enregistrer le plan|Save plan
+Le total correspond à la dette.|The total matches the debt.
+Il y a ~ de trop.|~ too much.
+Il manque ~.|~ missing.
+En # fois|In # payments
+Date du paiement #|Date of payment #
+Montant du paiement #|Amount of payment #
+Préparer|Prepare
+~ de loyers restent dus.|~ of rent is still due.
+Rendre ~|Return ~
+~ rendus le ~.|~ returned on ~.
+Comptes réglés le ~.|Accounts settled on ~.
+Possible à partir du ~|Possible from ~
+Annuler le départ|Cancel departure
+# étapes sur #|# of # steps
+Votre préavis est envoyé pour une sortie le ~. L'agence doit le confirmer.|Your notice has been sent for a move-out on ~. The agency must confirm it.
+Sortie confirmée le ~. L'agence vous contacte pour l'état des lieux et la caution.|Move-out confirmed on ~. The agency will contact you about the inspection and the deposit.
+# location sans date de révision|# tenancy without a review date
+# locations sans date de révision|# tenancies without a review date
+La date proposée est l'anniversaire du bail.|The proposed date is the lease anniversary.
+Aucun loyer à réviser|No rent to review
+Rien n'est prévu dans les # prochains jours.|Nothing is planned in the next # days.
+Aucune date fixée|No date set
+~. Loyer actuel : ~.|~. Current rent: ~.
+Pour une habitation, la loi n° #-# limite la hausse à # % du loyer initial par année.|For a home, law no. #-# limits the increase to # % of the initial rent per year.
+Créer l'avenant|Create amendment
+À comparer|To compare
+# dossiers|# applications
+Aucune candidature|No application
+Le bouton « Déposer un dossier » apparaît sur chaque bien à louer de la page publique.|The "Apply" button appears on each rental on the public page.
+Aucun bien confié|No entrusted property
+Les propriétaires remplissent le formulaire « Confier votre bien » de la page publique.|Owners fill in the "Entrust your property" form on the public page.
+Donner mon avis|Leave a review
+Avis à demander|Reviews to request
+Aucun avis|No review
+# avis|# reviews
+Envoyez le lien par WhatsApp après une visite. Les clients qui ont un compte notent depuis leur espace.|Send the link by WhatsApp after a viewing. Clients with an account rate from their own space.
+Visite du ~|Viewing on ~
+Noté. Prochaine date : ~|Saved. Next date: ~
+~. Vérifiez la durée du préavis dans votre bail.|~. Check the notice period in your lease.
+Prévenez ~. Ses pièces seront effacées # jours après leur envoi.|Let ~ know. Their documents will be deleted # days after they were sent.
+Prévenez ~. Ses pièces seront effacées 30 jours après leur envoi.|Let ~ know. Their documents will be deleted 30 days after they were sent.
+~, reste ~|~, ~ left
+~, d'avance|~, in advance
+Un numéro par ligne|One number per line
+# déclaration à déposer|# tax filing due
+# déclarations à déposer|# tax filings due
+# paiement à vérifier|# payment to check
+# paiements à vérifier|# payments to check
+# loyer à réviser|# rent to review
+# loyers à réviser|# rents to review
+# entretien à prévoir|# maintenance job to plan
+# entretiens à prévoir|# maintenance jobs to plan
+# préavis à confirmer|# notices to confirm
+# demande en ligne|# online request
+# demandes en ligne|# online requests
+Aucune relance notée.|No reminder recorded.
+Encaisser le loyer|Collect rent
+Nouveau départ|New departure
+Demandé par le locataire le ~. Sortie dans # jours, le ~. Motif : ~.|Requested by the tenant on ~. Move-out in # days, on ~. Reason: ~.
+Aucun loyer en retard. Caution : ~. À rendre : ~.|No late rent. Deposit: ~. To return: ~.
+Moyen de paiement|Payment method
+Montant payé|Amount paid
+Prévenir avant|Alert ahead
+Coût prévu|Expected cost
+N° du contrat|Contract no.
+Non comptés, car déjà en retard : ~.|Not included, already late: ~.
+~, à payer avant le # du mois|~, due before day # of the month`;
 // Noms communs après un nombre
 const NB = {annonce:'announcement',annonces:'announcement',agence:'agency,agencies',agences:'agency,agencies',alerte:'alert',ancien:'former',anciens:'former',actif:'active',actifs:'active',bien:'property,properties',biens:'property,properties',locataire:'tenant',locataires:'tenant',location:'tenancy,tenancies',locations:'tenancy,tenancies',propriétaire:'owner',propriétaires:'owner',employé:'employee',employés:'employee',jour:'day',jours:'day',heure:'hour',heures:'hour',minute:'minute',minutes:'minute',mois:'month',pays:'country,countries',tâche:'task',tâches:'task',vente:'sale',ventes:'sale',visite:'viewing',visites:'viewing',client:'client',clients:'client',pièce:'room',pièces:'room',chambre:'bedroom',chambres:'bedroom','rendez-vous':'appointment',transaction:'sale',transactions:'sale',nouvelle:'new',nouvelles:'new',photo:'photo',photos:'photo','plainte ouverte':'open complaint','plaintes ouvertes':'open complaint','en retard':'overdue','mois en retard':'month overdue,months overdue','à payer':'to pay','du mois':'this month','tâches à faire':'task to do,tasks to do','tâche à faire':'task to do','employés actifs':'active employee','rendez-vous à venir':'upcoming appointment','nouvelle notification':'new notification','nouvelles notifications':'new notification','plainte à traiter':'complaint to handle','plaintes à traiter':'complaint to handle,complaints to handle','chantier en cours':'work in progress,works in progress','chantiers en cours':'work in progress,works in progress','comptes de connexion':'sign-in account','offres en attente':'pending offer','offre en attente':'pending offer','mandats actifs':'active mandate','mandat actif':'active mandate','transactions conclues':'sale completed,sales completed','transaction conclue':'sale completed','demande de visite':'viewing request','demandes de visite':'viewing request','dépense à valider':'expense to approve','dépenses à valider':'expense to approve,expenses to approve','dossiers à compléter':'incomplete file','salaires à payer':'salary to pay,salaries to pay','salaire à payer':'salary to pay','locataires à relancer':'tenant to remind,tenants to remind','locataire à relancer':'tenant to remind','candidatures en cours':'open application','journées non clôturées':'day not closed,days not closed','personnes et sociétés':'people and companies,people and companies',tantièmes:'share',ans:'year',an:'year','photo ajoutée':'photo added','photos ajoutées':'photo added,photos added',élément:'item','avis':'review','facture de fournisseur en retard':'overdue supplier invoice','factures de fournisseur en retard':'overdue supplier invoice','personne connectée en ce moment':'person online now','personnes connectées en ce moment':'person online now,people online now'};
 const D1 = new Map(), num = /\d[\d\u202f\u00a0 .,]*\d|\d/g;
@@ -1952,9 +2432,13 @@ for (const p of MONDE) try { const n = new Intl.DisplayNames('en', { type: 'regi
 const mois = [...Array(12)].map((_, i) => i), nomM = (l, m, o) => new Date(2026, m, 1).toLocaleDateString(l, { month: o });
 const exact = s => { if (D1.has(s)) return D1.get(s); const k = s.replace(num, '#'); if (k !== s && D1.has(k)) { const v = s.match(num); let i = 0; return D1.get(k).replace(/#/g, () => v[i++] ?? '') }
   const n = /^(\d[\d\u202f\u00a0 .,]*) (.+)$/.exec(s); if (n && NB[n[2]]) { const [a, b] = NB[n[2]].split(','), un = +n[1].replace(/\D/g, '') === 1; return `${n[1]} ${un ? a : b || (/^(new|former|active|overdue|to pay|this month)$/.test(a) ? a : a + 's')}` } };
+// Le signe ~ remplace un nom, une date ou un montant
+const JK = [...D1].filter(([k]) => k.includes('~')).map(([k, v]) => [new RegExp('^' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/~/g, '(.+?)').replace(/#/g, '(\\d+)') + '$'), v]);
+const joker = s => { for (const [r, v] of JK) { const m = r.exec(s); if (m) { let i = 1; return v.replace(/[~#]/g, () => tr(m[i++])) } } };
 const MOD = { "l'absence": 'absence', "l'achat": 'purchase', "l'agence": 'agency', "l'appel de charges": 'charge call', "l'article": 'item', "l'échange": 'contact', "l'employé": 'employee', "l'état des lieux": 'inspection', "l'évaluation": 'review', "l'offre": 'offer', "l'opération": 'transaction', 'la candidature': 'application', 'la clé': 'key', 'la copropriété': 'condominium', 'la demande': 'request', 'la formation': 'training', 'la location': 'tenancy', 'la mesure': 'action', 'la plainte': 'complaint', 'la prime': 'bonus', 'la relance': 'reminder', 'la tâche': 'task', 'la transaction': 'sale', 'le bien': 'property', 'le changement': 'change', 'le chantier': 'works', 'le client': 'client', 'le contrat': 'contract', 'le fournisseur': 'supplier', 'le lot': 'unit', 'le mandat': 'mandate', 'le matériel': 'equipment', 'le pays': 'country', 'le poste': 'position', 'le rendez-vous': 'appointment' };
 function tr(s) {
   const e = exact(s); if (e !== undefined) return e; let m;
+  const jk = s.length < 260 && joker(s); if (jk) return jk;
   if ((m = /^Modifier (.+)$/.exec(s)) && MOD[m[1]]) return 'Edit ' + MOD[m[1]];
   if (m = /^(Commissions de|Encaissé en|Décaissé en|par rapport à|Fixer le budget) (.+)$/.exec(s)) return `${{ 'Commissions de': 'Commissions for', 'Encaissé en': 'Collected in', 'Décaissé en': 'Paid out in', 'par rapport à': 'compared with', 'Fixer le budget': 'Set the budget for' }[m[1]]} ${m[2]}`;
   if (m = /^(.*\d.*) (à|au) (\d.*)$/.exec(s)) if (!/[éèàç]/.test(m[1])) return `${m[1].replace(/^Du /, 'From ')} ${m[2] === 'à' ? 'at' : 'to'} ${m[3]}`;
