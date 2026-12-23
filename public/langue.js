@@ -1754,6 +1754,80 @@ Terrain|Land
 Terrains|Land
 Texte de l'application|App's text
 Texte personnalisé|Custom text
+Écrire le texte|Write the text
+Texte du document|Document text
+Utiliser mon fichier|Use my file
+Façon de faire le modèle|How to make the template
+Votre document actuel sert de fond. L'application y écrit le nom, le loyer, les dates et les autres informations.|Your current document is the background. The app writes the name, rent, dates and other details on it.
+Choisir mon document|Choose my document
+Word (.docx), PDF ou image. 15 Mo et 15 pages au maximum. Pour des photos, choisissez une image par page.|Word (.docx), PDF or image. 15 MB and 15 pages at most. For photos, choose one image per page.
+Aucun fichier n'est utilisé pour ce modèle.|No file is used for this template.
+Changer de fichier|Change file
+Document Word|Word document
+Les espaces à remplir sont en couleur. Touchez-en un pour choisir l'information à écrire. Les espaces laissés vides restent à remplir à la main.|The blanks to fill in are coloured. Tap one to choose what to write there. Blanks left empty are filled in by hand.
+Lecture du document…|Reading the document…
+Lecture du fichier…|Reading the file…
+Préparation du document…|Preparing the document…
+Préparation de la page # sur #…|Preparing page # of #…
+Envoi # sur #…|Uploading # of #…
+Voir un exemple rempli|See a filled example
+Remplacer un texte|Replace a text
+Exemple avec des informations inventées|Example with made-up details
+# espace rempli sur #|# blank filled out of #
+# espaces remplis sur #|# blanks filled out of #
+# information placée|# detail placed
+# informations placées|# details placed
+Aucun espace en pointillés trouvé. Utilisez « Remplacer un texte ».|No dotted blank found. Use “Replace a text”.
+Touchez une information pour la poser sur le document, puis glissez-la à sa place.|Tap a detail to put it on the document, then drag it into place.
+Touchez une information posée pour la régler.|Tap a placed detail to adjust it.
+Aucune information posée pour le moment.|No detail placed yet.
+Page # sur #|Page # of #
+Page précédente|Previous page
+Page suivante|Next page
+Texte plus petit|Smaller text
+Texte plus grand|Larger text
+Fond blanc|White background
+Enregistrer et utiliser ce fichier|Save and use this file
+Enregistrer et utiliser ce texte|Save and use this text
+Revenir au modèle de l'application|Go back to the app's template
+Votre fichier|Your file
+Votre texte|Your text
+Modèle de l'application|App template
+Pour chaque modèle, écrivez votre texte ou utilisez votre propre document Word, PDF ou image. Faites relire chaque texte par un notaire ou un juriste du pays avant de l'utiliser.|For each template, write your text or use your own Word, PDF or image document. Have each text reviewed by a local notary or lawyer before using it.
+Que faut-il écrire ici ?|What should be written here?
+Information à écrire|Detail to write
+Laisser vide|Leave blank
+Texte du document, écrit exactement pareil|Text in the document, typed exactly the same
+Il sera remplacé partout dans le document. Exemple : le nom de l'ancien locataire.|It will be replaced everywhere in the document. Example: the former tenant's name.
+Ne plus remplacer|Stop replacing
+Téléphone du client|Client's phone
+Adresse du client|Client's address
+Montant en lettres|Amount in words
+Signature de l'agence|Agency signature
+Signature du propriétaire|Owner's signature
+Fichier Word|Word file
+Le modèle de l'application est de nouveau utilisé|The app's template is used again
+Ce document a déjà 300 informations.|This document already has 300 details.
+Le document n'est pas encore prêt. Réessayez.|The document is not ready yet. Try again.
+Le lecteur de documents n'a pas pu être chargé. Vérifiez votre connexion et réessayez.|The document reader could not be loaded. Check your connection and try again.
+Le lecteur de PDF n'a pas pu être chargé. Vérifiez votre connexion, ou mettez votre navigateur à jour.|The PDF reader could not be loaded. Check your connection, or update your browser.
+Cette page n'a pas pu être préparée.|This page could not be prepared.
+Ce PDF est protégé par un mot de passe. Enregistrez-le sans mot de passe.|This PDF is password protected. Save it without a password.
+Ce PDF n'a pas pu être lu.|This PDF could not be read.
+Ce PDF dépasse 15 pages. Gardez seulement les pages à remplir.|This PDF has more than 15 pages. Keep only the pages to fill in.
+Ce fichier Word n'a pas pu être lu. Enregistrez-le de nouveau au format .docx.|This Word file could not be read. Save it again as .docx.
+Ce fichier Word n'a pas pu être lu. S'il a un mot de passe, enregistrez-le sans.|This Word file could not be read. If it has a password, save it without one.
+Ce fichier n'est pas un document Word .docx.|This file is not a .docx Word document.
+Ce fichier est un ancien format Word. Ouvrez-le dans Word, puis enregistrez-le au format .docx.|This file is in an old Word format. Open it in Word, then save it as .docx.
+Ce fichier dépasse 15 Mo.|This file is larger than 15 MB.
+Choisissez un seul document, ou plusieurs images.|Choose one document, or several images.
+Choisissez 15 images au maximum.|Choose 15 images at most.
+Ce fichier n'a pas pu être lu. Essayez-en un autre.|This file could not be read. Try another one.
+Le fichier n'a pas pu être envoyé. Vérifiez votre connexion et réessayez.|The file could not be uploaded. Check your connection and try again.
+Aucune information n'est posée : le document sortira tel quel. Touchez encore « Enregistrer » pour le garder ainsi.|No detail is placed: the document will come out as is. Tap “Save” again to keep it that way.
+Écrivez le texte à remplacer, comme dans le document.|Type the text to replace, as in the document.
+Choisissez l'information à écrire à la place.|Choose what to write instead.
+Ce texte n'est pas dans le document. Recopiez-le exactement.|This text is not in the document. Copy it exactly.
 Texte du document|Document text
 Titre|Title
 Titre foncier|Land title

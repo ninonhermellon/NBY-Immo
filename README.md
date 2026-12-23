@@ -110,3 +110,10 @@ npx serve public
 ```
 
 Le site local utilise la même base que le site en ligne.
+
+## Modèles de documents tirés d'un fichier
+
+- Bail, mandat, quittance et reçu : la direction écrit le texte, ou choisit un document Word (.docx), un PDF ou des images (`public/modeles.js`).
+- Word : les espaces en pointillés, les noms entre accolades (`{locataire}`) et les textes choisis sont remplacés dans le fichier lui-même. PDF et images : les informations sont posées sur les pages.
+- Les fichiers sont dans l'espace privé `modeles`, un dossier par pays, lisible par l'équipe seulement. La copie de nuit ne les contient pas ; la sauvegarde avec fichiers, oui.
+- La lecture se fait sur l'appareil avec pdf.js, docx-preview (Apache 2.0) et JSZip (MIT), dans `public/vendor`.
