@@ -2,6 +2,73 @@
 (() => {
 if (langue() !== 'en') return;
 const TX = `Type de compte|Account type
+Encaisser un loyer|Receive a rent
+Chaque mois, ce qui est dû, ce qui est payé et ce qui reste|Each month: what is due, paid and left
+Par mois|By month
+Par locataire|By tenant
+Tous les locataires|All tenants
+Toute l'année|Whole year
+1er trimestre|1st quarter
+2e trimestre|2nd quarter
+3e trimestre|3rd quarter
+4e trimestre|4th quarter
+Loyers de la période|Rents for the period
+Loyers attendus|Rents expected
+~ payés|~ paid
+Payé le ~|Paid on ~
+Ouvrir le cahier de ~|Open the rent book of ~
+Quittance de ~, ~|Receipt for ~, ~
+Fiche de renseignements de ~|Information sheet of ~
+Fiche de renseignements|Information sheet
+Mois de #|Months of #
+~ : Payé|~: Paid
+~ : En retard|~: Overdue
+~ : Partiel|~: Partly paid
+~ : À payer|~: To pay
+~ : Non suivi|~: Not tracked
+Afficher plus (#)|Show more (#)
+Aucun loyer ici|No rent here
+Changez les filtres ou la recherche.|Change the filters or the search.
+Cahier|Book
+Renseignements|Information
+Toute la location|Whole tenancy
+Situation|Status
+Impayé|Unpaid
+Payé en retard|Paid late
+Paiement partiel|Partial payment
+Reste en retard|Balance overdue
+RAS|Nothing to report
+À faire signer|To be signed
+Vous pouvez aussi imprimer la fiche et la faire signer sur papier.|You can also print the sheet and have it signed on paper.
+L'application écrit « RAS » quand le mois est payé à temps. Le locataire lit aussi vos observations.|The app writes “RAS” (nothing to report) when a month is paid on time. The tenant can also read your remarks.
+Écrire une observation|Write a remark
+Observation du mois|Remark for the month
+Observation|Remark
+Observation enregistrée|Remark saved
+Laissez vide pour reprendre le texte de l'application.|Leave empty to go back to the app's own text.
+À compléter pour une fiche entière :|Missing for a complete sheet:
+En attendant, ces lignes restent à remplir à la main.|Until then, those lines are left to fill in by hand.
+nationalité|nationality
+profession|occupation
+adresse du domicile|home address
+mois de caution|months of deposit
+date de versement de la caution|date the deposit was paid
+état des lieux d'entrée|move-in inspection
+Payés|Paid
+À encaisser|To collect
+Nombre de mois de caution|Months of deposit
+Nombre de mois d'avance|Months paid in advance
+Caution versée le|Deposit paid on
+Mois de caution|Months of deposit
+Mois d'avance|Months in advance
+Le gérant|The manager
+Signature du gérant|Manager's signature
+Nom du signataire|Signatory's name
+Signez dans le cadre, au doigt ou à la souris|Sign in the box, with your finger or the mouse
+Signer ici|Sign here
+Cette quittance n'existe plus|This receipt no longer exists
+Cette location n'existe plus|This tenancy no longer exists
+Fiche de paiement du loyer|Rent payment sheet
 Fiche de l'employé|Employee file
 Fiche du client|Client file
 Prénom et nom|First and last name
