@@ -16,7 +16,7 @@ En ligne : https://nby-immo.vercel.app
 | `public/img/lancement/` | Fond de lancement iPhone et iPad : le dégradé de la charte, sans logo. |
 | `supabase/migrations/` | Structure de la base et règles d'accès (RLS). |
 | `supabase/functions/equipe/` | Création et retrait des comptes. |
-| `public/img/logo.svg` | Logo officiel en vectoriel. Les icônes et les images de partage `partage.jpg`, `partage-carre.jpg`, `partage-vertical.jpg` en sont tirées. |
+| `public/img/logo.svg` | Logo officiel en vectoriel. Les icônes et les images de partage `partage.jpg`, `partage-carre.jpg`, `partage-vertical.jpg` en sont tirées. `apercu-application.jpg` est l'image d'aperçu du lien de l'application. |
 | `vercel.json` | Dossier publié et en-têtes de sécurité. |
 
 Chaque envoi sur `main` met le site à jour sur Vercel.
