@@ -11,6 +11,7 @@ En ligne : https://nby-immo.vercel.app
 | `public/` | Le site : `index.html`, `styles.css`, `app.js`, `config.js`. Aucune compilation. |
 | `public/img/` | Photos des fiches d'exemple, de la connexion et de l'accueil (Unsplash, licence Unsplash). |
 | `public/agence*.html`, `public/site.css` | Pages publiques, lues par Google : l'agence, Brazzaville, Pointe-Noire. Adresses et téléphones y sont écrits en dur, dans le texte et dans le bloc `ld+json` : les corriger aux deux endroits. |
+| `public/annonces.html`, `public/annonces.js` | Page publique des biens mis en ligne et demande de visite. Elle ne lit que `annonces_publiques()` et n'écrit que par `demander_visite()`. |
 | `public/robots.txt`, `public/sitemap.xml` | Référencement. |
 | `public/img/intro/`, `public/theme.js` | Présentation en trois écrans : 2 secondes par écran, à chaque ouverture de l'application installée. Depuis le menu du compte, elle défile plus lentement. Dans un navigateur, elle ne se joue qu'une fois. |
 | `public/img/lancement/` | Fond de lancement iPhone et iPad : le dégradé de la charte, sans logo. |
@@ -51,6 +52,18 @@ En dehors de la direction, seuls le comptable et le caissier écrivent dans les 
 - Congés en jours ouvrables, du lundi au samedi. Le nombre de jours par an se règle dans **Paramètres**.
 - Une avance sort de la caisse le jour même, puis se déduit du salaire du mois choisi. CNSS et impôts se saisissent comme retenues.
 - La migration `ressources_humaines` doit être appliquée avant la mise en ligne de `app.js`.
+
+## Gestion et comptabilité
+
+- **Loyers impayés** : message prêt à envoyer par WhatsApp, SMS ou email ; l'envoi se fait d'un clic, jamais tout seul. La relance est notée avec la date de paiement promise.
+- **Clôture de caisse** : une journée clôturée ne change plus, sauf par la direction. Un transfert entre comptes ne compte ni en recette ni en dépense.
+- **Dépenses à valider** : au-dessus du montant fixé dans **Paramètres**, la base refuse le paiement sans accord de la direction. Vide, aucun accord n'est demandé.
+- **Comptabilité** : écritures déduites des factures, achats, opérations de caisse et déclarations, selon le plan OHADA. À valider par un comptable.
+- **Déclarations** : les taux de CNSS et le jour limite se saisissent dans **Paramètres** ; aucun taux n'est fourni.
+- **États des lieux** : signés par les deux parties, ils ne changent plus. Les photos sont privées.
+- **Copropriété** : les charges se partagent selon les tantièmes.
+- **Sauvegarde** : fichier ZIP fabriqué sur l'appareil, réservé à la direction, avec un rappel chaque semaine.
+- La migration `modules_erp` doit être appliquée avant la mise en ligne de `app.js`.
 
 ## Agent commercial
 

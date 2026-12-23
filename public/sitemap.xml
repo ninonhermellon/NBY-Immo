@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://nby-immo.vercel.app/agence</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
-  <url><loc>https://nby-immo.vercel.app/agence-immobiliere-brazzaville</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
-  <url><loc>https://nby-immo.vercel.app/agence-immobiliere-pointe-noire</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
+  <url><loc>https://nby-immo.vercel.app/agence</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
+  <url><loc>https://nby-immo.vercel.app/agence-immobiliere-brazzaville</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
+  <url><loc>https://nby-immo.vercel.app/agence-immobiliere-pointe-noire</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
+  <url><loc>https://nby-immo.vercel.app/annonces</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://nby-immo.vercel.app/img/partage.jpg</image:loc></image:image></url>
 </urlset>
