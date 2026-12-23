@@ -38,7 +38,7 @@
   const tete = t => `<div class="zpt"><b>${E(t)}</b><button type="button" class="zpx" data-p="x" aria-label="Fermer">${X}</button></div>`;
   function liste(c) {
     const o = [...c.options];
-    return `${tete(nom(c))}${o.length > 9 ? `<label class="zpq">${LOUPE}<input type="text" autocomplete="off" placeholder="Rechercher" aria-label="Rechercher dans la liste"></label>` : ''}<div class="zpl" role="listbox" aria-label="${E(nom(c))}">${o.map((x, i) => `<button type="button" role="option" tabindex="-1" data-p="o" data-i="${i}" aria-selected="${x.selected}" class="${x.value === '' ? 'vd' : ''}" ${x.disabled ? 'disabled' : ''}>${/^[A-Z]{2}$/.test(x.dataset.f || '') ? `<img class="drap" src="flags/${x.dataset.f.toLowerCase()}.svg" alt="" width="24" height="18">` : ''}<span>${E(x.textContent)}</span>${x.selected ? OK : ''}</button>`).join('')}<p class="zpn" hidden>Aucun résultat</p></div>`;
+    return `${tete(nom(c))}${o.length > 9 ? `<label class="zpq">${LOUPE}<input type="text" autocomplete="off" placeholder="Rechercher" aria-label="Rechercher dans la liste"></label>` : ''}<div class="zpl" role="listbox" aria-label="${E(nom(c))}">${o.map((x, i) => `${x.parentElement.matches('optgroup') && !x.previousElementSibling ? `<small class="zpo">${E(x.parentElement.label)}</small>` : ''}<button type="button" role="option" tabindex="-1" data-p="o" data-i="${i}" aria-selected="${x.selected}" class="${x.value === '' ? 'vd' : ''}" ${x.disabled ? 'disabled' : ''}>${/^[A-Z]{2}$/.test(x.dataset.f || '') ? `<img class="drap" src="flags/${x.dataset.f.toLowerCase()}.svg" alt="" width="24" height="18">` : ''}<span>${E(x.textContent)}</span>${x.selected ? OK : ''}</button>`).join('')}<p class="zpn" hidden>Aucun résultat</p></div>`;
   }
   const hors = (c, v) => c.min && v < c.min.slice(0, v.length) || c.max && v > c.max.slice(0, v.length);
   function calendrier(c) {
@@ -115,7 +115,7 @@
   }, true);
   D.addEventListener('input', e => {
     if (!pop) return;
-    if (e.target.closest('.zpq')) { e.stopPropagation(); const q = sans(e.target.value.trim()); let n = 0; for (const o of pop.querySelectorAll('[role=option]')) { o.hidden = !!q && !sans(o.textContent).includes(q); n += !o.hidden; } pop.querySelector('.zpn').hidden = !!n; return; }
+    if (e.target.closest('.zpq')) { e.stopPropagation(); const q = sans(e.target.value.trim()); let n = 0; pop.querySelectorAll('.zpo').forEach(x => { x.hidden = !!q; }); for (const o of pop.querySelectorAll('[role=option]')) { o.hidden = !!q && !sans(o.textContent).includes(q); n += !o.hidden; } pop.querySelector('.zpn').hidden = !!n; return; }
     if (e.target === champ && vue.g !== 'liste' && e.isTrusted) { if (/^\d{4}-\d\d/.test(champ.value) && +champ.value.slice(0, 4) > 1900) { vue.a = +champ.value.slice(0, 4); vue.m = +champ.value.slice(5, 7) - 1; } peint(); }
   }, true);
   D.addEventListener('change', e => { if (e.target.closest?.('.zpq')) e.stopPropagation(); }, true);

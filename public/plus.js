@@ -138,7 +138,7 @@ V.corbeille=()=>{if(!CB){chargeCB();return head('Corbeille','Chargement…')}
 /* ---------- Notifications ---------- */
 let NO=[],PASSE=false,PUSH='';
 const chargeNotifs=async()=>{NO=bon(await sb.from('notifications').select().order('cree',{ascending:false}).limit(200)).sort((a,b)=>String(b.cree).localeCompare(String(a.cree)))};
-async function chargePlus(){await chargeNotifs().catch(()=>{});etatPush();if(!PASSE&&navigator.onLine){PASSE=true;sb.rpc('passage').then(({error})=>error||setTimeout(()=>chargeNotifs().then(later).catch(()=>{}),1500))}}
+async function chargePlus(){await chargeNotifs().catch(()=>{});etatPush();if(!navigator.onLine)return;PCOM=null;const c=()=>chargeCom().catch(()=>{});if(PASSE)c();else{PASSE=true;sb.rpc('passage').then(({error})=>{c();error||setTimeout(()=>chargeNotifs().then(later).catch(()=>{}),1500)})}}
 const nonLues=()=>NO.filter(n=>!n.lu).length;
 const quandN=v=>{const m=Math.round((Date.now()-new Date(v))/6e4);return m<1?"À l'instant":m<60?`Il y a ${m} min`:m<1440&&jourB(v)===jourB(Date.now())?`Il y a ${pl(Math.round(m/60),'heure')}`:`${heureB(v).slice(0,5)}`};
 const icN=n=>{const k=(n.lien||'').split('/')[0];return {recus:'factures',rh:'rh',accueil:'cloche',profil:'cle',journal:'cle',recherche:'loupe'}[k]||(ICONS[k]?k:'cloche')};

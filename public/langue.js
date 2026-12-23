@@ -1,7 +1,147 @@
 /* ---------- Anglais : l'écran est traduit au moment de l'affichage. Les documents imprimés et les textes saisis restent tels quels. ---------- */
 (() => {
 if (langue() !== 'en') return;
-const TX = `/ mois|/ month
+const TX = `Type de compte|Account type
+Fiche de l'employé|Employee file
+Fiche du client|Client file
+Prénom et nom|First and last name
+Email de connexion|Login email
+Comptabilité, budgets et déclarations|Accounting, budgets and tax filings
+Créer le compte|Create account
+Client (propriétaire ou locataire)|Client (owner or tenant)
+Anniversaire d'un collègue|A colleague's birthday
+Nouvel an|New Year
+Journée des droits des femmes|Women's Day
+Fête du travail|Labour Day
+Réconciliation nationale|National Reconciliation Day
+Fête de l'Indépendance|Independence Day
+Fête de la République|Republic Day
+Pâques|Easter
+Ascension|Ascension Day
+Pentecôte|Whitsun
+Toussaint|All Saints' Day
+Noël|Christmas
+Congo-Brazzaville|Congo-Brazzaville
+Annonces internes|Announcements
+Infos|News
+annonce|announcement
+Pour moi|For me
+Publiées|Published
+Messages automatiques|Automatic messages
+Nouvelle annonce|New announcement
+À lire|Unread
+Lu|Read
+Rappeler plus tard|Remind me later
+Masquer pour le moment|Hide for now
+Information|Information
+Convocation|Meeting notice
+Félicitations|Congratulations
+Anniversaire|Birthday
+Fête|Holiday
+Programmée|Scheduled
+Automatique|Automatic
+Reprendre|Reuse
+# sur # ont lu|# of # have read
+Pas encore lu|Not read yet
+Tout le monde a lu cette annonce.|Everyone has read this announcement.
+Aucune annonce|No announcements
+Aucune annonce publiée|No published announcements
+Les réunions, les fêtes et les informations de l'agence arriveront ici.|Meetings, holidays and agency news will appear here.
+Convoquez une réunion, partagez une information ou souhaitez une fête.|Call a meeting, share news or send holiday wishes.
+Ces messages partent seuls, chaque année. Les anniversaires suivent les dates de naissance des profils et des dossiers du personnel.|These messages are sent automatically every year. Birthdays follow the dates of birth in profiles and staff files.
+Ajouter une fête|Add a holiday
+Équipe et clients|Team and clients
+Le jour de l'anniversaire|On the birthday
+Le jour de l'anniversaire, aux collègues|On the birthday, to colleagues
+Partir d'un modèle|Start from a template
+Réunion|Meeting
+Fermeture|Closure
+Urgent|Urgent
+Genre|Kind
+Image|Image
+Photo choisie|Chosen photo
+Date de la réunion|Meeting date
+Audience|Audience
+Où|Where
+Tout le groupe|The whole group
+Toute l'équipe et tous les clients|All staff and all clients
+Tous les clients|All clients
+Les propriétaires|Owners
+Les locataires|Tenants
+Des personnes précises|Specific people
+Personnes|People
+Date de début|Start date
+Date de fin|End date
+Modifier l'annonce|Edit announcement
+Nom de la fête|Holiday name
+Nombre de jours d'affichage|Days displayed
+Annonce publiée|Announcement published
+Annonce enregistrée|Announcement saved
+Annonce supprimée|Announcement deleted
+Cette annonce reviendra dans quatre heures.|This announcement will come back in four hours.
+Votre réponse n'a pas pu être enregistrée. L'annonce reviendra.|Your answer could not be saved. The announcement will come back.
+Message automatique enregistré|Automatic message saved
+Message automatique supprimé|Automatic message deleted
+Message activé|Message turned on
+Message arrêté|Message turned off
+Choisissez la date de la réunion.|Choose the meeting date.
+Choisissez au moins une personne.|Choose at least one person.
+Choisissez les dates de début et de fin.|Choose the start and end dates.
+La date de fin doit suivre la date de début.|The end date must be after the start date.
+Écrivez un titre.|Enter a title.
+Écrivez une description.|Enter a description.
+Écrivez un titre et un message.|Enter a title and a message.
+Écrivez le nom de la fête.|Enter the holiday name.
+Choisissez entre 1 et 15 jours.|Choose between 1 and 15 days.
+{prenom} et {nom} sont remplacés par ceux de la personne.|{prenom} and {nom} are replaced with the person's names.
+{annee} est remplacé par l'année en cours.|{annee} is replaced with the current year.
+Porte-voix|Megaphone
+Calendrier|Calendar
+Cadeau|Gift
+Sapin|Christmas tree
+Feu d'artifice|Fireworks
+Fleurs|Flowers
+Médaille|Medal
+Drapeau|Flag
+Coupe|Trophy
+Alerte|Alert
+Standard|Standard
+Rôle|Role
+Rôle dans l'application|Role in the app
+Fonction dans l'entreprise|Job title in the company
+Étendue|Scope
+Toutes les agences de son pays|Every agency in their country
+Les agences du pays|The country's agencies
+Toute son agence|Their whole agency
+Seulement ce qui lui est affecté|Only what is assigned to them
+Tout ce qui est dans l'agence|Everything in the agency
+Contrôle tout, dans toutes les agences, y compris les comptes et les paramètres.|Controls everything in every agency, including accounts and settings.
+Gère son périmètre : biens, clients, équipe et comptes Standard.|Manages their scope: properties, clients, team and Standard accounts.
+Voit et modifie uniquement ce que vous cochez.|Sees and edits only what you tick.
+Droits de départ|Starting permissions
+Droits personnalisés|Custom permissions
+Détail des droits|Permission details
+Commercial et visites|Sales and visits
+Gestion d'agence|Agency management
+Secrétariat et accueil|Secretariat and reception
+Consultation simple|View only
+Consultant en informatique|IT consultant
+Consultante en informatique|IT consultant
+Présidente Directrice Générale|Chairwoman and CEO
+Président Directeur Général|Chairman and CEO
+Directrice Générale|Managing Director
+Directeur Général Adjoint|Deputy Managing Director
+Directrice Générale Adjointe|Deputy Managing Director
+Chef d'agence|Agency manager
+Cheffe d'agence|Agency manager
+Agent Polyvalent|Multi-skilled agent
+Caissière|Cashier
+Chef comptable|Head accountant
+Secrétaire Aide-Comptable|Accounting secretary
+Responsable marketing et commercial|Marketing and sales manager
+Responsable Commercial et Marketing|Sales and marketing manager
+Rechercher dans la liste|Search the list
+/ mois|/ month
 # % de l'objectif, # % du mois écoulé|#% of target, #% of the month elapsed
 # % de moins|#% less
 # % des contacts|#% of contacts
@@ -1805,7 +1945,7 @@ FCFA à recouvrer|FCFA to collect
 # fiches fictives pour découvrir l'application. Vos propres fiches ne seront pas touchées.|# sample records to explore the app. Your own records will not be touched.
 Relevé du propriétaire|Owner statement`;
 // Noms communs après un nombre
-const NB = {agence:'agency,agencies',agences:'agency,agencies',alerte:'alert',ancien:'former',anciens:'former',actif:'active',actifs:'active',bien:'property,properties',biens:'property,properties',locataire:'tenant',locataires:'tenant',location:'tenancy,tenancies',locations:'tenancy,tenancies',propriétaire:'owner',propriétaires:'owner',employé:'employee',employés:'employee',jour:'day',jours:'day',heure:'hour',heures:'hour',minute:'minute',minutes:'minute',mois:'month',pays:'country,countries',tâche:'task',tâches:'task',vente:'sale',ventes:'sale',visite:'viewing',visites:'viewing',client:'client',clients:'client',pièce:'room',pièces:'room',chambre:'bedroom',chambres:'bedroom','rendez-vous':'appointment',transaction:'sale',transactions:'sale',nouvelle:'new',nouvelles:'new',photo:'photo',photos:'photo','plainte ouverte':'open complaint','plaintes ouvertes':'open complaint','en retard':'overdue','mois en retard':'month overdue,months overdue','à payer':'to pay','du mois':'this month','tâches à faire':'task to do,tasks to do','tâche à faire':'task to do','employés actifs':'active employee','rendez-vous à venir':'upcoming appointment','nouvelle notification':'new notification','nouvelles notifications':'new notification','plainte à traiter':'complaint to handle','plaintes à traiter':'complaint to handle,complaints to handle','chantier en cours':'work in progress,works in progress','chantiers en cours':'work in progress,works in progress','comptes de connexion':'sign-in account','offres en attente':'pending offer','offre en attente':'pending offer','mandats actifs':'active mandate','mandat actif':'active mandate','transactions conclues':'sale completed,sales completed','transaction conclue':'sale completed','demande de visite':'viewing request','demandes de visite':'viewing request','dépense à valider':'expense to approve','dépenses à valider':'expense to approve,expenses to approve','dossiers à compléter':'incomplete file','salaires à payer':'salary to pay,salaries to pay','salaire à payer':'salary to pay','locataires à relancer':'tenant to remind,tenants to remind','locataire à relancer':'tenant to remind','candidatures en cours':'open application','journées non clôturées':'day not closed,days not closed','personnes et sociétés':'people and companies,people and companies',tantièmes:'share',ans:'year',an:'year','photo ajoutée':'photo added','photos ajoutées':'photo added,photos added',élément:'item','avis':'review','facture de fournisseur en retard':'overdue supplier invoice','factures de fournisseur en retard':'overdue supplier invoice','personne connectée en ce moment':'person online now','personnes connectées en ce moment':'person online now,people online now'};
+const NB = {annonce:'announcement',annonces:'announcement',agence:'agency,agencies',agences:'agency,agencies',alerte:'alert',ancien:'former',anciens:'former',actif:'active',actifs:'active',bien:'property,properties',biens:'property,properties',locataire:'tenant',locataires:'tenant',location:'tenancy,tenancies',locations:'tenancy,tenancies',propriétaire:'owner',propriétaires:'owner',employé:'employee',employés:'employee',jour:'day',jours:'day',heure:'hour',heures:'hour',minute:'minute',minutes:'minute',mois:'month',pays:'country,countries',tâche:'task',tâches:'task',vente:'sale',ventes:'sale',visite:'viewing',visites:'viewing',client:'client',clients:'client',pièce:'room',pièces:'room',chambre:'bedroom',chambres:'bedroom','rendez-vous':'appointment',transaction:'sale',transactions:'sale',nouvelle:'new',nouvelles:'new',photo:'photo',photos:'photo','plainte ouverte':'open complaint','plaintes ouvertes':'open complaint','en retard':'overdue','mois en retard':'month overdue,months overdue','à payer':'to pay','du mois':'this month','tâches à faire':'task to do,tasks to do','tâche à faire':'task to do','employés actifs':'active employee','rendez-vous à venir':'upcoming appointment','nouvelle notification':'new notification','nouvelles notifications':'new notification','plainte à traiter':'complaint to handle','plaintes à traiter':'complaint to handle,complaints to handle','chantier en cours':'work in progress,works in progress','chantiers en cours':'work in progress,works in progress','comptes de connexion':'sign-in account','offres en attente':'pending offer','offre en attente':'pending offer','mandats actifs':'active mandate','mandat actif':'active mandate','transactions conclues':'sale completed,sales completed','transaction conclue':'sale completed','demande de visite':'viewing request','demandes de visite':'viewing request','dépense à valider':'expense to approve','dépenses à valider':'expense to approve,expenses to approve','dossiers à compléter':'incomplete file','salaires à payer':'salary to pay,salaries to pay','salaire à payer':'salary to pay','locataires à relancer':'tenant to remind,tenants to remind','locataire à relancer':'tenant to remind','candidatures en cours':'open application','journées non clôturées':'day not closed,days not closed','personnes et sociétés':'people and companies,people and companies',tantièmes:'share',ans:'year',an:'year','photo ajoutée':'photo added','photos ajoutées':'photo added,photos added',élément:'item','avis':'review','facture de fournisseur en retard':'overdue supplier invoice','factures de fournisseur en retard':'overdue supplier invoice','personne connectée en ce moment':'person online now','personnes connectées en ce moment':'person online now,people online now'};
 const D1 = new Map(), num = /\d[\d\u202f\u00a0 .,]*\d|\d/g;
 for (const l of TX.split('\n')) { const i = l.indexOf('|'); if (i > 0 && !D1.has(l.slice(0, i))) D1.set(l.slice(0, i), l.slice(i + 1)) }
 for (const p of MONDE) try { const n = new Intl.DisplayNames('en', { type: 'region' }).of(p.id); if (n && !D1.has(p.nom)) D1.set(p.nom, n) } catch {}
@@ -1818,6 +1958,8 @@ function tr(s) {
   if ((m = /^Modifier (.+)$/.exec(s)) && MOD[m[1]]) return 'Edit ' + MOD[m[1]];
   if (m = /^(Commissions de|Encaissé en|Décaissé en|par rapport à|Fixer le budget) (.+)$/.exec(s)) return `${{ 'Commissions de': 'Commissions for', 'Encaissé en': 'Collected in', 'Décaissé en': 'Paid out in', 'par rapport à': 'compared with', 'Fixer le budget': 'Set the budget for' }[m[1]]} ${m[2]}`;
   if (m = /^(.*\d.*) (à|au) (\d.*)$/.exec(s)) if (!/[éèàç]/.test(m[1])) return `${m[1].replace(/^Du /, 'From ')} ${m[2] === 'à' ? 'at' : 'to'} ${m[3]}`;
+  if (m = /^(\d+)(?:er)? (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)$/.exec(s)) return `${m[1]} ${nomM('en-GB', mois[['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'].indexOf(m[2])], 'long')}`;
+  if (m = /^Date mobile, (.+)$/.exec(s)) return 'Movable date, ' + m[1];
   if (m = /^à (\d\d:\d\d)$/.exec(s)) return 'at ' + m[1];
   if (m = /^Bonjour (.+)$/.exec(s)) return 'Hello ' + m[1];
   if (m = /^Il y a (\d+) (min|heures?)$/.exec(s)) return `${m[1]} ${m[2] === 'min' ? 'min' : 'h'} ago`;

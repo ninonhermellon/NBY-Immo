@@ -34,6 +34,7 @@ async function creer(email: string, nom: string, password: string, role: string,
     await admin.auth.admin.deleteUser(data.user.id);
     throw new Refus("Le compte n'a pas pu être créé.", 500);
   }
+  return data.user.id;
 }
 
 // Les contrôles se font dans la base, avec l'identité de l'appelant : une seule règle, au même endroit.
@@ -85,11 +86,17 @@ Deno.serve(async (req) => {
 
     if (b.action === "ajouter") {
       const role = texte(b.role), agence = texte(b.agence), client = texte(b.client) || null, employe = texte(b.employe) || null;
-      const acteur = await controle(req, "verifier_creation", { p_role: role, p_agence: agence, p_client: client, p_employe: employe });
+      const portee = texte(b.portee) || "agence", fonction = client ? "" : texte(b.fonction, 80);
+      // Droits module par module : seules les lettres l, c, m et s sont gardées
+      const droits = Object.fromEntries(Object.entries(b.droits && typeof b.droits === "object" ? b.droits : {}).slice(0, 40)
+        .filter(([k, v]) => /^[a-z]{2,20}$/.test(k) && /^[lcms]{1,4}$/.test(String(v))));
+      const acteur = await controle(req, "verifier_creation", { p_role: role, p_agence: agence, p_client: client, p_employe: employe, p_portee: portee });
       // L'employé choisi est relié au compte par son email
       if (employe) await admin.from("employes").update({ email }).eq("id", employe);
       const motdepasse = provisoire();
-      await creer(email, nom, motdepasse, role, { agence_id: agence, client_id: client });
+      const cree = await creer(email, nom, motdepasse, role, { agence_id: agence, client_id: client, portee: role === "client" ? "agence" : portee, droits: role === "standard" ? droits : {} });
+      // La fonction occupée est distincte du rôle dans l'application
+      if (fonction) await admin.from("employes").update({ fonction }).eq("user_id", cree);
       await trace(req, acteur, "compte_cree", nom, role, agence);
       return rep({ motdepasse });
     }
