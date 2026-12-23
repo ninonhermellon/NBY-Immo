@@ -56,7 +56,7 @@ La double vérification devient obligatoire pour la direction et les finances à
 
 - Une personne : menu du compte, **Revenir à l'ancienne présentation**.
 - Une agence : **Paramètres > Présentation de l'application**.
-- Le code : l'étiquette git `avant-cahiers` garde la version précédente.
+- Le code : la branche git `avant-cahiers` garde la version précédente.
 - La base : `supabase/retour/20261226090000_cahiers_retour.sql` remet les règles précédentes sans effacer de fiche.
 - Les données : une copie des fiches chaque nuit, gardée 30 jours, dans le seau privé `sauvegardes`.
 
