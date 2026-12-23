@@ -62,7 +62,7 @@ En dehors de la direction, seuls le comptable et le caissier écrivent dans les 
 ## Comptes
 
 Personne ne s'inscrit seul. Le premier compte (responsable) se crée sur `/#activation` avec un code à usage unique ;
-les comptes des employés se créent dans **Équipe > Utilisateurs**, ceux des clients depuis leur fiche. Un compte absent de la table `membres` ne lit aucune donnée.
+les comptes des employés se créent dans **Équipe > Utilisateurs**, ceux des clients depuis leur fiche. Le bouton **Créer son accès** (liste ou fiche de l'employé) ouvre le compte avec l'email de la fiche et un rôle proposé selon la fonction. Un compte absent de la table `membres` ne lit aucune donnée.
 
 Pour générer un nouveau code d'activation, dans l'éditeur SQL de Supabase :
 
