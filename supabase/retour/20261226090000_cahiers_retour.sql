@@ -222,8 +222,8 @@ drop trigger zz_corbeille on public.mouvements; CREATE TRIGGER zz_corbeille AFTE
 do $$ declare t text; begin for t in select tgrelid::regclass::text from pg_trigger where tgname = 'zz_modifie' loop
   execute format('drop trigger zz_modifie on %s', t); execute format('alter table %s drop column modifie_le, drop column modifie_par', t); end loop; end $$;
 drop function public.definir_metiers(uuid, text[]), public.mon_acces(), public.annuler_mouvement(text, text), public.extourner(text, text), public.signaler_erreur(text, text, text), public.copie_base(text), public.copie_faite(text, date, text, bigint, jsonb), public.lancer_copie();
-drop function prive.alertes_direction(date), prive.appareil_connu(uuid), prive.famille(text), prive.modifie(), prive.garde_piece(), prive.garde_ajout(), prive.annule(), prive.double_exigee(uuid), prive.sensible(public.membres), public.espace_utilise();
-drop table public.preferences, public.erreurs, public.copies, prive.appareils;
+drop function prive.alertes_direction(date), prive.famille(text), prive.modifie(), prive.garde_piece(), prive.garde_ajout(), prive.annule(), prive.double_exigee(uuid), prive.sensible(public.membres), public.espace_utilise();
+drop table public.preferences, public.erreurs, public.copies;
 drop policy "sauvegardes : lecture par la direction" on storage.objects;
 alter table public.membres drop column metiers;
 alter table public.agences drop column presentation;
