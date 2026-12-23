@@ -47,6 +47,17 @@ async function controle(req: Request, fn: string, args: Record<string, unknown>)
   });
   const { error } = await lui.rpc(fn, args);
   if (error) throw new Refus(error.code === "P0001" ? error.message : "Vous n'avez pas ce droit.", 403);
+  return data.user.id;
+}
+
+// Note l'action dans le journal d'audit ; un échec ici n'annule pas l'action
+async function trace(req: Request, acteur: string, action: string, nom: string, role: string, agence: string | null) {
+  const h = req.headers;
+  const { error } = await admin.rpc("trace_compte", {
+    p_acteur: acteur, p_action: action, p_nom: nom, p_role: role, p_agence: agence,
+    p_ip: h.get("cf-connecting-ip") ?? (h.get("x-forwarded-for") ?? "").split(",")[0].trim(), p_appareil: h.get("user-agent") ?? "",
+  });
+  if (error) console.error("journal d'audit", error.message);
 }
 
 Deno.serve(async (req) => {
@@ -74,26 +85,31 @@ Deno.serve(async (req) => {
 
     if (b.action === "ajouter") {
       const role = texte(b.role), agence = texte(b.agence), client = texte(b.client) || null, employe = texte(b.employe) || null;
-      await controle(req, "verifier_creation", { p_role: role, p_agence: agence, p_client: client, p_employe: employe });
+      const acteur = await controle(req, "verifier_creation", { p_role: role, p_agence: agence, p_client: client, p_employe: employe });
       // L'employé choisi est relié au compte par son email
       if (employe) await admin.from("employes").update({ email }).eq("id", employe);
       const motdepasse = provisoire();
       await creer(email, nom, motdepasse, role, { agence_id: agence, client_id: client });
+      await trace(req, acteur, "compte_cree", nom, role, agence);
       return rep({ motdepasse });
     }
     const id = texte(b.id);
-    await controle(req, "verifier_gestion", { p_user: id });
+    const acteur = await controle(req, "verifier_gestion", { p_user: id });
+    const { data: cible } = await admin.from("membres").select("nom, role, agence_id").eq("user_id", id).single();
+    const note = (action: string) => trace(req, acteur, action, cible?.nom ?? "", cible?.role ?? "", cible?.agence_id ?? null);
     if (b.action === "retirer") {
       const { data: photos } = await admin.storage.from("avatars").list(id);
       if (photos?.length) await admin.storage.from("avatars").remove(photos.map((p) => `${id}/${p.name}`));
       const { error } = await admin.auth.admin.deleteUser(id);
       if (error) throw new Refus("Le compte n'a pas pu être retiré.", 500);
+      await note("compte_retire");
       return rep({ ok: true });
     }
     if (b.action === "reinitialiser") {
       const motdepasse = provisoire();
       const { error } = await admin.auth.admin.updateUserById(id, { password: motdepasse });
       if (error) throw new Refus("Le mot de passe n'a pas pu être changé.", 500);
+      await note("mot_de_passe");
       return rep({ motdepasse });
     }
     throw new Refus("Action inconnue.");
