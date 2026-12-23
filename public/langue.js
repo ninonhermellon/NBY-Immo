@@ -2423,7 +2423,270 @@ Prévenir avant|Alert ahead
 Coût prévu|Expected cost
 N° du contrat|Contract no.
 Non comptés, car déjà en retard : ~.|Not included, already late: ~.
-~, à payer avant le # du mois|~, due before day # of the month`;
+~, à payer avant le # du mois|~, due before day # of the month
+Suivi des erreurs|Error log
+Protégez votre compte avant le ~|Protect your account before ~
+À partir de cette date, un code de votre téléphone sera demandé en plus du mot de passe.|From that date, a code from your phone will be asked for in addition to your password.
+Activer maintenant|Turn on now
+Cette année|This year
+Ce trimestre|This quarter
+7 derniers jours|Last 7 days
+Période au choix|Custom period
+Tous les agents|All agents
+~ en transaction, ~ en gestion|~ from sales, ~ from management
+sur ~ attendus, soit ~|of ~ expected, i.e. ~
+à ce jour. ~ des loyers échus sur la période|to date. ~ of the rent due in the period
+À surveiller|Watch
+Bon niveau|Good level
+Taux d'occupation|Occupancy rate
+~ à valider, ~ à payer|~ to approve, ~ to pay
+Lots gérés|Managed units
+Lots vacants|Vacant units
++# sur la période|+# in the period
+À traiter maintenant|To handle now
+# mandat arrive à échéance|# mandate is about to expire
+# mandats arrivent à échéance|# mandates are about to expire
+Dans les 30 jours|Within 30 days
+Dans les 60 jours : renouveler ou préparer le départ|Within 60 days: renew or prepare the departure
+# bail arrive à échéance|# lease is about to end
+# baux arrivent à échéance|# leases are about to end
+# commission à valider|# commission to approve
+# commissions à valider|# commissions to approve
+# locataire doit un loyer depuis plus de 60 jours|# tenant has owed rent for more than 60 days
+# locataires doivent un loyer depuis plus de 60 jours|# tenants have owed rent for more than 60 days
+Proposez un plan de paiement ou une mise en demeure|Offer a payment plan or send a formal notice
+La part de l'agent attend votre accord|The agent's share is waiting for your approval
+Agences comparées|Agencies compared
+Chiffre d'affaires de la période|Revenue for the period
+Chiffre d'affaires sur 12 mois|Revenue over 12 months
+Classement des agents|Agent ranking
+Commissions apportées sur la période|Commissions brought in during the period
+En transaction|From sales
+En gestion|From management
+Trésorerie des 3 prochains mois|Cash for the next 3 months
+Solde prévu en fin de mois|Expected balance at month end
+Voir le détail|See details
+Activité récente|Recent activity
+Bien non précisé|Property not specified
+Filtres du tableau de bord|Dashboard filters
+Effacer les filtres|Clear filters
+~. Commissions des transactions conclues et honoraires de gestion sur les loyers reçus|~. Commissions on closed sales and management fees on rent received
+~. Part encaissée des loyers dont l'échéance tombe dans la période|~. Share collected of the rent due in the period
+~. Loyers échus et non payés à ce jour|~. Rent due and unpaid to date
+Lots loués divisés par les lots gérés, en fin de période|Let units divided by managed units, at the end of the period
+~. Part des agents sur les transactions de la période|~. Agents' share of the sales in the period
+Lots sous mandat de gestion, à défaut les biens proposés en location|Units under a management mandate, otherwise properties offered to let
+~ : ~ en transaction, ~ en gestion|~: ~ from sales, ~ from management
+~ : ~ attendus, ~ encaissés|~: ~ expected, ~ collected
+~ : ~ encaissé, ~ décaissé|~: ~ collected, ~ paid out
+aucun loyer échu sur la période|no rent due in the period
+aucun loyer échu|no rent due
+sans changement sur la période|no change in the period
+Aucun chiffre d'affaires sur la période.|No revenue in the period.
+Aucune transaction sur la période.|No sale in the period.
+Aucun loyer sur six mois.|No rent over six months.
+au|to
+Biens disponibles|Available properties
+Mandats signés|Mandates signed
+Mandats actifs|Active mandates
+# mandat en cours|# active mandate
+# mandats en cours|# active mandates
+# loué, # vendu|# let, # sold
+# loués, # vendus|# let, # sold
+Prospects en cours|Current prospects
+# nouveau sur la période|# new in the period
+# nouveaux sur la période|# new in the period
+Taux de conversion|Conversion rate
+des prospects qualifiés ont signé|of qualified prospects signed
+Prospects signés divisés par les prospects qualifiés arrivés dans la période|Signed prospects divided by the qualified prospects who arrived in the period
+Baux à échéance|Leases ending
+# sous 30 jours, # sous 60 jours, # sous 90 jours|# within 30 days, # within 60 days, # within 90 days
+Du prospect à la signature|From prospect to signature
+Prospects arrivés sur la période|Prospects who arrived in the period
+Aucun nouveau prospect sur la période.|No new prospect in the period.
+Objectifs par agent|Targets by agent
+Avancement du mois en cours|Progress this month
+Aucun objectif fixé.|No target set.
+Biens par statut|Properties by status
+Aucun bien.|No property.
+Aucune donnée|No data
+à jour|up to date
+Visites de la semaine|Viewings this week
+# effectuée|# done
+# effectuées|# done
+Offres en attente|Pending offers
+aucune en attente|none pending
+Mes commissions|My commissions
+ce mois-ci : ~ prévus pour l'agence, ~ payés|this month: ~ expected for the agency, ~ paid
+~. Votre part sur les transactions de la période. Prévu : offres acceptées, pas encore conclues|~. Your share of the sales in the period. Expected: accepted offers, not closed yet
+Activité de|Activity of
+Fixer un objectif|Set a target
+~ ont signé|~ signed
+Commissions estimées|Estimated commissions
+ce mois-ci, non payées|this month, unpaid
+Commissions payées|Commissions paid
+À faire aujourd'hui (#)|To do today (#)
+# lot vacant|# vacant unit
+# lots vacants|# vacant units
+aucun lot vacant|no vacant unit
+~ de loyer perdu sur la période|~ of rent lost in the period
+Loyer perdu : jours sans locataire, au loyer du dernier bail ou au loyer demandé|Lost rent: days without a tenant, at the last lease's rent or the asking rent
+Loyers à encaisser|Rent to collect
+dans les 7 prochains jours|in the next 7 days
+Délai de relocation|Time to re-let
+en moyenne sur un an|on average over a year
+Jours entre le départ d'un locataire et l'entrée du suivant|Days between one tenant leaving and the next moving in
+Impayés par ancienneté|Unpaid rent by age
+Jours écoulés depuis l'échéance|Days since the due date
+0 à 30 jours|0 to 30 days
+31 à 60 jours|31 to 60 days
+Plus de 60 jours|Over 60 days
+Loyers attendus et encaissés|Rent expected and collected
+Trois derniers mois|Last three months
+Attendus|Expected
+Encaissés|Collected
+tous modes de paiement|all payment methods
+salaires, travaux et achats compris|including salaries, works and purchases
+Solde de caisse|Cash balance
+aucune clôture faite|no closing done
+clôturé le ~|closed on ~
+~. Espèces attendues en caisse à ce jour|~. Cash expected in the till to date
+à vérifier|to check
+À reverser aux propriétaires|To pay to owners
+~. Loyers reçus, moins les honoraires, les travaux à leur charge et les versements déjà faits|~. Rent received, less fees, works at their expense and payments already made
+reste à payer par les clients|still to be paid by clients
+Dépenses et budget|Spending and budget
+~ dépensés sur ~ en #|~ spent out of ~ in #
+Encaissements par mode de paiement|Money in by payment method
+Sur la période|In the period
+Aucun encaissement sur la période.|No money in during the period.
+Tous les loyers échus sont payés.|All rent due is paid.
+Aucune urgente|None urgent
+Les montants sont masqués.|Amounts are hidden.
+Rechercher partout|Search everywhere
+Aucun résultat. Essayez un nom, un numéro ou un quartier.|No result. Try a name, a number or a district.
+Résultats|Results
+Autres modules|Other modules
+Mes favoris|My favourites
+Trois pages au maximum, en haut du menu|Three pages at most, at the top of the menu
+Trois favoris au maximum.|Three favourites at most.
+Favoris enregistrés|Favourites saved
+Mes notifications|My notifications
+Choisir mes notifications|Choose my notifications
+Coupez ce qui ne vous concerne pas|Turn off what does not concern you
+Notifications enregistrées|Notifications saved
+Visites, relances et tâches|Viewings, reminders and tasks
+Prospects, offres et messages|Prospects, offers and messages
+Baux, plaintes et entretiens|Leases, complaints and maintenance
+Paiements, dépenses et impayés|Payments, spending and unpaid rent
+Équipe et ressources humaines|Team and human resources
+Les alertes de sécurité et les suppressions importantes arrivent toujours.|Security alerts and important deletions always come through.
+Revenir à l'ancienne présentation|Go back to the old layout
+Essayer la nouvelle présentation|Try the new layout
+Passer à la nouvelle présentation|Switch to the new layout
+Ancienne présentation|Old layout
+Nouvelle présentation|New layout
+Ancienne présentation pour cette agence|Old layout for this agency
+Nouvelle présentation pour cette agence|New layout for this agency
+Présentation de l'application|App layout
+La nouvelle présentation adapte le menu et le tableau de bord au métier de chacun. Coupez-la pour rendre l'ancienne à toute une agence. Chacun peut aussi choisir pour lui-même, dans le menu de son compte.|The new layout adapts the menu and dashboard to each person's job. Turn it off to give the old one back to a whole agency. Everyone can also choose for themselves, in their account menu.
+Copies automatiques|Automatic copies
+Copier maintenant|Copy now
+Une copie complète des fiches est faite chaque nuit et gardée 30 jours. Les photos et documents n'y sont pas : téléchargez aussi une sauvegarde de temps en temps.|A full copy of the records is made every night and kept for 30 days. Photos and documents are not included: download a backup from time to time too.
+La première copie sera faite cette nuit.|The first copy will be made tonight.
+Copie demandée. Elle sera là dans une minute.|Copy requested. It will be here in a minute.
+Espace utilisé|Space used
+Photos et documents|Photos and documents
+# Mo sur ~|# MB of ~
+en FCFA|in FCFA
+Double vérification obligatoire à partir du|Two-step verification required from
+Déconnecter mes autres appareils|Sign out my other devices
+Vos autres appareils sont déconnectés|Your other devices are signed out
+Les problèmes techniques rencontrés par les utilisateurs, sans nom ni donnée personnelle|Technical problems met by users, with no name or personal data
+Les problèmes rencontrés par les utilisateurs|Problems met by users
+Problème|Problem
+Fois|Times
+Dernière fois|Last time
+Régler|Mark as fixed
+Réglé|Fixed
+L'application fonctionne normalement sur tous les appareils.|The app is working normally on every device.
+Exporter la liste|Export the list
+# ligne, sans filtre.|# row, no filter.
+# lignes, sans filtre.|# rows, no filter.
+# ligne. Filtres : ~|# row. Filters: ~
+# lignes. Filtres : ~|# rows. Filters: ~
+Format du fichier|File format
+Pour trier et calculer|To sort and calculate
+Pour imprimer ou envoyer|To print or send
+Pour un autre logiciel|For another program
+Télécharger|Download
+# ligne exportée|# row exported
+# lignes exportées|# rows exported
+La liste est vide.|The list is empty.
+Statut de ~|Status of ~
+Logement et locataire|Home and tenant
+Loyer et durée|Rent and term
+Révision et suivi|Review and follow-up
+Révision du loyer le|Rent review on
+Bien et type de mandat|Property and mandate type
+Durée et commission|Term and commission
+Bien et client|Property and client
+Montant et validité|Amount and validity
+Suivant|Next
+Précédent|Previous
+Métier dans l'application|Job in the app
+Il règle le menu et le tableau de bord affichés. Il ne donne aucun droit de plus. Sans choix, l'application le déduit des droits.|It sets the menu and dashboard shown. It gives no extra rights. If none is chosen, the app works it out from the rights.
+Comptable et caissier|Accountant and cashier
+Administrateur système|System administrator
+Gestionnaire locatif|Rental manager
+Agent commercial|Sales agent
+Gestion locative|Rental management
+Direction|Management
+Annuler l'opération|Cancel the transaction
+Annuler l'opération ~|Cancel transaction ~
+~. L'opération reste visible, marquée comme annulée, et une opération inverse la compense. Rien n'est effacé.|~. The transaction stays visible, marked as cancelled, and a reverse transaction offsets it. Nothing is deleted.
+Raison|Reason
+Erreur de montant, paiement saisi deux fois|Wrong amount, payment entered twice
+Opération annulée|Transaction cancelled
+Opération annulée. Une contre-opération a été créée.|Transaction cancelled. A reverse transaction was created.
+Par ~, le ~. Raison : ~|By ~, on ~. Reason: ~
+Voir la contre-opération ~|See reverse transaction ~
+Voir la contre-opération|See the reverse transaction
+Contre-opération|Reverse transaction
+Écrivez la raison en quelques mots.|Give the reason in a few words.
+Extourner cette écriture|Reverse this entry
+Extourner|Reverse
+Écriture extournée|Entry reversed
+Accès refusé|Access denied
+Votre profil n'ouvre pas cette page. Si vous en avez besoin pour votre travail, demandez l'accès à la direction ou au responsable de votre agence.|Your profile does not open this page. If you need it for your work, ask management or your agency manager for access.
+Revenir au tableau de bord|Back to the dashboard
+Toujours là ?|Still there?
+Sans activité, vous serez déconnecté dans une minute pour protéger les données de l'agence.|Without activity, you will be signed out in one minute to protect the agency's data.
+Rester connecté|Stay signed in
+Protégez votre compte|Protect your account
+Votre accès ouvre l'argent ou les réglages de l'agence. Un code de votre téléphone est maintenant demandé en plus du mot de passe. Cela prend deux minutes, une seule fois.|Your access opens the agency's money or settings. A code from your phone is now asked for in addition to your password. It takes two minutes, only once.
+Activer la double vérification|Turn on two-step verification
+Un collègue a modifié cette fiche entre-temps. Vérifiez-la, puis réessayez pour garder votre saisie, ou abandonnez.|A colleague changed this record in the meantime. Check it, then try again to keep your entry, or drop it.
+Tableau|Board
+Revenus du mois|Income this month
+~ sur ~|~ of ~
+aucun bien vacant|no vacant property
+# bien vacant|# vacant property
+# biens vacants|# vacant properties
+Dernier relevé|Latest statement
+à lire ou à imprimer|to read or print
+Loyer du mois|This month's rent
+Prochain paiement|Next payment
+Paiement en retard|Late payment
+Plaintes en cours|Open complaints
+suivies par l'agence|followed by the agency
+attendu depuis le ~|due since ~
+avant le ~|before ~
+~ le mois précédent|~ the previous month
+# sous # jours, # sous # jours, # sous # jours|# within # days, # within # days, # within # days
+Supprimer le compte|Delete the account
+~ entrent, ~ sortent|~ in, ~ out
+Détail|Detail`;
 // Noms communs après un nombre
 const NB = {annonce:'announcement',annonces:'announcement',agence:'agency,agencies',agences:'agency,agencies',alerte:'alert',ancien:'former',anciens:'former',actif:'active',actifs:'active',bien:'property,properties',biens:'property,properties',locataire:'tenant',locataires:'tenant',location:'tenancy,tenancies',locations:'tenancy,tenancies',propriétaire:'owner',propriétaires:'owner',employé:'employee',employés:'employee',jour:'day',jours:'day',heure:'hour',heures:'hour',minute:'minute',minutes:'minute',mois:'month',pays:'country,countries',tâche:'task',tâches:'task',vente:'sale',ventes:'sale',visite:'viewing',visites:'viewing',client:'client',clients:'client',pièce:'room',pièces:'room',chambre:'bedroom',chambres:'bedroom','rendez-vous':'appointment',transaction:'sale',transactions:'sale',nouvelle:'new',nouvelles:'new',photo:'photo',photos:'photo','plainte ouverte':'open complaint','plaintes ouvertes':'open complaint','en retard':'overdue','mois en retard':'month overdue,months overdue','à payer':'to pay','du mois':'this month','tâches à faire':'task to do,tasks to do','tâche à faire':'task to do','employés actifs':'active employee','rendez-vous à venir':'upcoming appointment','nouvelle notification':'new notification','nouvelles notifications':'new notification','plainte à traiter':'complaint to handle','plaintes à traiter':'complaint to handle,complaints to handle','chantier en cours':'work in progress,works in progress','chantiers en cours':'work in progress,works in progress','comptes de connexion':'sign-in account','offres en attente':'pending offer','offre en attente':'pending offer','mandats actifs':'active mandate','mandat actif':'active mandate','transactions conclues':'sale completed,sales completed','transaction conclue':'sale completed','demande de visite':'viewing request','demandes de visite':'viewing request','dépense à valider':'expense to approve','dépenses à valider':'expense to approve,expenses to approve','dossiers à compléter':'incomplete file','salaires à payer':'salary to pay,salaries to pay','salaire à payer':'salary to pay','locataires à relancer':'tenant to remind,tenants to remind','locataire à relancer':'tenant to remind','candidatures en cours':'open application','journées non clôturées':'day not closed,days not closed','personnes et sociétés':'people and companies,people and companies',tantièmes:'share',ans:'year',an:'year','photo ajoutée':'photo added','photos ajoutées':'photo added,photos added',élément:'item','avis':'review','facture de fournisseur en retard':'overdue supplier invoice','factures de fournisseur en retard':'overdue supplier invoice','personne connectée en ce moment':'person online now','personnes connectées en ce moment':'person online now,people online now'};
 const D1 = new Map(), num = /\d[\d\u202f\u00a0 .,]*\d|\d/g;

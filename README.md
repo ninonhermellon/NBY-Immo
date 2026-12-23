@@ -33,6 +33,8 @@ Chaque envoi sur `main` met le site à jour sur Vercel.
 - Stage : 2 mois au minimum. CDD : 1 an au minimum. CDI : sans date de fin.
 - Un salaire payé et des travaux « Terminé » deviennent un décaissement. Les cotisations et impôts ne sont pas calculés.
 
+- Une opération de caisse ou une écriture ne se supprime plus : elle s'annule avec une raison, et une contre-opération la compense.
+
 ## Rôles
 
 | Rôle | Portée |
@@ -43,6 +45,20 @@ Chaque envoi sur `main` met le site à jour sur Vercel.
 | Client | Son espace : propriétaire (biens, revenus, travaux) ou locataire (logement, cahier de loyer, reçus, plaintes) |
 
 En dehors de la direction, seuls le comptable et le caissier écrivent dans les factures et les finances. Ces règles sont appliquées par la base (RLS), l'écran ne fait que les refléter.
+
+Deux droits s'ajoutent : **Valider** (commissions, dépenses), vérifié par la base, et **Exporter**, vérifié par l'écran seulement.
+
+Le **métier** (direction, responsable, agent, gestionnaire, comptable, administrateur) choisit le menu et le tableau de bord. Il ne donne aucun droit.
+
+La double vérification devient obligatoire pour la direction et les finances à la date fixée dans **Paramètres**. Une session sans activité se ferme après 30 minutes pour ces profils, 8 heures pour les autres.
+
+## Revenir en arrière
+
+- Une personne : menu du compte, **Revenir à l'ancienne présentation**.
+- Une agence : **Paramètres > Présentation de l'application**.
+- Le code : l'étiquette git `avant-cahiers` garde la version précédente.
+- La base : `supabase/retour/20261226090000_cahiers_retour.sql` remet les règles précédentes sans effacer de fiche.
+- Les données : une copie des fiches chaque nuit, gardée 30 jours, dans le seau privé `sauvegardes`.
 
 ## Ressources humaines
 

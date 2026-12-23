@@ -13,6 +13,22 @@ const cors = {
 const rep = (b: unknown, status = 200) => new Response(JSON.stringify(b), { status, headers: { ...cors, "Content-Type": "application/json" } });
 type Envoi = { id: number; titre: string; texte: string; lien: string; adresse: string; p256dh: string; auth: string };
 
+// Une copie complète par jour, compressée, dans un espace que seule la direction peut lire. Les copies de plus de 30 jours sont effacées.
+async function copie(secret: string) {
+  const { data, error } = await admin.rpc("copie_base", { p_secret: secret });
+  if (error) throw error;
+  if (!data) return false;
+  const texte = JSON.stringify(data), nom = `${data.jour}.json.gz`;
+  const gz = new Uint8Array(await new Response(new Blob([texte]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer());
+  const envoi = await admin.storage.from("sauvegardes").upload(nom, gz, { contentType: "application/gzip", upsert: true });
+  if (envoi.error) throw envoi.error;
+  const detail = Object.fromEntries(Object.entries(data.tables as Record<string, unknown[]>).map(([t, l]) => [t, l.length]));
+  const fin = await admin.rpc("copie_faite", { p_secret: secret, p_jour: data.jour, p_nom: nom, p_taille: gz.length, p_detail: detail });
+  if (fin.error) throw fin.error;
+  if ((fin.data ?? []).length) await admin.storage.from("sauvegardes").remove(fin.data);
+  return true;
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
@@ -50,7 +66,7 @@ Deno.serve(async (req) => {
       const par: Record<string, string[]> = {};
       for (const f of data.fichiers ?? []) (par[f.seau] ??= []).push(f.nom);
       for (const [seau, noms] of Object.entries(par)) await admin.storage.from(seau).remove(noms);
-      return rep({ envoyes });
+      return rep({ envoyes, copie: await copie(req.headers.get("x-secret") ?? "").catch((e) => { console.error("copie", e.message); return false; }) });
     }
     return rep({ erreur: "Action inconnue." }, 400);
   } catch (e) {
