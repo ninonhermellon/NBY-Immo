@@ -306,3 +306,6 @@ etprec(){ferr('');montreEtape(ETP.i-1)}
 document.addEventListener('change',async e=>{const t=e.target;if(t.dataset?.fl)return poseFiltre({[t.dataset.fl]:t.value});
   if(t.dataset?.kp){const p=by('plaintes',t.dataset.kp);if(!p)return;t.disabled=true;try{await store.up('plaintes',p.id,{statut:t.value});toast(`Plainte ${t.value.toLowerCase()}`)}catch(x){toast(why(x));draw()}return}
   if(t.dataset?.bas==='presag'){const v=t.checked?null:'classique';try{bon(await sb.from('agences').update({presentation:v}).eq('id',t.dataset.id).select('id').single());const a=by('agences',t.dataset.id);if(a)a.presentation=v;toast(t.checked?'Nouvelle présentation pour cette agence':'Ancienne présentation pour cette agence');draw()}catch(x){t.checked=!t.checked;toast(why(x))}}});
+
+// Démarrage : tous les fichiers de l'application sont chargés
+if(activation())ecran();else entrer();

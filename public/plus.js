@@ -318,4 +318,3 @@ FSX.plcf=f=>envoiF(f,async()=>{if(!PL.p)throw{txt:'Touchez la carte pour placer 
 $('dlg').addEventListener('close',()=>fermeCP());
 
 if(document.documentElement.dataset.intro)presentation(true);
-if(activation())ecran();else entrer();
