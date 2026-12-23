@@ -7,7 +7,8 @@
   const E = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])), sans = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const svg = d => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`, G = svg('M15 6l-6 6 6 6'), R = svg('M9 6l6 6-6 6'), OK = svg('M5 12.500l4.500 4.500L19 7.500'), X = svg('M6 6l12 12M18 6L6 18'), LOUPE = svg('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M16 16l4.500 4.500');
   const p2 = n => String(n).padStart(2, '0'), iso = (a, m, j) => { const d = new Date(a, m, j); return `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}`; };
-  const MOIS = [...Array(12)].map((_, i) => new Date(2026, i, 1).toLocaleDateString('fr', { month: 'long' })), COURT = [...Array(12)].map((_, i) => new Date(2026, i, 1).toLocaleDateString('fr', { month: 'short' }));
+  const LG = (() => { try { return localStorage.getItem('nby-langue') === 'en' ? 'en-GB' : 'fr' } catch { return 'fr' } })();
+  const MOIS = [...Array(12)].map((_, i) => new Date(2026, i, 1).toLocaleDateString(LG, { month: 'long' })), COURT = [...Array(12)].map((_, i) => new Date(2026, i, 1).toLocaleDateString(LG, { month: 'short' }));
   const maj = s => s[0].toUpperCase() + s.slice(1), auj = () => { const d = new Date(); return iso(d.getFullYear(), d.getMonth(), d.getDate()); };
   let pop = null, champ = null, vue = null, fin = D.documentElement;
 
@@ -37,7 +38,7 @@
   const tete = t => `<div class="zpt"><b>${E(t)}</b><button type="button" class="zpx" data-p="x" aria-label="Fermer">${X}</button></div>`;
   function liste(c) {
     const o = [...c.options];
-    return `${tete(nom(c))}${o.length > 9 ? `<label class="zpq">${LOUPE}<input type="text" autocomplete="off" placeholder="Rechercher" aria-label="Rechercher dans la liste"></label>` : ''}<div class="zpl" role="listbox" aria-label="${E(nom(c))}">${o.map((x, i) => `<button type="button" role="option" tabindex="-1" data-p="o" data-i="${i}" aria-selected="${x.selected}" class="${x.value === '' ? 'vd' : ''}" ${x.disabled ? 'disabled' : ''}><span>${E(x.textContent)}</span>${x.selected ? OK : ''}</button>`).join('')}<p class="zpn" hidden>Aucun résultat</p></div>`;
+    return `${tete(nom(c))}${o.length > 9 ? `<label class="zpq">${LOUPE}<input type="text" autocomplete="off" placeholder="Rechercher" aria-label="Rechercher dans la liste"></label>` : ''}<div class="zpl" role="listbox" aria-label="${E(nom(c))}">${o.map((x, i) => `<button type="button" role="option" tabindex="-1" data-p="o" data-i="${i}" aria-selected="${x.selected}" class="${x.value === '' ? 'vd' : ''}" ${x.disabled ? 'disabled' : ''}>${/^[A-Z]{2}$/.test(x.dataset.f || '') ? `<img class="drap" src="flags/${x.dataset.f.toLowerCase()}.svg" alt="" width="24" height="18">` : ''}<span>${E(x.textContent)}</span>${x.selected ? OK : ''}</button>`).join('')}<p class="zpn" hidden>Aucun résultat</p></div>`;
   }
   const hors = (c, v) => c.min && v < c.min.slice(0, v.length) || c.max && v > c.max.slice(0, v.length);
   function calendrier(c) {

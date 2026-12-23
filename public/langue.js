@@ -1,0 +1,1843 @@
+/* ---------- Anglais : l'écran est traduit au moment de l'affichage. Les documents imprimés et les textes saisis restent tels quels. ---------- */
+(() => {
+if (langue() !== 'en') return;
+const TX = `/ mois|/ month
+# % de l'objectif, # % du mois écoulé|#% of target, #% of the month elapsed
+# % de moins|#% less
+# % des contacts|#% of contacts
+# % du prévu|#% of budget
+# bien à placer : ouvrez sa fiche, puis « Emplacement ».|# property to place: open it, then "Location".
+# biens à placer : ouvrez sa fiche, puis « Emplacement ».|# properties to place: open one, then "Location".
+# et plus|# or more
+5 et plus|5 or more
+# sur #|# of #
+#, à améliorer|#, needs work
+#, bon|#, good
+#, excellent|#, excellent
+#, insuffisant|#, poor
+#, satisfaisant|#, satisfactory
++ Nouveau client|+ New client
++ Nouveau copropriétaire|+ New co-owner
++ Nouveau locataire|+ New tenant
++ Nouveau propriétaire|+ New owner
+À améliorer|Needs work
+À appliquer|To apply
+à ce jour|to date
+À clôturer|To close
+À compléter|Incomplete
+À confirmer|To confirm
+À déduire du salaire de|Deduct from the salary of
+À déposer|To file
+À déposer avant le|File before
+À distance|Remote
+À faire|To do
+En cours|In progress
+À jour|Up to date
+À l'agence|At the agency
+À l'entrée et à la sortie, avec photos et signatures|At move-in and move-out, with photos and signatures
+À l'instant|Just now
+À la charge de|Paid by
+À louer|For rent
+à louer|for rent
+À moitié signé|Half signed
+À partir du|From
+À payer|To pay
+À payer avant le|Due by
+À préciser|Not specified
+À préparer|To prepare
+À propos|About
+À qui ?|To whom?
+À racheter|To restock
+À rafraîchir|Needs refreshing
+À recouvrer|To collect
+À relancer|To follow up
+À relancer aujourd'hui|To follow up today
+À renouveler|To renew
+À rénover|To renovate
+À signer|To sign
+À traiter|To handle
+A trouvé ailleurs|Found elsewhere
+À valider par votre comptable|To be checked by your accountant
+À vendre|For sale
+à vendre|for sale
+À venir|Upcoming
+Abîmé|Damaged
+Absence|Absence
+Absence enregistrée|Absence saved
+Absence injustifiée|Unexcused absence
+Absence justifiée|Excused absence
+Absent|Absent
+Absents aujourd'hui|Absent today
+Accepté|Accepted
+Acceptée|Accepted
+Accès|Access
+Accord de la direction au-dessus de|Management approval required above
+Accordée|Approved
+Accordées|Approved
+Accorder|Approve
+Accords|Approvals
+Accueil|Home
+Achat|Purchase
+Acheter|Buy
+Achat enregistré|Purchase saved
+Achats|Purchases
+Acquis en #|Earned in #
+Actif|Active
+Actions|Actions
+Activer|Turn on
+Activée|On
+Désactivée|Off
+Activité|Activity
+Activité des agents|Agent activity
+Adresse|Address
+Adresse du bien|Property address
+Adresse IP|IP address
+Affectation|Assignment
+Affichage|Display
+Afficher le mot de passe|Show password
+Afficher les montants|Show amounts
+Afficher plus|Show more
+Agence|Agency
+Agence d'arrivée|Receiving agency
+Agence de départ|Sending agency
+Agence enregistrée|Agency saved
+Agences|Agencies
+Agences au Congo|Agencies in Congo
+Agenda|Calendar
+Agent|Agent
+Agent à attribuer|Agent to assign
+Agent immobilier|Estate agent
+Responsable d'agence|Agency manager
+Agents|Agents
+Agents affectés|Assigned agents
+Agrément|Licence
+Agrément agent immobilier|Estate agent licence
+Aide|Help
+Ajouté à vos favoris sur cet appareil|Added to your favourites on this device
+Ajouter|Add
+Ajouter des photos|Add photos
+Ajouter des travaux|Add works
+Ajouter du matériel|Add equipment
+Ajouter les documents et les photos (fichier plus lourd)|Include documents and photos (larger file)
+Ajouter un achat|Add a purchase
+Ajouter un article|Add an item
+Ajouter un bien|Add a property
+Ajouter un chiffre|Add a figure
+Ajouter un client|Add a client
+Ajouter un deuxième téléphone|Add a second phone
+Ajouter un employé|Add an employee
+Ajouter un fichier|Add a file
+Ajouter un fournisseur|Add a supplier
+Ajouter un jour férié|Add a public holiday
+Ajouter un mandat|Add a mandate
+Ajouter un numéro|Add a number
+Ajouter un service|Add a service
+Ajouter une clé|Add a key
+Ajouter une copropriété|Add a condominium
+Ajouter une écriture|Add an entry
+Ajouter une ligne|Add a line
+Ajouter une location|Add a tenancy
+Ajouter une offre|Add an offer
+Ajouter une photo|Add a photo
+Ajouter une pièce|Add a room
+Ajouter une tâche pour aujourd'hui|Add a task for today
+Ajouter une vente|Add a sale
+Ajoutez au moins une ligne avec un prix.|Add at least one line with a price.
+Ajoutez l'immeuble, puis ses lots avec leurs tantièmes.|Add the building, then its units with their shares.
+Ajoutez son contrat|Add their contract
+Ajoutez une deuxième agence dans Paramètres pour faire un transfert.|Add a second agency in Settings to make a transfer.
+Ajoutez vos agents pour leur affecter des biens.|Add your agents to assign properties to them.
+Ajoutez votre premier bien : le tableau de bord se remplit au fil de vos fiches, visites et ventes.|Add your first property: the dashboard fills up as you add records, viewings and sales.
+Ajouts|Additions
+Alerte sans contact après (jours)|No-contact alert after (days)
+Alertes|Alerts
+Ancien poste|Previous position
+Ancienne agence|Previous agency
+Année|Year
+Année de création|Year founded
+Années d’expérience|Years of experience
+Annonce|Listing
+Annonce en ligne|Online listing
+Annonces|Listings
+Annonces en ligne|Online listings
+Annuelle|Yearly
+Annulé|Cancelled
+Annulée|Cancelled
+Annuler|Undo
+Annuler l'accord|Cancel approval
+Annuler la facture|Cancel invoice
+Aperçu|Preview
+Appareil inconnu|Unknown device
+Apparence|Appearance
+Appartement|Apartment
+Appartements|Apartments
+Appel de charges|Service charge call
+Appel reçu|Incoming call
+Appel supprimé|Charge call deleted
+Appeler|Call
+Appeler des charges|Call service charges
+Approuver|Approve
+Approuvé|Approved
+Argent|Money
+Argent de la copropriété|Condominium funds
+Argent, employés, matériel et clients d'une agence à l'autre|Money, employees, equipment and clients from one agency to another
+Arrondissement|District
+Article|Item
+Article de stock|Stock item
+Article enregistré|Item saved
+Article ou clé|Item or key
+Articles|Items
+Assurance|Insurance
+Assurances|Insurance
+Atteinte des objectifs|Target achievement
+Attestation de travail|Employment certificate
+Attestation obtenue|Certificate obtained
+Attribuer|Assign
+Au|To
+au total|in total
+Au-dessus du montant fixé, la direction donne son accord avant le paiement|Above the set amount, management approves before payment
+Aucun|None
+Aucune|None
+Aucun achat|No purchases
+Aucun agent affecté.|No agent assigned.
+Aucun article|No items
+aucun bien|no property
+aucune agence|no agency
+Aucun bien|No property
+Aucun bien à louer|Nothing to rent
+Aucun bien disponible ne correspond pour le moment.|No available property matches right now.
+Aucun bien en ligne pour le moment|No property online right now
+Aucun bien ne correspond. Élargissez la recherche.|No property matches. Widen your search.
+Aucun changement depuis l'embauche.|No change since hiring.
+Aucun compte|No account
+Aucun échange noté|No contact logged
+Aucun employé|No employee
+Aucun état des lieux|No inspection
+Aucun fournisseur|No supplier
+Aucun locataire dans ce bien.|No tenant in this property.
+Aucun logement occupé. Ajoutez un locataire par logement.|No unit occupied. Add one tenant per unit.
+Aucun loyer en retard.|No overdue rent.
+Aucun mandat|No mandate
+Aucun mandat enregistré pour ce bien.|No mandate saved for this property.
+Aucun matériel|No equipment
+Aucun matériel.|No equipment.
+Aucun montant n'est fixé|No amount set
+Aucun paiement reçu.|No payment received.
+Aucun paiement.|No payment.
+Aucun pays trouvé.|No country found.
+Aucun rendez-vous ici|No appointment here
+Aucun résultat|No results
+Aucun transfert|No transfers
+Aucune absence enregistrée.|No absence recorded.
+Aucune action trouvée|No action found
+Aucune alerte.|No alerts.
+Aucune avance.|No advances.
+Aucune caution n'est notée sur cette location.|No deposit is recorded for this tenancy.
+Aucune caution n'est versée.|No deposit paid.
+Aucune clé|No keys
+Aucune clôture|No closings
+Aucune clôture pour le moment.|No closings yet.
+Aucune clôture pour le moment. Une clôture vérifie toutes les opérations jusqu'à sa date.|No closings yet. A closing checks every transaction up to its date.
+Aucune copropriété|No condominium
+Aucune écriture manuelle|No manual entries
+Aucune écriture pour cette année.|No entries for this year.
+Aucune évaluation.|No reviews.
+Aucune formation.|No training.
+Aucune image n'a pu être lue. Essayez des fichiers JPEG ou PNG.|No image could be read. Try JPEG or PNG files.
+Aucune location enregistrée|No tenancies
+Aucune notification|No notifications
+Aucune offre|No offers
+Aucune offre reçue.|No offer received.
+Aucune offre.|No offers.
+Aucune opération.|No transactions.
+Aucune photo|No photos
+Aucune plainte|No complaints
+Aucune plainte ni travaux sur vos biens.|No complaints or works on your properties.
+Aucune relance pour le moment.|No reminders yet.
+Aucune relance prévue.|No follow-up planned.
+Aucune sauvegarde pour le moment|No backup yet
+Aucune transaction ce mois-ci|No sales this month
+Aucune transaction enregistrée|No sales recorded
+Aucuns travaux|No works
+auj.|today
+Aujourd'hui|Today
+Hier|Yesterday
+Demain|Tomorrow
+Automatismes|Automations
+Autorisez-les dans les réglages du navigateur ou du téléphone, puis revenez ici.|Allow them in your browser or phone settings, then come back here.
+Autre|Other
+Autre encaissement|Other income
+Autres biens disponibles|Other available properties
+Autres impôts et taxes|Other taxes
+Avance supprimée|Advance deleted
+Avance sur salaire|Salary advance
+Avance versée|Advance paid
+Avancement|Progress
+Avances sur salaire|Salary advances
+Avec écart|With a difference
+Avec ou sans ses biens|With or without their properties
+Avertissement|Warning
+Bail, mandat, quittance et reçu : chaque pays peut avoir ses propres textes.|Lease, mandate, rent receipt and receipt: each country can have its own wording.
+Bailleur|Landlord
+Balance|Trial balance
+Banque|Bank
+Base de calcul|Calculation base
+Basse|Low
+Haute|High
+Normale|Normal
+Bien|Property
+Bon état|Good condition
+Neuf|New
+Bien concerné|Property concerned
+Bien du catalogue|Catalogue property
+Bien enregistré|Property saved
+Bien occupé|Occupied property
+Bien placé sur la carte|Property placed on the map
+Bien plus disponible|Property no longer available
+Bien publié|Property published
+Bien qui intéresse|Property of interest
+Bien retiré de la page publique|Property removed from the public page
+Biens|Properties
+Biens actifs par type|Active properties by type
+Biens affectés|Assigned properties
+Biens en ligne|Properties online
+Biens immobiliers|Properties
+Biens les plus demandés|Most requested properties
+Biens loués|Properties let
+Biens possédés|Properties owned
+Biens qui correspondent|Matching properties
+Biens qui lui sont affectés, clients, visites et messages.|Properties assigned to them, clients, viewings and messages.
+Biens visibles|Visible properties
+Biens, clients, visites et ventes réunis au même endroit, au bureau comme sur le terrain.|Properties, clients, viewings and sales in one place, in the office and in the field.
+Bilan|Balance sheet
+Bilan et résultat|Balance sheet and profit or loss
+Billets et pièces|Notes and coins
+Blâme|Reprimand
+Bon|Good
+Bon de commande|Purchase order
+Bon de sortie|Issue slip
+Bonjour|Hello
+Brouillon|Draft
+Budget|Budget
+Budget enregistré|Budget saved
+Budget insuffisant|Budget too low
+Budget maximum|Maximum budget
+Budgets|Budgets
+Budgets et rapports|Budgets and reports
+Bulletin de paie|Payslip
+Bureau|Office
+Cadre légal et mandats|Legal framework and mandates
+Cahier de loyer|Rent book
+Cahier de loyer depuis le|Rent book since
+Caisse|Cash
+Caisse à clôturer|Cash to close
+Caisse clôturée|Cash closed
+Caisse juste|Cash balanced
+Calculé sur|Calculated on
+Canal|Channel
+Candidature|Application
+Candidature enregistrée|Application saved
+Candidature spontanée|Unsolicited application
+Capital|Share capital
+Carrière|Career
+Carrières|Careers
+Carte|Map
+Carte des biens|Property map
+Carte SIM|SIM card
+Caution|Deposit
+Cautions reçues des locataires|Deposits received from tenants
+Ce code n'est pas le bon ou a expiré. Attendez le suivant.|This code is wrong or has expired. Wait for the next one.
+Ce CV n'a pas pu être ouvert.|This CV could not be opened.
+Ce document n'a pas pu être ouvert.|This document could not be opened.
+Ce dossier n'est pas visible avec votre compte.|This file is not visible with your account.
+Ce fichier dépasse # Mo.|This file is larger than # MB.
+Ce locataire est à jour.|This tenant is up to date.
+Ce locataire n'a pas d'email. Complétez sa fiche ou choisissez un autre moyen.|This tenant has no email. Complete their record or choose another way.
+Ce locataire n'a pas de numéro de téléphone. Complétez sa fiche ou choisissez un autre moyen.|This tenant has no phone number. Complete their record or choose another way.
+Ce mois de loyer a déjà une facture.|This month's rent already has an invoice.
+Ce navigateur ne sait pas les recevoir. Essayez avec Chrome, Edge ou Safari.|This browser cannot receive them. Try Chrome, Edge or Safari.
+Ce pays est déjà dans la liste.|This country is already in the list.
+Ce que contient le fichier|What the file contains
+Ce que vous achetez|What you are buying
+Ce qui était prévu, ce qui est fait|What was planned, what was done
+Ce salaire se paie depuis la page Finances.|This salary is paid from the Finances page.
+Ce téléphone n'a pas pu être retiré. Reconnectez-vous puis réessayez.|This phone could not be removed. Sign in again, then retry.
+Célibataire|Single
+Certificat de travail|Certificate of employment
+Ces travaux se terminent depuis la page Plaintes et travaux.|Complete these works from the Complaints and works page.
+Cet achat est déjà payé.|This purchase is already paid.
+Cet appareil ne donne pas sa position.|This device does not share its location.
+Cet appareil ne peut pas garder la saisie hors connexion. Notez-la et réessayez avec du réseau.|This device cannot keep offline entries. Write it down and try again with a connection.
+Cette avance se verse depuis les Ressources humaines.|This advance is paid from Human resources.
+Cette image n'a pas pu être lue. Essayez un fichier JPEG ou PNG.|This image could not be read. Try a JPEG or PNG file.
+Cette information est déjà enregistrée.|This information is already saved.
+Ceux affectés|Assigned ones
+Changement appliqué|Change applied
+Changement de poste|Change of position
+Changement enregistré|Change saved
+Changer|Change
+Changer de pays|Switch country
+Changer la photo|Change photo
+Changer le montant|Change amount
+Changez la recherche ou les filtres.|Change your search or filters.
+Chaque bien garde son propriétaire, ses locataires, ses agents et ses documents.|Each property keeps its owner, tenants, agents and documents.
+Chaque bien suivi de près|Every property closely tracked
+Chaque changement de prix, de statut et de commission|Every price, status and commission change
+Chaque mois, ce qui est dû et ce qui est payé|Each month, what is due and what is paid
+Chargé de visites|Viewing agent
+Chargement|Loading
+Chargement…|Loading…
+Charges appelées|Charges called
+Charges de copropriété|Condominium charges
+Charges diverses|Miscellaneous expenses
+Charges réparties entre les lots|Charges shared between units
+Charges sociales|Social contributions
+Chèque|Cheque
+Cherchez par quartier et par budget|Search by area and budget
+Chiffre d'affaires|Turnover
+Chiffres clés|Key figures
+Choisir|Choose
+Choisir un bien|Choose a property
+Choisir un pays|Choose a country
+Choisir une photo|Choose a photo
+Choisissez au moins un bien.|Choose at least one property.
+Choisissez au moins un employé.|Choose at least one employee.
+Choisissez deux agences différentes.|Choose two different agencies.
+Choisissez deux comptes différents.|Choose two different accounts.
+Choisissez un fichier PDF, Word ou image.|Choose a PDF, Word or image file.
+Choisissez un mot de passe différent.|Choose a different password.
+Choisissez un pays.|Choose a country.
+Choisissez une fiche.|Choose a record.
+Civilité|Title
+Clair|Light
+Clé enregistrée|Key saved
+Clé remise|Key handed over
+Clé rendue|Key returned
+Clés|Keys
+Clés du bureau|Office keys
+Clés remises|Keys handed over
+Client|Client
+Client enregistré|Client saved
+Client ou bénéficiaire|Client or payee
+Clients|Clients
+Clients intéressés|Interested clients
+Clôture|Closing
+Clôture de caisse|Cash closing
+Clôture du|Closing of
+Clôture supprimée|Closing deleted
+Clôturer jusqu'au|Close up to
+Clôturer la caisse|Close the cash
+CNSS, impôts et taxes, avec leurs échéances|Social security and taxes, with due dates
+Colonnes|Columns
+Combien de contacts vont jusqu'à la signature|How many contacts reach signing
+Commande annulée|Order cancelled
+Commande enregistrée|Order saved
+Comme l'appareil|Same as device
+Commercial|Sales
+Commission|Commission
+Commission (%)|Commission (%)
+Commission agent|Agent commission
+Commission de l'agence|Agency commission
+Commission estimée|Estimated commission
+Commission moyenne|Average commission
+Commission payée|Commission paid
+Commission payée le|Commission paid on
+Commission sur vente|Sales commission
+Commission validée|Commission approved
+Commissions|Commissions
+Commissions des agents|Agent commissions
+commissions du mois|commissions this month
+Commissions et honoraires|Commissions and fees
+Commissions par mois|Commissions by month
+Comparer les agences|Compare agencies
+Comparer les pays|Compare countries
+Comparez l'argent compté avec ce que dit l'application|Compare the cash counted with what the app says
+Compta|Accounts
+Comptabilité|Accounting
+Compte|Account
+Compté|Counted
+Compte bancaire ou mobile money|Bank or mobile money account
+Compte rendu|Report
+Compte rendu de visite|Viewing report
+Compte rendu enregistré|Report saved
+Compter les billets|Count the notes
+Compter les billets et les pièces|Count notes and coins
+Comptes et mots de passe|Accounts and passwords
+Compteurs|Meters
+Comptez chaque compte en fin de journée, puis clôturez.|Count each account at the end of the day, then close.
+Conclue|Completed
+Conditions|Terms
+Conditions particulières|Special terms
+Confirmer|Confirm
+Confirmée|Confirmed
+Congé annuel|Annual leave
+Congé approuvé|Leave approved
+Congés|Leave
+Congés annuels par employé (jours ouvrables)|Annual leave per employee (working days)
+Congés et absences|Leave and absences
+Congés reportés de l'an dernier|Leave carried over from last year
+Congés, évaluations et recrutement|Leave, reviews and recruitment
+Connecté|Online
+Connexion|Sign-in
+Connexion impossible. Réessayez dans un instant.|Sign-in failed. Try again in a moment.
+Connexions|Sign-ins
+Contacts|Contacts
+Continuer|Continue
+Contrat|Contract
+Contrat à ajouter plus tard|Contract to add later
+Contrat de bail|Lease
+Contrat de travail|Employment contract
+Contrat enregistré|Contract saved
+Contrat signé|Contract signed
+Contrat terminé|Contract ended
+Contrats|Contracts
+Contrats à échéance|Contracts ending
+Contre-offre|Counter-offer
+Contrôle|Control
+Contrôle tout, dans toutes les agences, sauf les comptes Super Administrateur.|Controls everything in every agency, except Super Administrator accounts.
+Contrôle tout, dans toutes les agences.|Controls everything in every agency.
+Contrôle toutes les agences de son pays.|Controls every agency in their country.
+Contrôle uniquement son agence et ce qui y est rattaché.|Controls only their agency and what belongs to it.
+Copie|Copy
+Copie impossible sur cet appareil.|Copying is not possible on this device.
+Copier|Copy
+Copiée|Copied
+Copier le lien|Copy link
+Copiez ce lien :|Copy this link:
+Copro|Condo
+Copropriétaire|Co-owner
+Copropriété|Condominium
+Copropriété enregistrée|Condominium saved
+Corbeille|Recycle bin
+Corbeille vidée|Recycle bin emptied
+Correspond|Match
+Correspond à # %|#% match
+Corriger|Correct
+Corriger le solde dans Finances|Correct the balance in Finances
+Cotisation, part de l'employeur|Contribution, employer share
+Cotisation, part du salarié|Contribution, employee share
+Coût|Cost
+Crédit|Credit
+Créer|Create
+Créer la facture|Create the invoice
+Créer la location|Create the tenancy
+Créer le devis|Create the quote
+Créer les factures de loyer chaque #er du mois|Create rent invoices on the #st of each month
+Créer mon compte|Create my account
+Créer son accès|Create their access
+Créez le compte du responsable avec votre code à usage unique.|Create the manager account with your one-time code.
+D'après vos transactions enregistrées|Based on your recorded sales
+Dans l'application|In the app
+dans les # jours|within # days
+Dans Safari : Partager, puis « Sur l'écran d'accueil ». Ouvrez-la depuis cette icône pour recevoir les notifications.|In Safari: Share, then "Add to Home Screen". Open it from that icon to receive notifications.
+Ajoutez d'abord l'application à l'écran d'accueil|First add the app to your home screen
+Date|Date
+Date d'embauche|Hire date
+Date d'entrée|Move-in date
+Date d'entretien|Interview date
+Date de naissance|Date of birth
+Date de signature|Signing date
+Date de sortie|Move-out date
+Date du jour|Today's date
+Date limite|Deadline
+Date passée|Date passed
+Date souhaitée|Preferred date
+De|From
+De caisse à caisse|From cash to cash
+Débit|Debit
+Débit #, crédit #|Debit #, credit #
+Début|Start
+Déjà payé|Already paid
+Déjà versé par l'agence|Already paid by the agency
+Demande annulée|Request cancelled
+Demande classée|Request closed
+Demande de dépense|Expense request
+Demande de prix|Price request
+Demande envoyée|Request sent
+Demande envoyée à la direction|Request sent to management
+Demandé par|Requested by
+Demande refusée|Request refused
+Demande retirée|Request withdrawn
+Demander|Request
+Demander l'accord de la direction|Ask management for approval
+Demander un accord|Ask for approval
+Demander un congé|Request leave
+Demander un retour après la visite|Ask for feedback after the viewing
+Demander une visite|Request a viewing
+Demandes de congé|Leave requests
+Demandes de visite|Viewing requests
+Demandez les taux de taxe et de cotisation à un comptable du pays. Laissez vide ce que vous ne savez pas encore.|Ask an accountant in the country for tax and contribution rates. Leave blank what you do not know yet.
+Demandez les taux et la date limite à la CNSS ou à votre comptable, puis|Ask social security or your accountant for the rates and deadline, then
+Demandez un prix, commandez, puis suivez ce qui reste à payer.|Request a price, order, then track what remains to be paid.
+Demi-journée|Half day
+Départ|Departure
+Dépense|Expense
+Dépenses|Expenses
+Dépense accordée|Expense approved
+Dépense de copropriété|Condominium expense
+Dépenses à valider|Expenses to approve
+Dépenses et paiements|Expenses and payments
+Déplacez de l'argent, un employé, du matériel ou un client sans rien ressaisir.|Move money, an employee, equipment or a client without retyping anything.
+Déposée|Filed
+Déposée le|Filed on
+Déposer|File
+Déposer une plainte|File a complaint
+Depuis le|Since
+Dernier échange hier|Last contact yesterday
+Échange aujourd'hui|Contact today
+Dernier échange il y a # jours|Last contact # days ago
+Dernier mois|Last month
+Dernière relance|Last reminder
+Dernières factures|Latest invoices
+Derniers échanges|Latest contacts
+Des opérations des jours passés ne sont pas contrôlées|Some past transactions have not been checked
+Description|Description
+Désignation|Item
+Dessin de la signature|Signature drawing
+Détails|Details
+Dettes à payer|Payables
+Devis|Quote
+Devis enregistré|Quote saved
+Devis et commandes en cours|Open quotes and orders
+Devis ou facture du fournisseur|Supplier quote or invoice
+Devis, bons de commande et dettes à payer|Quotes, purchase orders and payables
+Dimensions|Dimensions
+Directeur général|Managing Director
+Directeur pays|Country Director
+Directeur Général|Managing Director
+Administrateur|Administrator
+Gestionnaire|Property manager
+Comptable|Accountant
+Caissier|Cashier
+Discipline|Discipline
+Discipline et félicitations|Discipline and commendations
+Disponible|Available
+Disponibles|Available
+Dites pourquoi vous supprimez cette fiche, puis touchez de nouveau Supprimer.|Say why you are deleting this record, then tap Delete again.
+Divorcé(e)|Divorced
+Dix caractères au minimum pour le mot de passe.|At least ten characters for the password.
+Dix caractères au minimum.|At least ten characters.
+Document|Document
+Document ajouté|Document added
+Document mis à la corbeille|Document moved to the recycle bin
+Documents|Documents
+Données d'exemple|Sample data
+Donnez un repère à chaque trousseau et notez qui le prend.|Give each key set a label and note who takes it.
+Dont chambres|Bedrooms included
+Dont en retard|Of which overdue
+Dont part de l'employeur|Employer share included
+Dossier complet|Complete file
+Dossier créé|File created
+Dossier du personnel|Staff file
+Dossier enregistré|File saved
+Dossiers|Files
+Dossiers, contrats et salaires|Files, contracts and salaries
+Double vérification|Two-step verification
+Double vérification retirée|Two-step verification removed
+Double vérification activée|Two-step verification on
+Retirer la double vérification|Remove two-step verification
+Du|From
+Du stock à l'autre stock|From stock to stock
+Durée|Duration
+Durée en jours|Duration in days
+Eau|Water
+Eau et électricité|Water and electricity
+Écart|Difference
+Écarts compensés|Differences offset
+Échange|Contact
+Échange enregistré|Contact saved
+Échéance|Due date
+Échéance dépassée ou dans les # jours|Overdue or due within # days
+Écriture|Entry
+Écriture comptable|Accounting entry
+Écriture enregistrée|Entry saved
+Écritures manuelles|Manual entries
+Écrivez le message.|Write the message.
+Écrivez le texte du document.|Write the document text.
+Écrivez le texte du document. Touchez un mot ci-dessous pour l'insérer : il sera remplacé par la vraie valeur. Une ligne qui commence par # devient un titre.|Write the document text. Tap a word below to insert it: it will be replaced by the real value. A line starting with # becomes a heading.
+Effacer|Erase
+Effacer les exemples|Delete sample data
+Effectif par agence|Headcount by agency
+Électricité|Electricity
+Email ou mot de passe incorrect.|Wrong email or password.
+Email professionnel|Work email
+Email reçu|Email received
+Embauche|Hiring
+Embauché|Hired
+Emplacement|Location
+Employé|Employee
+Employé enregistré|Employee saved
+Employés|Employees
+Employés actifs|Active employees
+en %|in %
+En agence|At the agency
+En attente|Pending
+en attente de réponse|awaiting reply
+En avance|Ahead
+En baisse|Down
+en baisse de # %|down #%
+en hausse de # %|up #%
+En construction|Under construction
+en jours|in days
+en m|in m
+en m²|in m²
+En mission|On assignment
+En plus du mot de passe, un code de votre téléphone est demandé à la connexion. Même avec votre mot de passe, personne ne peut entrer.|Besides your password, a code from your phone is requested at sign-in. Even with your password, nobody else can get in.
+En retard|Overdue
+En sa possession|In their possession
+En stock|In stock
+Encaissé|Collected
+Encaissé ce mois-ci|Collected this month
+Encaissement|Receipt
+Décaissement|Payment out
+Encaissements|Receipts
+Décaissements|Payments out
+Encaissements, reçus et factures, avec le solde toujours sous les yeux.|Receipts and invoices, with the balance always in sight.
+Encaisser|Receive money
+Décaisser|Pay out
+Enregistrement impossible. Vérifiez votre connexion et réessayez.|Could not save. Check your connection and try again.
+Enregistrement…|Saving…
+Enregistrer|Save
+Enregistrer la vente|Record the sale
+Enregistrer le budget|Save the budget
+Enregistrer ma recherche|Save my search
+Enregistrer une vente|Record a sale
+Enregistrer le versement|Record the payment
+Enregistrez avant de signer. Toute modification annule la signature.|Save before signing. Any change cancels the signature.
+Enregistrez les entreprises et artisans qui travaillent pour l'agence.|Save the companies and tradespeople who work for the agency.
+Enregistrez une vente ou une location pour voir vos commissions mois par mois.|Record a sale or a letting to see your commissions month by month.
+Enregistrez vos modifications avant de signer.|Save your changes before signing.
+Enregistrez votre recherche : l'agence vous préviendra.|Save your search: the agency will let you know.
+Entrée|Entry
+Entrée enregistrée|Entry saved
+Entrées et sorties|In and out
+Entretien et réparations|Maintenance and repairs
+Entrez les six chiffres.|Enter the six digits.
+Envoi des photos…|Sending photos…
+Envoi du document…|Sending document…
+Envoyer|Send
+Envoyé|Sent
+Envoyée|Sent
+Envoyer et noter la relance|Send and log the reminder
+Envoyer la demande|Send the request
+Envoyer par WhatsApp|Send by WhatsApp
+Envoyer sur WhatsApp|Send on WhatsApp
+Envoyés|Sent
+Équipe|Team
+Équipe commerciale|Sales team
+Espèces|Cash
+Espèces en caisse|Cash in hand
+Esprit d'équipe|Team spirit
+Étape|Stage
+Étape de carrière|Career step
+Étapes|Stages
+État|Condition
+État des lieux|Inspection
+État des lieux créé|Inspection created
+État des lieux enregistré|Inspection saved
+État des lieux supprimé|Inspection deleted
+États|Statements
+États des lieux|Inspections
+Étiquette|Label
+Évaluation|Review
+Évaluation enregistrée|Review saved
+Évaluations|Reviews
+Événement familial|Family event
+Excellent|Excellent
+Exclusif|Exclusive
+Expirée|Expired
+Explication de l'écart|Explanation of the difference
+Expliquez l'écart en quelques mots.|Explain the difference in a few words.
+Expliquez le refus en quelques mots.|Explain the refusal in a few words.
+Expliquez votre réponse en quelques mots.|Explain your answer in a few words.
+Exporter|Export
+Exports|Exports
+Facturé à|Billed to
+Facture|Invoice
+Facture enregistrée|Invoice saved
+Facture payée|Invoice paid
+Facture supprimée|Invoice deleted
+Factures|Invoices
+Factures et caisse. Voit les salaires sans les modifier.|Invoices and cash. Sees salaries without changing them.
+Factures et devis|Invoices and quotes
+Factures et reçus|Invoices and receipts
+Factures, finances, contrats et salaires. Voit les biens et les locations.|Invoices, finances, contracts and salaries. Sees properties and tenancies.
+Facultatif. Votre raison sera notée dans le journal d'audit.|Optional. Your reason will be written in the audit log.
+Faible|Weak
+Moyen|Average
+Fort|Strong
+Faire un état des lieux|Do an inspection
+Faite|Done
+Faite par|Done by
+Faite, prévue le|Done, planned for
+Faites|Done
+Faites relire chaque texte par un notaire ou un juriste du pays avant de l'utiliser.|Have each text checked by a notary or lawyer in the country before using it.
+Famille|Family
+Favori|Favourite
+Favoris|Favourites
+Fermé|Closed
+Fermer|Close
+Fermer le message|Close message
+Feuille enregistrée|Sheet saved
+Fiche à compléter|Incomplete record
+Fiche d'exemple|Sample record
+Fiche effacée pour toujours|Record erased for good
+Fiche restaurée|Record restored
+Fiche supprimée|Record deleted
+Filtre|Filter
+Filtres|Filters
+Filtrer|Filter
+Fin|End
+Fin d'année|End of year
+fin dans # jours|ends in # days
+Fin du contrat|End of contract
+Finances|Finances
+Fixer le montant|Set the amount
+Fonction|Position
+Formation|Training
+Formation enregistrée|Training saved
+Formations|Training
+Forme juridique|Legal form
+Fournisseur|Supplier
+Fournisseur enregistré|Supplier saved
+Fournisseurs|Suppliers
+Fournisseurs et achats|Suppliers and purchases
+Fournitures de bureau|Office supplies
+Fournitures, trousseaux et matériel confié|Supplies, key sets and equipment on loan
+Fuseau horaire|Time zone
+Gardez une copie de toutes vos données, hors de l'application|Keep a copy of all your data, outside the app
+Gaz|Gas
+Général|General
+Gestion|Management
+Gestions locatives|Rental management
+Grand livre|General ledger
+Groupe|Group
+Heure|Time
+Historique|History
+Honoraires|Fees
+Identité|Identity
+Il change d'agence|They change agency
+Il est temps d'en faire une. Une fois par semaine suffit. Le tableau de bord vous le rappelle.|It is time to make one. Once a week is enough. The dashboard reminds you.
+Il est temps d'en faire une.|It is time to make one.
+Il se fait à l'entrée puis à la sortie du locataire.|It is done when the tenant moves in, then out.
+Impayés|Arrears
+Impôt sur le salaire|Income tax
+Impôt sur les bénéfices|Profit tax
+Impôt sur les salaires|Payroll tax
+Impôt sur les sociétés|Corporate tax
+Imprimer|Print
+Imprimer ou PDF|Print or PDF
+Inactif|Inactive
+Indicatif téléphonique|Dialling code
+Indiquez la date de paiement.|Enter the payment date.
+Indiquez la date.|Enter the date.
+Indiquez le montant compté pour chaque compte, même à zéro.|Enter the amount counted for each account, even zero.
+Indiquez le nom du signataire.|Enter the signatory's name.
+Indiquez les deux dates.|Enter both dates.
+Indiquez qui prend la clé.|Enter who takes the key.
+Indiquez un montant pour chaque employé coché.|Enter an amount for each ticked employee.
+Indiquez un montant.|Enter an amount.
+Indiquez une quantité.|Enter a quantity.
+indiquez-les dans la fiche du pays|enter them in the country record
+Informations|Information
+Intérêt du client|Client interest
+Itinéraire|Directions
+Y aller|Get directions
+Jour|Day
+Jour du loyer|Rent day
+Journal|Journal
+Journal d'audit|Audit log
+Jours fériés|Public holidays
+Jours fériés (jour/mois puis nom)|Public holidays (day/month then name)
+Jours ouvrables|Working days
+Jours sans solde|Unpaid days
+JPEG ou PNG, réduite avant envoi.|JPEG or PNG, resized before sending.
+Juridique|Legal
+L'agence|The agency
+L'employé peut lire ses évaluations dans « Mon profil ».|Employees can read their reviews in "My profile".
+L'employé voit cette mesure dans « Mon profil ».|The employee sees this in "My profile".
+L'entreprise|The company
+L'entreprise et ses agences|The company and its agencies
+La corbeille est vide|The recycle bin is empty
+La corbeille n'a pas pu être chargée.|The recycle bin could not be loaded.
+La date de paiement est passée|The payment date has passed
+La date limite doit suivre la date d'émission.|The deadline must be after the issue date.
+La demande attend votre accord|The request awaits your approval
+La direction n'est pas concernée. Les salaires conformes au contrat non plus.|Management is not affected. Neither are salaries that match the contract.
+La double vérification n'a pas pu démarrer. Réessayez.|Two-step verification could not start. Try again.
+La double vérification n'est pas encore ouverte sur le serveur.|Two-step verification is not yet enabled on the server.
+La fiche a peut-être été supprimée par un membre de l'équipe.|The record may have been deleted by a team member.
+La fiche de l'employé change à la date choisie. Un nouveau salaire s'applique dès la paie de ce mois-là. Un départ met fin au contrat.|The employee record changes on the chosen date. A new salary applies from that month's payroll. A departure ends the contract.
+La photo n'a pas pu être envoyée.|The photo could not be sent.
+La photo n'a pas pu être envoyée. Réessayez.|The photo could not be sent. Try again.
+La quantité change avec les entrées et les sorties.|The quantity changes with stock in and out.
+La sauvegarde a échoué. Vérifiez votre connexion et réessayez.|The backup failed. Check your connection and try again.
+Laissez la part vide pour utiliser celle fixée dans Paramètres. Elle s'applique aux prochaines transactions.|Leave the share blank to use the one in Settings. It applies to future sales.
+Langue|Language
+Largeur|Width
+Largeur (m)|Width (m)
+Le|On
+Le bien|The property
+Le client|The client
+Le client se retire|The client withdraws
+Le bon de sortie est prêt à être imprimé.|The issue slip is ready to print.
+Le coût sert au suivi. Son paiement s'enregistre dans Finances.|The cost is for tracking. Its payment is recorded in Finances.
+Le dernier jour doit suivre le premier.|The last day must be after the first.
+Le document n'a pas pu être envoyé. Réessayez.|The document could not be sent. Try again.
+Le fichier n'a pas pu être envoyé. Réessayez.|The file could not be sent. Try again.
+Le journal n'a pas pu être chargé.|The log could not be loaded.
+Le locataire|The tenant
+Le mandat fixe la durée, l'exclusivité et la commission confiées par le propriétaire.|The mandate sets the duration, exclusivity and commission granted by the owner.
+Le montant est partagé entre les lots selon leurs tantièmes.|The amount is shared between units by their shares.
+Le montant sort de la caisse et se déduit du salaire du mois choisi.|The amount leaves the cash and is deducted from the chosen month's salary.
+Le profil n'a pas pu être chargé.|The profile could not be loaded.
+Le reçu est prêt à être imprimé ou partagé.|The receipt is ready to print or share.
+Le service de notifications ne répond pas. Réessayez plus tard.|The notification service is not responding. Try again later.
+Le texte de l'application est de nouveau utilisé|The app's text is used again
+Le total des débits doit être égal au total des crédits.|Total debits must equal total credits.
+Les deux agences sont à jour.|Both agencies are up to date.
+Les demandes, retards et alertes arriveront ici.|Requests, delays and alerts will appear here.
+Les échanges notés par toute l'équipe|Contacts logged by the whole team
+Les écritures sont proposées automatiquement. Elles ne remplacent pas les états financiers signés par un comptable agréé.|Entries are suggested automatically. They do not replace financial statements signed by a chartered accountant.
+Les fiches supprimées restent # jours, puis disparaissent.|Deleted records stay for # days, then disappear.
+Les locataires en retard et les relances envoyées|Late tenants and reminders sent
+Les loyers encaissés pour vos biens|Rent collected for your properties
+Les mentions légales s'affichent au bas des factures, devis et reçus.|The legal notice appears at the foot of invoices, quotes and receipts.
+Les notifications n'ont pas pu être activées sur cet appareil.|Notifications could not be turned on for this device.
+Les photos demandent une connexion. Retirez-les pour enregistrer le reste maintenant.|Photos need a connection. Remove them to save the rest now.
+Les photos n'ont pas pu être envoyées. Réessayez, ou retirez-les.|The photos could not be sent. Try again, or remove them.
+Les photos n'ont pas pu être envoyées. Réessayez.|The photos could not be sent. Try again.
+Les pièces, les photos et les signatures se remplissent ensuite.|Rooms, photos and signatures are filled in afterwards.
+Les plaintes envoyées par vos locataires arrivent ici.|Complaints from your tenants arrive here.
+Les prochaines actions de votre équipe apparaîtront ici.|Your team's next actions will appear here.
+Libellé|Label
+Lien copié|Link copied
+Lieu de naissance|Place of birth
+Lignes|Lines
+Liste|List
+Livraison notée|Delivery logged
+Livré le|Delivered on
+Local commercial|Commercial premises
+Locataire|Tenant
+Locataires|Tenants
+Locataires en place|Current tenants
+Locataires en retard|Late tenants
+Location|Rental
+Location concernée|Tenancy concerned
+Location enregistrée|Tenancy saved
+Locations|Tenancies
+Locations en cours|Current tenancies
+Locaux|Premises
+Logement|Unit
+Logement occupé|Occupied unit
+Logements occupés|Occupied units
+Loi sur les baux|Tenancy law
+Longueur|Length
+Longueur (m)|Length (m)
+Lot|Unit
+Lot de copropriété|Condominium unit
+Lot enregistré|Unit saved
+Lots|Units
+Lots et copropriétaires|Units and co-owners
+Lots, charges communes et paiements des copropriétaires|Units, shared charges and co-owners' payments
+Louer|Rent
+Loué|Let
+loués|let
+Loués|Let
+Loyer|Rent
+Loyer de bureau|Office rent
+Loyer dû le (jour du mois)|Rent due on (day of month)
+Loyer mensuel|Monthly rent
+Loyer total|Total rent
+Loyers|Rent
+Loyers de bureau|Office rent
+Loyers du mois|Rent this month
+Loyers en retard|Overdue rent
+Loyers en retard, sans relance depuis # jours|Overdue rent, no reminder for # days
+Loyers encaissés|Rent collected
+Loyers encaissés par mois|Rent collected by month
+Loyers encaissés, # mois|Rent collected, # months
+Loyers et comptes à jour|Rent and accounts up to date
+Loyers impayés|Unpaid rent
+Loyers impayés à ce jour|Unpaid rent to date
+Loyers mensuels|Monthly rent
+lu|Mo
+ma|Tu
+me|We
+je|Th
+ve|Fr
+sa|Sa
+di|Su
+lun|Mon
+mar|Tue
+mer|Wed
+jeu|Thu
+ven|Fri
+sam|Sat
+dim|Sun
+Ma recherche|My search
+Ma semaine|My week
+Madame|Ms
+Monsieur|Mr
+Maison|House
+Maisons|Houses
+Maisons et villas|Houses and villas
+Mandat|Mandate
+Mandat à signer|Mandate to sign
+Mandat de gestion locative|Rental management mandate
+Mandat enregistré|Mandate saved
+Mandat exclusif|Exclusive mandate
+Mandat simple|Open mandate
+Mandats|Mandates
+Marié(e)|Married
+Masquer le mot de passe|Hide password
+Masquer les montants|Hide amounts
+Matériel|Equipment
+Matériel confié|Equipment on loan
+Matériel enregistré|Equipment saved
+Matériel informatique|IT equipment
+Matériel remis|Equipment handed over
+Maternité|Maternity
+Paternité|Paternity
+Maladie|Sick leave
+Même quand l'application est fermée|Even when the app is closed
+Mentions légales|Legal notice
+Menu|Menu
+Mes biens|My properties
+Mes plaintes|My complaints
+Mes tâches|My tasks
+Message|Message
+Messages|Messages
+Messages à traiter|Messages to handle
+Mesure disciplinaire|Disciplinary action
+Mesure enregistrée|Action saved
+Mise à jour automatique|Automatic update
+Mise à pied|Suspension
+Mise en demeure|Formal notice
+Mobilier|Furniture
+Mobilier de bureau|Office furniture
+Mode de paiement|Payment method
+Mode de paiement de la commission|Commission payment method
+Modèle de document|Document template
+Modèle enregistré|Template saved
+Modèles|Templates
+Modèles de documents|Document templates
+Modifications|Changes
+Modifier|Edit
+Moi|Me
+Mois|Month
+Mois de loyer|Rent month
+Mois en retard|Months overdue
+Mois ou dernier mois de la période|Month or last month of the period
+Mois précédent|Previous month
+Mois suivant|Next month
+Moment souhaité|Preferred time
+Mon activité|My activity
+Mon compte|My account
+Mon dossier|My file
+Mon logement|My home
+Mon profil|My profile
+Monnaie|Currency
+Montant|Amount
+Montant à payer|Amount to pay
+Montant de la commission|Commission amount
+Montant du devis|Quote amount
+Montant envoyé|Amount sent
+Montant reçu|Amount received
+Montant hors taxe|Amount before tax
+Montant par mois|Amount per month
+Montant proposé|Amount offered
+Montant total à partager|Total amount to share
+Montants comptés|Amounts counted
+Montants convertis en FCFA avec les cours saisis dans chaque pays.|Amounts converted to FCFA with the rates entered for each country.
+Montrer à chaque agent sa position|Show each agent their ranking
+Montrer aussi ce que l'application fait toute seule|Also show what the app does on its own
+Mot de passe|Password
+Mot de passe changé|Password changed
+Mot de passe oublié ?|Forgot password?
+Motif|Reason
+Motif de perte|Reason lost
+Mouvement de stock|Stock movement
+Moyen|Method
+Mutation|Transfer
+N° d'identification fiscale|Tax ID
+N° de facture du fournisseur|Supplier invoice no.
+N° de pièce|Document no.
+N° de reçu|Receipt no.
+N° de transaction ou de chèque|Transaction or cheque no.
+N° RCCM|Trade register no.
+Nationalité|Nationality
+Nature|Type
+Nature du document|Document type
+Navigation|Navigation
+Ne répond plus|No longer responds
+Négociation|Negotiation
+Net du mois|Net for the month
+Nom|Name
+Nom affiché|Display name
+Nom affiché dans l'application|Name shown in the app
+Nom de l'agence|Agency name
+Nom et prénom|Full name
+Nom ou société|Name or company
+Nombre d'enfants|Number of children
+Nombre d'exemplaires|Number of copies
+Nombre de biens|Number of properties
+Nombre de clés|Number of keys
+Nombre de fiches|Number of records
+Nombre de logements|Number of units
+Nombre de pièces|Number of rooms
+Nombre de places|Number of places
+Nombre de signatures|Number of signings
+Non|No
+Oui|Yes
+Non attribué|Unassigned
+Non lue|Unread
+Non lues|Unread
+Non noté|Not rated
+Non pointé|Not recorded
+Non précisé|Not specified
+Non précisée|Not specified
+Non publié|Not published
+Nos agences|Our agencies
+Nos services|Our services
+Note|Note
+Note du bien|Property rating
+Note moyenne|Average rating
+Noter|Log
+Noter un échange|Log a contact
+Noter une plainte|Log a complaint
+Notes|Notes
+Notez l'offre d'un client pour suivre la négociation jusqu'à la signature.|Log a client's offer to follow the negotiation until signing.
+Notez les réparations et leur coût : le propriétaire les voit dans son espace.|Log repairs and their cost: the owner sees them in their area.
+Notez une tâche ci-dessus, ou touchez un jour du calendrier.|Add a task above, or tap a day in the calendar.
+Notifications|Notifications
+Notifications activées sur cet appareil|Notifications on for this device
+Notifications arrêtées sur cet appareil|Notifications off for this device
+Notifications bloquées|Notifications blocked
+Notifications indisponibles ici|Notifications unavailable here
+Notre agence|Our agency
+Nouveau|New
+Nouveau bien|New property
+Nouveau changement|New change
+Nouveau chantier|New works
+Nouveau client|New client
+Nouveau compte|New account
+Nouveau contrat|New contract
+Nouveau devis|New quote
+Nouveau dossier|New file
+Nouveau dossier d'employé|New employee file
+Nouveau fournisseur|New supplier
+Nouveau lot|New unit
+Nouveau mandat|New mandate
+Nouveau matériel|New equipment
+Nouveau mot de passe|New password
+Nouveau pays|New country
+Nouveau poste|New position
+Nouveau rendez-vous|New appointment
+Nouveau salaire de base|New base salary
+Nouvel achat|New purchase
+Nouvel appel de charges|New charge call
+Nouvel article|New item
+Nouvel échange|New contact
+Nouvel employé|New employee
+Nouvel état des lieux|New inspection
+Nouvel objectif|New target
+Nouvelle absence|New absence
+Nouvelle agence|New agency
+Nouvelle candidature|New application
+Nouvelle clé|New key
+Nouvelle copropriété|New condominium
+Nouvelle écriture|New entry
+Nouvelle évaluation|New review
+Nouvelle facture|New invoice
+Nouvelle formation|New training
+Nouvelle location|New tenancy
+Nouvelle mesure|New action
+Nouvelle offre|New offer
+Nouvelle opération|New transaction
+Nouvelle plainte|New complaint
+Nouvelle prime|New bonus
+Nouvelle proposition|New proposal
+Nouvelle relance|New reminder
+Nouvelle retenue|New deduction
+Nouvelle tâche|New task
+Nouvelle transaction|New sale
+Numéro|Number
+Numéro attribué à l'enregistrement|Number assigned on saving
+Numéro CNSS|Social security number
+Numéro de pièce d'identité|ID number
+Numéro du lot|Unit number
+Numéro ou immatriculation|Number or registration
+Objectif|Target
+Objectif enregistré|Target saved
+Objectif mensuel de commissions|Monthly commission target
+Objectif par mois|Target per month
+Objectifs|Targets
+Objectifs fixés|Targets set
+Objet|Subject
+Observations|Remarks
+occupé|occupied
+occupés|occupied
+Occupé|Occupied
+Offre|Offer
+Offre à signer|Offer to sign
+Offre d'achat|Purchase offer
+Offre de location|Rental offer
+Offre enregistrée|Offer saved
+Offres|Offers
+Offres et mandats|Offers and mandates
+Opération|Transaction
+Opération de caisse|Cash transaction
+Opération enregistrée|Transaction saved
+Opérations diverses|Miscellaneous transactions
+Ordinateur Linux|Linux computer
+Ordinateur Mac ou iPad|Mac or iPad
+Ordinateur Windows|Windows computer
+Ordinateurs, téléphones, motos : notez à qui ils sont confiés.|Computers, phones, motorbikes: note who has them.
+Organisme ou formateur|Provider or trainer
+Origine|Source
+Origine du contact|Contact source
+Où est-elle ?|Where is it?
+Ouvrir|Open
+Ouvrir ce pays|Open this country
+Ouvrir le rendez-vous|Open the appointment
+Page publique|Public page
+Paiement|Payment
+Paiement annulé|Payment cancelled
+Paiement de la commission|Commission payment
+Paiement encaissé|Payment received
+Paiement promis|Payment promised
+Paiements|Payments
+Papier, produits d'entretien, ampoules : suivez ce qui reste.|Paper, cleaning products, bulbs: track what is left.
+Par|By
+Par agent|By agent
+Par quartier|By area
+Par rapport au prix|Compared with the price
+par transaction|per sale
+Paramètres|Settings
+Paramètres enregistrés|Settings saved
+Parcours des clients|Client journey
+Part d'un copropriétaire|A co-owner's share
+Part de l'agent|Agent share
+Part de l'agent sur les commissions|Agent share of commissions
+Part sur les commissions|Share of commissions
+Partager|Share
+Partager l'annonce|Share the listing
+Partiel|Partial
+Partielle|Partial
+Pas encore connecté|Not signed in yet
+Pas encore placé sur la carte|Not on the map yet
+Pas encore signé|Not signed yet
+Passage en agence|Agency visit
+Payé|Paid
+Payé en #|Paid in #
+Payé en partie|Partly paid
+Payé le|Paid on
+Payée|Paid
+Payées|Paid
+Payées en partie|Partly paid
+Payer|Pay
+Payer la commission|Pay the commission
+Pays|Country
+Pays du numéro|Country of the number
+Pays enregistré|Country saved
+PDF, Word ou image, # Mo au maximum.|PDF, Word or image, # MB maximum.
+Performance|Performance
+Perdu|Lost
+Signé|Signed
+Période d'essai|Trial period
+Personne à contacter|Contact person
+Personne à prévenir|Emergency contact
+Personne à prévenir en cas d'urgence|Emergency contact
+Personne ici pour le moment|Nobody here yet
+Personne n'est connecté en ce moment|Nobody is online right now
+Personnel, avances|Staff, advances
+Peu importe|Any
+Peut se connecter|Can sign in
+Photo|Photo
+Photo de profil enregistrée|Profile photo saved
+Photo principale changée|Main photo changed
+Photo retirée|Photo removed
+Photos|Photos
+Photo précédente|Previous photo
+Photo suivante|Next photo
+Mettre en premier|Make first
+Photos ajoutées. Pensez à enregistrer.|Photos added. Remember to save.
+Photos, mandats, visites et travaux : tout l'historique d'un bien s'ouvre en un geste.|Photos, mandates, viewings and works: a property's whole history in one tap.
+Pièce|Room
+Pièce d'identité|ID document
+Pièce du dossier|File document
+Pièces|Rooms
+Pièces au minimum|Minimum rooms
+Placer sur la carte|Place on the map
+Placer le bien|Place the property
+Placez le bien pour le voir sur la carte et guider les visiteurs.|Place the property to see it on the map and guide visitors.
+Je suis sur place|I am there now
+Plainte|Complaint
+Plainte à l'origine|Original complaint
+Plainte enregistrée|Complaint saved
+Plainte envoyée à l'agence|Complaint sent to the agency
+Plaintes|Complaints
+Plaintes à traiter|Complaints to handle
+Plaintes et travaux|Complaints and works
+Plan|Plan
+Plan de comptes OHADA, à partir de vos factures, achats et opérations de caisse|OHADA chart of accounts, from your invoices, purchases and cash transactions
+Planifiée|Planned
+Planifier|Schedule
+Planifier un rendez-vous|Schedule an appointment
+Planifier une visite|Schedule a viewing
+Planifiez une visite, une signature ou un rendez-vous de mandat.|Schedule a viewing, a signing or a mandate appointment.
+Plomberie, papeterie|Plumbing, stationery
+Plus tard|Later
+Sans date|No date
+Plusieurs biens|Several properties
+Points forts|Strengths
+Ponctualité|Punctuality
+Portes ouvertes|Open house
+Position refusée ou introuvable. Touchez la carte.|Location refused or not found. Tap the map.
+Position visible des agents|Ranking visible to agents
+Poste|Position
+Poste à pourvoir|Vacancy
+Poste avant|Previous position
+Poste enregistré|Position saved
+Poste et contrat|Position and contract
+Postes ouverts|Open positions
+Pour le|For
+Pour qui|For whom
+Pour un seul versement ou une seule retenue, choisissez le même mois au début et à la fin.|For a single payment or deduction, choose the same first and last month.
+Pour vous|For you
+Pourquoi cette dépense ?|Why this expense?
+Pourquoi cette modification ?|Why this change?
+Pourvu|Filled
+Préférences|Preferences
+Premier mois|First month
+Prénom|First name
+Préparation du fichier|Preparing the file
+Préparation…|Preparing…
+Préparer le mois|Prepare the month
+Présélection|Shortlist
+Présence|Attendance
+Présences|Attendance
+Présent|Present
+Présentation|Introduction
+Présentation de NBY Immo|Introduction to NBY Immo
+Prestataire|Contractor
+Prévenir avant la fin d'un bail ou d'un mandat|Warn before a lease or mandate ends
+Prévenir le locataire|Notify the tenant
+Prévenir quand il en reste|Warn when stock reaches
+Prévenir sur WhatsApp|Notify on WhatsApp
+Prévu|Planned
+Prévu et réalisé|Planned and actual
+Prévue|Planned
+Prime|Bonus
+Primes|Bonuses
+Prime enregistrée|Bonus saved
+Prime ou la retenue|Bonus or deduction
+Priorité|Priority
+Priorité haute|High priority
+Pris ou prévus|Taken or planned
+Prix|Price
+Prix d'une unité|Unit price
+Prix de vente|Sale price
+Prix maximum|Maximum price
+Prix minimum|Minimum price
+Prix ou loyer mensuel|Price or monthly rent
+Prochain rendez-vous|Next appointment
+Prochaine échéance|Next due date
+Prochaine évaluation|Next review
+Prochains rendez-vous|Upcoming appointments
+Produits divers|Other income
+Profil|Profile
+Profil complété|Profile completed
+Profil enregistré|Profile saved
+Programmer|Schedule
+Projet|Plan
+Projet abandonné|Plan abandoned
+Promesse de paiement|Promise to pay
+Promesse non tenue|Broken promise
+Promotion|Promotion
+Proposé à|Offered to
+Proposition enregistrée|Proposal saved
+Propriétaire|Owner
+Propriétaires|Owners
+Propriétaires et copropriétés|Owners and condominiums
+Prospect|Prospect
+Prospect classé perdu|Prospect marked as lost
+Prospects|Prospects
+Prospects qui correspondent|Matching prospects
+Publicité|Advertising
+Publier|Publish
+Qualifié|Qualified
+Qualité du travail|Quality of work
+Quantité|Quantity
+Quantité ou montant|Quantity or amount
+Quartier|Area
+Quartier ou ville|Area or city
+Quartiers ou villes, séparés par des virgules|Areas or cities, separated by commas
+Que voulez-vous ajouter ?|What do you want to add?
+Qui a fait quoi, quand, où, avec quoi et pourquoi. Personne ne peut le modifier ni l'effacer dans l'application.|Who did what, when, where, with what and why. Nobody can change or erase it in the app.
+Quittance de loyer|Rent receipt
+Quoi|What
+Raison non donnée|No reason given
+Raison sociale|Company name
+Rangé où ?|Where is it kept?
+Rangée où ?|Where is it kept?
+Rappel à l'ordre|Reminder of duties
+Rapport mensuel|Monthly report
+Réalisé|Actual
+Recevoir sur cet appareil|Receive on this device
+Recherche|Search
+Recherche enregistrée|Search saved
+Rechercher|Search
+Rechercher dans l'équipe|Search the team
+Rechercher un achat|Search purchases
+Rechercher un article ou une clé|Search items or keys
+Rechercher un bien|Search properties
+Rechercher un bien, un quartier|Search properties or areas
+Rechercher un client|Search clients
+Rechercher un échange|Search contacts
+Rechercher un employé|Search employees
+Rechercher un locataire|Search tenants
+Rechercher un nom, une action, une adresse IP|Search a name, an action, an IP address
+Rechercher un pays|Search for a country
+Rechercher un rendez-vous|Search appointments
+Rechercher un transfert|Search transfers
+Rechercher une annonce|Search listings
+Rechercher une clôture|Search closings
+Rechercher une copropriété|Search condominiums
+Rechercher une dépense|Search expenses
+Rechercher une écriture|Search entries
+Rechercher une facture|Search invoices
+Rechercher une fiche supprimée|Search deleted records
+Rechercher une location|Search tenancies
+Rechercher une notification|Search notifications
+Rechercher une offre ou un mandat|Search offers or mandates
+Rechercher une opération|Search transactions
+Rechercher une plainte|Search complaints
+Rechercher une tâche|Search tasks
+Rechercher une vente|Search sales
+Recrutement|Recruitment
+Reçu|Receipt
+Reçu dans|Received in
+Reçue le|Received on
+Reçues depuis la page publique|Received from the public page
+Reçus|Receipts
+Reçus et envoyés|Received and sent
+Référence|Reference
+Refusé|Refused
+Refusée|Refused
+Refuser|Refuse
+Refuser la demande|Refuse the request
+Refuser la dépense|Refuse the expense
+Réglages|Settings
+Règlement|Settlement
+Rejetée|Rejected
+Relance|Reminder
+Relance de loyer|Rent reminder
+Relance faite|Reminder done
+Relance notée|Reminder logged
+Relance programmée|Reminder scheduled
+Relancer|Remind
+Relancer le|Follow up on
+Relances|Follow-ups
+Relation avec les clients|Client relations
+Relevé|Statement
+Relevé de|Statement of
+Relevé de commissions|Commission statement
+Relevé mensuel|Monthly statement
+Reliez un locataire à un bien, avec son loyer et sa date d'entrée.|Link a tenant to a property, with their rent and move-in date.
+Remarques|Remarks
+Remboursement de caution|Deposit refund
+Remboursement de prêt|Loan repayment
+Remettre la clé|Hand over the key
+Remis le|Handed over on
+Remises à|Handed over to
+Remplacer la photo|Replace the photo
+Rendez-vous|Appointments
+Rendez-vous des sept prochains jours|Appointments in the next seven days
+Rendez-vous enregistré|Appointment saved
+Rendu le|Returned on
+Rendue le|Returned on
+Renseignez le projet, le budget, le type ou les zones pour trouver des biens.|Enter the plan, budget, type or areas to find properties.
+Repère du trousseau|Key set label
+Repères|Useful information
+Réponse à l'employé|Reply to the employee
+Réponse de l'agence|Agency reply
+Réponse visible par le client et le propriétaire|Reply visible to the client and the owner
+Report à nouveau et solde initial|Retained earnings and opening balance
+Reporter le total|Carry over the total
+Reprendre la négociation|Resume negotiation
+Représentée par|Represented by
+Réseaux sociaux|Social networks
+Réservé|Reserved
+Réservés|Reserved
+Résolue|Resolved
+Résilié le|Terminated on
+Responsable|Manager
+Ressources humaines|Human resources
+Restaurations|Restores
+Restaurer|Restore
+Reste|Remaining
+Reste à encaisser|Left to collect
+Reste à payer|Left to pay
+Reste à verser|Left to pay out
+Résultat|Profit or loss
+Résultat prévu|Planned result
+Résumé|Summary
+Retenue|Deduction
+Retenues et avances|Deductions and advances
+Retiré de vos favoris|Removed from your favourites
+Retirée|Withdrawn
+Retirer|Remove
+Retirer cette ligne|Remove this line
+Retour|Back
+Retour aux biens|Back to properties
+Retour prévu|Expected return
+Retour prévu le|Expected return on
+Revenir à la liste|Back to the list
+Revenir au texte de l'application|Go back to the app's text
+Revenus|Income
+Revoir la présentation|See the introduction again
+Révoquer|Revoke
+Rien à enregistrer.|Nothing to save.
+Rien à signaler|Nothing to report
+Rien à signaler sur ce bien.|Nothing to report on this property.
+Rien à signaler.|Nothing to report.
+Rien de nouveau|Nothing new
+Rien de prévu ce jour-là|Nothing planned that day
+Rien de prévu. Profitez-en pour relancer un prospect.|Nothing planned. A good time to follow up a prospect.
+Rouvrir|Reopen
+Rue|Street
+Rupture anticipée|Early termination
+Salaire|Salary
+Salaire de base|Base salary
+Salaire de base mensuel|Monthly base salary
+Salaires|Salaries
+Salaires bruts du mois|Gross salaries this month
+Salle de bains|Bathroom
+Cuisine|Kitchen
+Salon|Living room
+Chambre|Bedroom
+Sans accès|No access
+Sans agent|No agent
+Sans contrat|No contract
+Sans étiquette|No label
+Sans limite|No limit
+Sans location|No tenancy
+Sans note|No rating
+Sans photo, votre avatar affiche vos initiales.|Without a photo, your avatar shows your initials.
+Sans solde|Unpaid
+Sans suite|Not pursued
+Sauvegarde|Backup
+Sauvegarde à faire|Backup due
+Sauvegarde faite aujourd'hui|Backup made today
+Sauvegarde téléchargée|Backup downloaded
+Se connecter|Sign in
+Se déconnecter|Sign out
+Sélectionner|Select
+Sélectionnez le texte pour le copier.|Select the text to copy it.
+Sens|Direction
+Services|Services
+Siège social|Head office
+Signature|Signing
+Signature du locataire|Tenant's signature
+Signature enregistrée|Signature saved
+Signatures|Signings
+Signé par les deux parties : ce document ne change plus.|Signed by both parties: this document can no longer change.
+Signer|Sign
+Signés|Signed
+Signez dans le cadre avant de valider.|Sign in the box before confirming.
+Site internet|Website
+Situation familiale|Marital status
+Six derniers mois|Last six months
+Slogan|Slogan
+Solde|Balance
+Solde corrigé|Balance corrected
+Solde créditeur|Credit balance
+Solde de congés|Leave balance
+Solde débiteur|Debit balance
+Solde en caisse et en banque|Cash and bank balance
+Solde initial|Opening balance
+Solde total|Total balance
+Sombre|Dark
+Somme reçue|Amount received
+Somme versée|Amount paid
+Son espace|Their area
+Son téléphone|Their phone
+Sorti de|Taken from
+Sortie|Issue
+Sortie de clés|Key issue
+Sortie enregistrée|Issue saved
+Souhaite venir|Would like to come
+Statut|Status
+Stock|Stock
+Stock et clés|Stock and keys
+Stock et clés à vérifier|Stock and keys to check
+Suffisant|Sufficient
+Suite donnée|Action taken
+Suivez chaque demande jusqu'à sa résolution|Track each request until it is resolved
+Suivi|Follow-up
+Super Administrateur|Super Administrator
+Suppressions|Deletions
+Supprimer|Delete
+sur le rythme du mois : # % de l'objectif pour # % du mois|of the month's pace: #% of target for #% of the month
+Surface|Area
+Surface (m²)|Area (m²)
+Tableau de bord|Dashboard
+Tablette Android|Android tablet
+Tâche|Task
+Tâche ajoutée|Task added
+Tâche enregistrée|Task saved
+Tâche terminée|Task done
+Tâches|Tasks
+Tant qu'il est vide, les dépenses passent sans accord.|While blank, expenses go through without approval.
+Tantièmes|Shares
+Taux de CNSS à renseigner|Social security rate missing
+Taxe|Tax
+Taxe foncière|Property tax
+Taxes|Taxes
+Taxes et cotisations|Taxes and contributions
+Télécharger mes données|Download my data
+Téléphone|Phone
+Téléphone #|Phone #
+Téléphone à préciser|Phone not specified
+Téléphone Android|Android phone
+Téléphone de cette personne|This person's phone
+Téléphone et internet|Phone and internet
+Téléphone retiré|Phone removed
+Téléphones|Phones
+Terminé|Completed
+Terminée|Completed
+Terminées|Completed
+Terminer|Complete
+Terrain|Land
+Terrains|Land
+Texte de l'application|App's text
+Texte personnalisé|Custom text
+Texte du document|Document text
+Titre|Title
+Titre foncier|Land title
+Titre foncier, contrat de bail, mandat, plan…|Land title, lease, mandate, plan…
+Total|Total
+Total acheté|Total purchased
+Touchez l'endroit exact sur la carte.|Tap the exact spot on the map.
+Touchez la carte pour placer le bien.|Tap the map to place the property.
+Tous|All
+Tous les chiffres|All figures
+Tout|All
+Tout est fait|All done
+Tout est lu|All read
+Tout est traité|All handled
+Tout marquer comme lu|Mark all as read
+Tout sélectionner|Select all
+Tout voir|See all
+Toute l'agence dans votre poche|The whole agency in your pocket
+Toute l'équipe|Whole team
+Toutes|All
+Toutes celles du pays|All in the country
+Toutes les actions|All actions
+Toutes les agences|All agencies
+Toutes les locations ont déjà leur facture pour ce mois.|Every tenancy already has its invoice for this month.
+Toutes les personnes|Everyone
+Toutes les rubriques|All sections
+toutes opérations|all transactions
+Traité|Handled
+Transaction|Sale
+Transaction enregistrée|Sale saved
+Transactions|Sales
+Transactions signées|Sales signed
+Transférer|Transfer
+Transférer aussi les biens dont il est propriétaire|Also transfer the properties they own
+Transférer de l'argent|Transfer money
+Transfert|Transfer
+Transfert enregistré|Transfer saved
+Transfert fait|Transfer done
+Transfert interne|Internal transfer
+Transferts|Transfers
+Voir les transferts|See transfers
+Travaux|Works
+Travaux à votre charge|Works charged to you
+Travaux enregistrés|Works saved
+Travaux terminés et payés|Works completed and paid
+Trousseau de clés|Key set
+TVA facturée|VAT charged
+TVA récupérable sur achats|Recoverable VAT on purchases
+Type|Type
+Type de bien|Property type
+Type de contrat|Contract type
+Type de mandat|Mandate type
+Types de contrat|Contract types
+Un appel, un WhatsApp, un email : gardez une trace en une ligne.|A call, a WhatsApp, an email: keep a record in one line.
+Un client peut être propriétaire, locataire et prospect à la fois.|A client can be an owner, a tenant and a prospect at once.
+Un code de votre téléphone est demandé à chaque connexion.|A code from your phone is requested at each sign-in.
+Un code vous sera demandé à chaque connexion. Ajoutez un deuxième téléphone pour ne jamais rester bloqué.|A code will be requested at each sign-in. Add a second phone so you are never locked out.
+Un de moins|One less
+Un de plus|One more
+Un fichier est déjà enregistré.|A file is already saved.
+Un fichier ZIP avec un tableau Excel par rubrique et une copie complète des données. Il contient des informations personnelles : gardez-le sur une clé USB ou un disque rangé en lieu sûr.|A ZIP file with one Excel sheet per section and a full copy of the data. It contains personal information: keep it on a USB stick or drive stored safely.
+Un loyer en retard|One overdue rent
+Un seul bien|One property
+Un stage dure au minimum # mois, un CDD au minimum # an. Un CDI n'a pas de date de fin.|An internship lasts at least # months, a fixed-term contract at least # year. A permanent contract has no end date.
+Une adresse qui commence par https://|An address starting with https://
+Une fiche supprimée par erreur se retrouve ici.|A record deleted by mistake can be found here.
+Une image n'a pas pu être lue. Essayez un fichier JPEG ou PNG.|An image could not be read. Try a JPEG or PNG file.
+Une valeur saisie est refusée. Vérifiez les champs.|A value was refused. Check the fields.
+Unité|Unit
+Urgence|Emergency
+Urgente|Urgent
+Utilisateurs|Users
+Valable jusqu'au|Valid until
+Valeur|Value
+Valeur en FCFA (1 unité de monnaie)|Value in FCFA (1 currency unit)
+Validée|Approved
+Valider|Confirm
+Valider la signature|Confirm the signature
+Vendu|Sold
+Vendus|Sold
+Vente|Sale
+Vente conclue|Sale completed
+Vente et location|Sales and lettings
+Ventes|Sales
+Ventes et commissions|Sales and commissions
+Vérification|Verification
+Vérifier|Verify
+Vérifiez vos informations et corrigez-les si besoin.|Check your information and correct it if needed.
+Vers|To
+Versé à|Paid to
+Versée le|Paid on
+Versement propriétaire|Payment to owner
+Versements de l'agence|Agency payments
+Verser une avance|Pay an advance
+Veuf ou veuve|Widowed
+Vide|Empty
+Vide.|Empty.
+Vider la corbeille|Empty the recycle bin
+Tout effacer pour toujours ?|Erase everything for good?
+Ville|City
+Virement bancaire|Bank transfer
+Virements internes|Internal transfers
+Visible quand le bien sera disponible|Visible when the property is available
+Visite|Viewing
+Visites|Viewings
+Visites et suivi|Viewings and follow-up
+Visites, offres et mandats|Viewings, offers and mandates
+Visiteur|Visitor
+Voir la page|See the page
+Voir le bien|See the property
+Voir le bon|See the slip
+Voir le reçu|See the receipt
+Voir les autres changements|See other changes
+Voir les informations|See information
+Voir les modèles|See templates
+Voir les ventes|See sales
+Volume des ventes|Sales volume
+Vos biens disponibles sur une page ouverte à tous|Your available properties on a page open to all
+Vos connexions et vos actions sont enregistrées dans le journal d'audit, consulté par la direction et les administrateurs.|Your sign-ins and actions are recorded in the audit log, read by management and administrators.
+Vos données se chargent encore.|Your data is still loading.
+Votre agent|Your agent
+Votre catalogue est vide|Your catalogue is empty
+Votre comptable ajoute ici ce que l'application ne connaît pas : capital, amortissements, emprunts.|Your accountant adds here what the app does not know: capital, depreciation, loans.
+Votre compte n'est pas relié à une fiche d'employé.|Your account is not linked to an employee record.
+Votre espace est prêt|Your area is ready
+Votre nom|Your name
+Vous êtes à jour|You are up to date
+Vous êtes hors connexion.|You are offline.
+Vous êtes prévenu dès qu'un bien correspond.|You are notified as soon as a property matches.
+Vous n'avez pas autorisé les notifications.|You did not allow notifications.
+Vous pouvez corriger ces informations.|You can correct this information.
+Vous pouvez corriger une présence, mais pas l'effacer.|You can correct attendance, but not erase it.
+Vous pouvez payer|You can pay
+Vue d'ensemble|Overview
+Vue générale|Overview
+WhatsApp #|WhatsApp #
+WhatsApp reçu|WhatsApp received
+Zones|Areas
+Installez une application de codes|Install a code app
+Google Authenticator ou Microsoft Authenticator, gratuites.|Google Authenticator or Microsoft Authenticator, both free.
+Ajoutez NBY Immo|Add NBY Immo
+Scannez ce dessin. Sur le même téléphone, copiez plutôt la clé.|Scan this image. On the same phone, copy the key instead.
+Entrez le code affiché|Enter the code shown
+Code à six chiffres|Six-digit code
+Changer de compte|Change account
+Ouvrez votre application de codes et recopiez les six chiffres de NBY Immo.|Open your code app and enter the six digits for NBY Immo.
+Téléphone perdu ? La direction peut retirer la double vérification.|Lost your phone? Management can remove two-step verification.
+Mettez à jour les taux|Update the rates
+Voir|See
+Créer un accès|Create access
+Écrivez dans vos fiches|Write in your records
+Calculé avec les cours des deux pays. Corrigez-le si besoin.|Calculated with both countries' rates. Correct it if needed.
+Réception|Reception
+Administratif|Admin
+Rappeler|Call back
+Déclarations|Tax filings
+Déclaration|Filing
+Déclarée|Filed
+Commissions de|Commissions for
+Décaissé|Paid out
+Décaissé ce mois-ci|Paid out this month
+Reçue|Received
+Effectuée|Done
+Décaissements par motif|Payments out by reason
+Encaissements, décaissements et solde|Receipts, payments out and balance
+Six derniers mois, en millions de FCFA|Last six months, in millions of FCFA
+En millions de FCFA|In millions of FCFA
+en millions de FCFA|in millions of FCFA
+sur # mois|over # months
+Solde du compte bancaire|Bank account balance
+Fonds de caisse|Cash float
+Immeubles et parcelles|Buildings and plots
+Accord demandé|Approval requested
+Demande de visite|Viewing request
+Nouvel appareil|New device
+Connexion depuis un appareil inconnu|Sign-in from an unknown device
+Loyers créés|Rents created
+Demande de congé|Leave request
+Plainte urgente|Urgent complaint
+Faire gérer / vendre|Have it managed / sell
+Il manque la photo et un document.|The photo and a document are missing.
+Il manque un document et un agent.|A document and an agent are missing.
+par rapport à|compared with
+À|At
+FCFA à recouvrer|FCFA to collect
+# FCFA à recouvrer|# FCFA to collect
+# FCFA restent à encaisser|# FCFA left to collect
+# FCFA de loyers mensuels en cours|# FCFA of current monthly rent
+# fiches fictives pour découvrir l'application. Vos propres fiches ne seront pas touchées.|# sample records to explore the app. Your own records will not be touched.
+Relevé du propriétaire|Owner statement`;
+// Noms communs après un nombre
+const NB = {agence:'agency,agencies',agences:'agency,agencies',alerte:'alert',ancien:'former',anciens:'former',actif:'active',actifs:'active',bien:'property,properties',biens:'property,properties',locataire:'tenant',locataires:'tenant',location:'tenancy,tenancies',locations:'tenancy,tenancies',propriétaire:'owner',propriétaires:'owner',employé:'employee',employés:'employee',jour:'day',jours:'day',heure:'hour',heures:'hour',minute:'minute',minutes:'minute',mois:'month',pays:'country,countries',tâche:'task',tâches:'task',vente:'sale',ventes:'sale',visite:'viewing',visites:'viewing',client:'client',clients:'client',pièce:'room',pièces:'room',chambre:'bedroom',chambres:'bedroom','rendez-vous':'appointment',transaction:'sale',transactions:'sale',nouvelle:'new',nouvelles:'new',photo:'photo',photos:'photo','plainte ouverte':'open complaint','plaintes ouvertes':'open complaint','en retard':'overdue','mois en retard':'month overdue,months overdue','à payer':'to pay','du mois':'this month','tâches à faire':'task to do,tasks to do','tâche à faire':'task to do','employés actifs':'active employee','rendez-vous à venir':'upcoming appointment','nouvelle notification':'new notification','nouvelles notifications':'new notification','plainte à traiter':'complaint to handle','plaintes à traiter':'complaint to handle,complaints to handle','chantier en cours':'work in progress,works in progress','chantiers en cours':'work in progress,works in progress','comptes de connexion':'sign-in account','offres en attente':'pending offer','offre en attente':'pending offer','mandats actifs':'active mandate','mandat actif':'active mandate','transactions conclues':'sale completed,sales completed','transaction conclue':'sale completed','demande de visite':'viewing request','demandes de visite':'viewing request','dépense à valider':'expense to approve','dépenses à valider':'expense to approve,expenses to approve','dossiers à compléter':'incomplete file','salaires à payer':'salary to pay,salaries to pay','salaire à payer':'salary to pay','locataires à relancer':'tenant to remind,tenants to remind','locataire à relancer':'tenant to remind','candidatures en cours':'open application','journées non clôturées':'day not closed,days not closed','personnes et sociétés':'people and companies,people and companies',tantièmes:'share',ans:'year',an:'year','photo ajoutée':'photo added','photos ajoutées':'photo added,photos added',élément:'item','avis':'review','facture de fournisseur en retard':'overdue supplier invoice','factures de fournisseur en retard':'overdue supplier invoice','personne connectée en ce moment':'person online now','personnes connectées en ce moment':'person online now,people online now'};
+const D1 = new Map(), num = /\d[\d\u202f\u00a0 .,]*\d|\d/g;
+for (const l of TX.split('\n')) { const i = l.indexOf('|'); if (i > 0 && !D1.has(l.slice(0, i))) D1.set(l.slice(0, i), l.slice(i + 1)) }
+for (const p of MONDE) try { const n = new Intl.DisplayNames('en', { type: 'region' }).of(p.id); if (n && !D1.has(p.nom)) D1.set(p.nom, n) } catch {}
+const mois = [...Array(12)].map((_, i) => i), nomM = (l, m, o) => new Date(2026, m, 1).toLocaleDateString(l, { month: o });
+const exact = s => { if (D1.has(s)) return D1.get(s); const k = s.replace(num, '#'); if (k !== s && D1.has(k)) { const v = s.match(num); let i = 0; return D1.get(k).replace(/#/g, () => v[i++] ?? '') }
+  const n = /^(\d[\d\u202f\u00a0 .,]*) (.+)$/.exec(s); if (n && NB[n[2]]) { const [a, b] = NB[n[2]].split(','), un = +n[1].replace(/\D/g, '') === 1; return `${n[1]} ${un ? a : b || (/^(new|former|active|overdue|to pay|this month)$/.test(a) ? a : a + 's')}` } };
+const MOD = { "l'absence": 'absence', "l'achat": 'purchase', "l'agence": 'agency', "l'appel de charges": 'charge call', "l'article": 'item', "l'échange": 'contact', "l'employé": 'employee', "l'état des lieux": 'inspection', "l'évaluation": 'review', "l'offre": 'offer', "l'opération": 'transaction', 'la candidature': 'application', 'la clé': 'key', 'la copropriété': 'condominium', 'la demande': 'request', 'la formation': 'training', 'la location': 'tenancy', 'la mesure': 'action', 'la plainte': 'complaint', 'la prime': 'bonus', 'la relance': 'reminder', 'la tâche': 'task', 'la transaction': 'sale', 'le bien': 'property', 'le changement': 'change', 'le chantier': 'works', 'le client': 'client', 'le contrat': 'contract', 'le fournisseur': 'supplier', 'le lot': 'unit', 'le mandat': 'mandate', 'le matériel': 'equipment', 'le pays': 'country', 'le poste': 'position', 'le rendez-vous': 'appointment' };
+function tr(s) {
+  const e = exact(s); if (e !== undefined) return e; let m;
+  if ((m = /^Modifier (.+)$/.exec(s)) && MOD[m[1]]) return 'Edit ' + MOD[m[1]];
+  if (m = /^(Commissions de|Encaissé en|Décaissé en|par rapport à|Fixer le budget) (.+)$/.exec(s)) return `${{ 'Commissions de': 'Commissions for', 'Encaissé en': 'Collected in', 'Décaissé en': 'Paid out in', 'par rapport à': 'compared with', 'Fixer le budget': 'Set the budget for' }[m[1]]} ${m[2]}`;
+  if (m = /^(.*\d.*) (à|au) (\d.*)$/.exec(s)) if (!/[éèàç]/.test(m[1])) return `${m[1].replace(/^Du /, 'From ')} ${m[2] === 'à' ? 'at' : 'to'} ${m[3]}`;
+  if (m = /^à (\d\d:\d\d)$/.exec(s)) return 'at ' + m[1];
+  if (m = /^Bonjour (.+)$/.exec(s)) return 'Hello ' + m[1];
+  if (m = /^Il y a (\d+) (min|heures?)$/.exec(s)) return `${m[1]} ${m[2] === 'min' ? 'min' : 'h'} ago`;
+  if (m = /^Complétez le champ « (.+) »\.$/.exec(s)) return `Fill in "${tr(m[1])}".`;
+  if (m = /^(.+), ligne (\d+)$/.exec(s)) return `${tr(m[1])}, line ${m[2]}`;
+  if (m = /^(.+?) ?\((.+)\)$/.exec(s)) { const a = exact(m[1]); if (a) return `${a} (${tr(m[2])})` }
+  if (m = /^(.+?) : (.+)$/.exec(s)) { const a = exact(m[1]); if (a) return `${a}: ${tr(m[2])}` }
+  if (m = /^(Commissions|Commissions de|Objectif de|Loyers encaissés en|Loyers de) (.+)$/.exec(s)) return `${{ 'Commissions de': 'Commissions for', 'Objectif de': 'Target for', 'Loyers encaissés en': 'Rent collected in', 'Loyers de': 'Rent for', Commissions: 'Commissions' }[m[1]]} ${tr(m[2])}`;
+  if (m = /^(Choisir|Retirer|Terminer|Rouvrir|Favori|Fixer|Ajouter une tâche pour|Notes sur) (.+)$/.exec(s)) return `${{ Choisir: 'Choose', Retirer: 'Remove', Terminer: 'Complete', Rouvrir: 'Reopen', Favori: 'Favourite', Fixer: 'Set', 'Ajouter une tâche pour': 'Add a task for', 'Notes sur': 'Notes out of' }[m[1]]} ${tr(m[2])}`;
+  for (const p of [' · ', ', ', ' à ']) if (s.includes(p)) { const l = s.split(p), t = l.map(x => exact(x) ?? (p === ' à ' ? undefined : x === s ? undefined : exact(x.trim()))); if (t.some(x => x !== undefined) && (p !== ', ' || t.every((x, i) => x !== undefined || /^[\d/]/.test(l[i]))) && (p !== ' à ' || t[0] !== undefined && /^\d/.test(l[1]))) return t.map((x, i) => x ?? l[i]).join(p === ' à ' ? ' at ' : p) }
+  return s;
+}
+const HORS1 = '.papier,script,style,textarea,svg,.leaflet-control-attribution,[contenteditable]', vu = new WeakMap(), AT = ['placeholder', 'aria-label', 'title', 'data-tip'];
+const texte = n => { const t = n.data; if (vu.get(n) === t || !/\p{L}/u.test(t) || n.parentElement?.closest(HORS1)) return; const c = t.trim().replace(/\s+/g, ' '), r = tr(c); if (r !== c) n.data = t.replace(t.trim(), () => r); vu.set(n, n.data) };
+const attrs = e => { if (e.closest(HORS1)) return; for (const a of AT) { const v = e.getAttribute(a); if (v) { const r = tr(v.trim()); if (r !== v) e.setAttribute(a, r) } } };
+// Les documents imprimés restent en français, dates comprises
+const MF = {}; for (const m of mois) for (const o of ['long', 'short']) MF[nomM('en-GB', m, o)] = nomM('fr-FR', m, o); MF.May = 'mai';
+const papierFr = r => { const w = document.createTreeWalker(r, 4); let n; while (n = w.nextNode()) { const v = n.data.replace(/\b(\d{1,2} |^)([A-Z][a-z]+)(?= \d{4}\b)/g, (x, a, b) => MF[b] ? a + MF[b] : x); if (v !== n.data) n.data = v } };
+const passe = r => { if (r.nodeType === 3) return texte(r); if (r.nodeType !== 1) return; if (r.closest('.papier')) return papierFr(r); r.querySelectorAll('.papier').forEach(papierFr); attrs(r); r.querySelectorAll('[placeholder],[aria-label],[title],[data-tip]').forEach(attrs); const w = document.createTreeWalker(r, 4); let n; while (n = w.nextNode()) texte(n) };
+document.documentElement.lang = 'en'; passe(document.body);
+new MutationObserver(l => { for (const m of l) if (m.type === 'childList') m.addedNodes.forEach(passe); else if (m.type === 'characterData') texte(m.target); else { const e = m.target, v = e.getAttribute(m.attributeName); if (v) attrs(e) } }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: AT });
+window.traduit = tr;
+})();

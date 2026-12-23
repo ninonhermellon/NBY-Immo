@@ -112,6 +112,18 @@ Deno.serve(async (req) => {
       await note("mot_de_passe");
       return rep({ motdepasse });
     }
+    // Téléphone perdu : la personne se reconnecte avec son mot de passe, puis réactive la double vérification
+    if (b.action === "double_retirer") {
+      const { data, error } = await admin.auth.admin.mfa.listFactors({ userId: id });
+      if (error) throw new Refus("La double vérification n'a pas pu être retirée.", 500);
+      if (!data.factors.length) throw new Refus("Cette personne n'utilise pas la double vérification.");
+      for (const f of data.factors) {
+        const { error: e2 } = await admin.auth.admin.mfa.deleteFactor({ userId: id, id: f.id });
+        if (e2) throw new Refus("La double vérification n'a pas pu être retirée.", 500);
+      }
+      await note("double_retiree");
+      return rep({ ok: true });
+    }
     throw new Refus("Action inconnue.");
   } catch (e) {
     if (e instanceof Refus) return rep({ erreur: e.message }, e.status);

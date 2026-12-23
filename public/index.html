@@ -99,7 +99,8 @@
     <label class="search"><svg class="i"><use href="#loupe"/></svg><input id="q" type="search" placeholder="Rechercher un bien" aria-label="Rechercher"></label>
     <button class="ico bfil" id="fil" data-act="filtrer" aria-label="Filtres" hidden></button>
     <button class="ico ajout" id="ajout" data-act="creer" aria-haspopup="dialog" aria-label="Ajouter" hidden><svg class="i"><use href="#plus"/></svg></button>
-    <a class="ico bell" id="bell" href="#messages"></a>
+    <button class="pays" id="pays" data-act="pays" aria-haspopup="dialog" aria-label="Changer de pays" hidden></button>
+    <a class="ico bell" id="bell" href="#notifications"></a>
   </header>
   <div id="note" role="status" hidden></div>
   <main id="view" tabindex="-1" style="outline:0"></main>
@@ -107,5 +108,5 @@
 <nav id="tabs" hidden aria-label="Navigation"></nav>
 <dialog id="dlg" aria-labelledby="dt"></dialog>
 <div id="toast" role="status" hidden></div><div id="tip" hidden></div>
-<script src="config.js"></script><script src="vendor/supabase-2.86.0.js"></script><script src="champs.js"></script><script src="app.js"></script>
+<script src="config.js"></script><script src="vendor/supabase-2.86.0.js"></script><script src="champs.js"></script><script src="pays.js"></script><script src="app.js"></script><script src="plus.js"></script><script src="langue.js"></script>
 </body></html>
