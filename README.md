@@ -12,6 +12,8 @@ En ligne : https://nby-immo.vercel.app
 | `public/img/` | Photos des fiches d'exemple, de la connexion et de l'accueil (Unsplash, licence Unsplash). |
 | `public/agence*.html`, `public/site.css` | Pages publiques, lues par Google : l'agence, Brazzaville, Pointe-Noire. Adresses et téléphones y sont écrits en dur, dans le texte et dans le bloc `ld+json` : les corriger aux deux endroits. |
 | `public/robots.txt`, `public/sitemap.xml` | Référencement. |
+| `public/img/intro/`, `public/theme.js` | Présentation en trois écrans : complète la première fois, puis courte à chaque ouverture de l'application installée. Dans un navigateur, elle ne se joue qu'une fois. |
+| `public/img/lancement/` | Fond de lancement iPhone et iPad : le dégradé de la charte, sans logo. |
 | `supabase/migrations/` | Structure de la base et règles d'accès (RLS). |
 | `supabase/functions/equipe/` | Création et retrait des comptes. |
 | `public/img/logo.svg` | Logo officiel en vectoriel. Les icônes et les images de partage `partage.jpg`, `partage-carre.jpg`, `partage-vertical.jpg` en sont tirées. |
@@ -57,7 +59,7 @@ En dehors de la direction, seuls le comptable et le caissier écrivent dans les 
 - **Commissions** : due, validée, payée. La part de l'agent se règle dans les paramètres ou par employé ; payée, elle devient un décaissement.
 - **Documents** : mandats, offres, compromis et baux à signer à l'écran. Modèles de départ, à faire relire par un notaire ou un juriste. Changer les termes annule la signature.
 - **Journal** : chaque changement de prix, de statut et de commission, en lecture seule.
-- **Hors connexion** : les fiches restent lisibles 7 jours sur l'appareil ; clients, visites, relances, échanges et offres s'enregistrent et partent au retour du réseau. Photos, factures et finances demandent une connexion. `public/sw.js` garde l'application : changer `nby-app-6` si la liste des fichiers change.
+- **Hors connexion** : les fiches restent lisibles 7 jours sur l'appareil ; clients, visites, relances, échanges et offres s'enregistrent et partent au retour du réseau. Photos, factures et finances demandent une connexion. `public/sw.js` garde l'application : changer `nby-app-7` si la liste des fichiers change.
 
 ## Comptes
 

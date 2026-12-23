@@ -1272,7 +1272,7 @@ function direct(){
 sb.auth.onAuthStateChange(e=>{if(e==='SIGNED_OUT'&&ready)clearTimeout(tc),garde('copie').catch(()=>{}).finally(()=>location.reload())});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).catch(()=>{});
 addEventListener('hashchange',()=>{if(!ready)ecran()});
-/* ---------- Présentation animée, au premier lancement ---------- */
+/* ---------- Présentation animée, à l'ouverture (voir theme.js) ---------- */
 // Chaque scène est un empilement d'images : [nom, mouvement, gauche, haut, largeur en %]. s : socle, p : posé, b : barre, v : volant.
 const SCENES=[
   {n:'ville',c:'#262563',f:'var(--deg)',t:'Toute l\'agence dans votre poche',p:'Biens, clients, visites et ventes réunis au même endroit, au bureau comme sur le terrain.',
@@ -1283,30 +1283,31 @@ const SCENES=[
    i:[['sol','s',8.6,45.8,82.8],['barre1','b',43.8,41.3,10.5],['barre2','b',52.0,39.6,10.5],['barre3','b',60.1,38.1,10.5],['barre4','b',68.2,34.2,10.5],['recu','p',25.8,33.8,24.2],['pieces','p',32.7,72.3,33.6],['coche','v',35.4,37.0,14.3],['vol1','v',11.0,23.7,12.9],['vol2','v',82.1,24.1,10.2]]}
 ];
 let INTRO=null;
-function presentation(){
+function presentation(courte){
   if(INTRO||$('intro'))return;
   const tc=document.querySelector('meta[name=theme-color]'),tc0=tc.content,el=document.createElement('section'),fond=['boot','login','app','tabs'].map($);
-  el.id='intro';el.setAttribute('role','dialog');el.tabIndex=-1;el.setAttribute('aria-modal','true');el.setAttribute('aria-label','Présentation de NBY Immo');
+  el.id='intro';if(courte)el.className='courte';el.setAttribute('role','dialog');el.tabIndex=-1;el.setAttribute('aria-modal','true');el.setAttribute('aria-label','Présentation de NBY Immo');
   el.innerHTML=`${SCENES.map(s=>`<div class="ifd" style="background:${s.f||s.c}"></div>`).join('')}<header><span class="ilg"><svg class="lg" role="img" aria-label="NBY Immobilier Conseils"><use href="#logo"/></svg></span><button type="button" class="ips">Passer</button></header>
   <div class="isc" aria-hidden="true">${SCENES.map(s=>`<div class="scn">${s.i.map(([k,m,x,y,w],j)=>`<span class="m${m}" style="left:${x}%;top:${y}%;width:${w}%;--d:${j}"><img src="img/intro/${s.n}-${k}.webp" alt="" draggable="false"></span>`).join('')}</div>`).join('')}</div>
   <div class="itx"><div class="ipt">${SCENES.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Écran ${i+1} sur ${SCENES.length}"><i><b></b></i></button>`).join('')}</div><div class="itt">${SCENES.map(s=>`<div><h2>${s.t}</h2><p>${s.p}</p></div>`).join('')}</div><button type="button" class="igo"></button></div>`;
   let n=-1;const go=el.querySelector('.igo'),dern=SCENES.length-1;
   const voir=i=>{if(i===n||i<0||i>dern)return;el.classList.toggle('arr',i<n);n=i;
     for(const q of['.ifd','.scn','.itt>div','.ipt button'])el.querySelectorAll(q).forEach((x,j)=>{x.classList.toggle('on',j===i);x.classList.toggle('vu',j<i);if(q==='.ipt button')j===i?x.setAttribute('aria-current','step'):x.removeAttribute('aria-current');if(q==='.itt>div')x.setAttribute('aria-hidden',j!==i)});
-    el.dataset.e=i;tc.content=SCENES[i].c;go.innerHTML=(i===dern?'Commencer':'Continuer')+ic('fleche')};
+    el.dataset.e=i;tc.content=SCENES[i].c;if(!el.classList.contains('attend'))go.innerHTML=(i===dern?'Commencer':'Continuer')+ic('fleche')};
   const clavier=e=>{if(e.key==='Escape')finir();else if(e.key==='ArrowRight')voir(n+1);else if(e.key==='ArrowLeft')voir(n-1);else if(e.key==='Tab'){const b=[...el.querySelectorAll('button')],a=document.activeElement===el?(e.shiftKey?0:b.length-2):b.indexOf(document.activeElement);e.preventDefault();b[(a+(e.shiftKey?-1:1)+b.length)%b.length].focus()}};
-  const finir=()=>{if(!INTRO)return;INTRO=null;try{localStorage.setItem('nby-intro','1')}catch{}removeEventListener('keydown',clavier,true);tc.content=tc0;fond.forEach(x=>x.inert=false);el.classList.add('fin');setTimeout(()=>el.remove(),450)};
+  // La présentation reste en place tant que l'application n'est pas prête derrière elle
+  const pret=new MutationObserver(()=>$('boot').hidden&&el.classList.contains('attend')&&finir());pret.observe($('boot'),{attributes:true,attributeFilter:['hidden']});
+  const finir=()=>{if(!INTRO)return;if(!$('boot').hidden){el.classList.add('attend');go.textContent='Ouverture…';return}INTRO=null;pret.disconnect();delete document.documentElement.dataset.intro;try{localStorage.setItem('nby-intro','1');sessionStorage.setItem('nby-intro','1')}catch{}removeEventListener('keydown',clavier,true);tc.content=tc0;fond.forEach(x=>x.inert=false);el.classList.add('fin');setTimeout(()=>el.remove(),450)};
   INTRO=finir;fond.forEach(x=>x.inert=true);addEventListener('keydown',clavier,true);
   el.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('ips'))finir();else if(b===go)n===dern?finir():voir(n+1);else voir(+b.dataset.i)};
   // Le repère se remplit, puis l'écran suivant arrive ; un doigt posé met en pause, un glissement change d'écran
-  el.addEventListener('animationend',e=>{if(e.animationName==='irp'&&n<dern)voir(n+1)});
+  el.addEventListener('animationend',e=>{if(e.animationName==='irp')n<dern?voir(n+1):courte&&finir()});
   let x0=null;el.onpointerdown=e=>{x0=e.clientX;el.classList.add('pause')};
   el.onpointerup=el.onpointercancel=e=>{el.classList.remove('pause');if(x0!==null&&e.type==='pointerup'){const d=e.clientX-x0;if(Math.abs(d)>50)voir(n+(d<0?1:-1))}x0=null};
   document.body.append(el);tc.content=SCENES[0].c;el.style.background='var(--deg)';el.focus({preventScroll:true});go.innerHTML='Continuer'+ic('fleche');
   // La première scène démarre quand ses images sont prêtes, sans attendre plus de 3 secondes
   Promise.race([Promise.all([...el.querySelectorAll('.scn:first-child img')].map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,3000))]).then(()=>requestAnimationFrame(()=>INTRO&&voir(0)));
 }
-let introVue=true;try{introVue=!!localStorage.getItem('nby-intro')}catch{}
-if(!introVue&&!activation())presentation();
+if(document.documentElement.dataset.intro)presentation(document.documentElement.dataset.intro==='courte');
 if(activation())ecran();else entrer();
 }

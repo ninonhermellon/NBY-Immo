@@ -213,7 +213,9 @@ pre{margin:0 26px 20px;padding:16px;border-radius:14px;background:var(--soft);wh
 #tip{position:fixed;z-index:70;background:#1A1A1A;color:#fff;border-radius:10px;padding:7px 11px;font-size:13px;pointer-events:none;max-width:240px}
 
 /* Connexion */
-#boot{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:22px;background:var(--deg);font-weight:600;color:#C9D0F5}#boot,.ilg{--lgn:#fff;--lgk:#fff;--lgb:#fff;--lgg:#fff}#boot .lg{width:250px;animation:ouv .9s cubic-bezier(.16,1,.3,1) both}#boot:after{content:"";width:150px;height:4px;border-radius:9px;background:linear-gradient(90deg,var(--gold),var(--gold)) 0/40% 100% no-repeat #ffffff26;animation:attente 1.3s ease-in-out infinite alternate}@keyframes ouv{from{opacity:0;transform:translateY(18px) scale(.94)}}@keyframes attente{to{background-position:100% 0}}
+#boot{position:fixed;inset:0;background:var(--bg)}[data-intro] #boot{background:var(--deg)}.ilg{--lgn:#fff;--lgk:#fff;--lgb:#fff;--lgg:#fff}
+/* Sans présentation, une fine barre n'apparaît que si l'ouverture dure */
+html:not([data-intro]) #boot:after{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(var(--gold),var(--gold)) 0/35% 100% no-repeat;opacity:0;animation:attente 1.3s ease-in-out infinite alternate,paraitre .3s 1.2s forwards}@keyframes attente{to{background-position:100% 0}}@keyframes paraitre{to{opacity:1}}
 /* Présentation animée */
 #intro{position:fixed;inset:0;z-index:200;display:grid;grid-template-rows:auto minmax(0,1fr) auto;color:#fff;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:background-color .7s ease,opacity .4s ease;padding:max(18px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
 #intro.fin{opacity:0;pointer-events:none}#intro[data-e="2"]{color:#1A1A1A}.ifd{position:absolute;inset:0;opacity:0;transition:opacity .7s ease}.ifd.on{opacity:1}#intro>:not(.ifd){position:relative}
@@ -240,7 +242,7 @@ pre{margin:0 26px 20px;padding:16px;border-radius:14px;background:var(--soft);wh
 .ipt{display:flex;margin:0 -6px 8px}.ipt button{height:44px;padding:0 5px;display:grid;place-items:center}
 .ipt i{display:block;width:10px;height:7px;border-radius:9px;background:color-mix(in srgb,currentColor 38%,transparent);overflow:hidden;transition:width .45s cubic-bezier(.16,1,.3,1)}
 .ipt .on i{width:44px}.ipt b{display:block;height:100%;border-radius:9px;background:currentColor;transform:scaleX(0);transform-origin:0 50%}
-.ipt .vu b{transform:none}.ipt .on b{animation:irp 5.5s linear both}@keyframes irp{to{transform:none}}#intro.pause .ipt b{animation-play-state:paused}
+.ipt .vu b{transform:none}.ipt .on b{animation:irp 5.5s linear both}#intro.courte .ipt .on b{animation-duration:2.4s}#intro.attend .igo{opacity:.75;pointer-events:none}#intro.attend .ips{visibility:hidden}@keyframes irp{to{transform:none}}#intro.pause .ipt b{animation-play-state:paused}
 .itt{display:grid}.itt>div{grid-area:1/1;visibility:hidden;opacity:0}.itt>.on{visibility:visible;opacity:1}
 .itt h2{font-size:clamp(30px,8.6vw,42px);line-height:1.08;letter-spacing:-.03em;font-weight:700;text-wrap:balance}.itt p{font-size:16.5px;line-height:1.5;margin-top:12px;text-wrap:pretty;opacity:.88}
 .itt .on h2{animation:itexte .7s cubic-bezier(.16,1,.3,1) .1s both}.itt .on p{animation:itexte2 .7s cubic-bezier(.16,1,.3,1) .2s both}
